@@ -1,0 +1,79 @@
+{
+  "top_stories": [
+    {
+      "title": "Generative AI Reshapes Academic Publishing and Strains Peer Review Integrity",
+      "summary": "A new report highlights how generative AI is fundamentally altering academic publishing workflows, raising serious concerns about the integrity of peer review processes. The proliferation of AI-generated content is making it increasingly difficult for journals to verify the authenticity and quality of submitted research. The findings underline growing pressure on publishers and institutions to establish clearer policies on AI use in scholarly work.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWY4bFVUTDF2TFAxUlVHMjVEUUdncERGdUE4QWlfcnN2QW1KLVBEY3ZKcmlPcEZnRlZaYUhpTlloS3NmOEo5bjVBNmh0cHdmU0pZWEdNVVlnZ0d1REZfdVZpaVFER25tUXZYVVRDWGtzbEJRUEM2Qlg1eXAzQnZfU2paQ0JBS2hFYi1BQmF1Sms0ZTBnZk51NVR2b0NEOXdKaG54Zzg5bFZXdnZpdTZ3MlhHZGNPcXA0c1FyOE5WNA?oc=5",
+      "topics": ["academic publishing", "generative AI", "research integrity"]
+    },
+    {
+      "title": "Donald Knuth Suspends Error Bounties Due to Influx of AI-Generated Reports",
+      "summary": "Computer science legend Donald Knuth has suspended his long-running programme of paying cash bounties for errors found in his books, citing an overwhelming flood of AI-generated submissions. The move reflects a broader challenge facing experts and institutions as AI tools are increasingly used to generate plausible-looking but often incorrect or low-quality reports. Knuth's decision highlights the real-world disruption that AI-generated content is causing to established academic and professional practices.",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "topics": ["AI ethics", "generative AI", "research integrity"]
+    },
+    {
+      "title": "Jensen Huang Scheduled to Testify Before Congress This Week",
+      "summary": "Nvidia CEO Jensen Huang is set to testify before the US Congress, marking a significant moment for AI industry leadership engaging with lawmakers. The testimony is expected to touch on AI infrastructure, semiconductor policy, and the broader competitive landscape between the US and China. The appearance underscores growing Congressional interest in scrutinising the leading figures and companies driving AI development.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "topics": ["AI governance", "AI industry", "AI regulation"]
+    },
+    {
+      "title": "Structured Keywords Outperform Deep Language Models in Journal Editor Assignment System",
+      "summary": "New research finds that structured keyword-based approaches outperform large language models when it comes to assigning submitted academic papers to appropriate journal editors. The findings challenge assumptions that deep learning models are universally superior for specialised information retrieval tasks in scholarly publishing. The study has implications for how AI is deployed in editorial workflows across academic publishers.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbHZ0amtlYld6ZVhFLVE2QUVRQkRsN0JCTU1BZWxrbkhBaXoxUTBCUmFJc3lkYkJnQlVGbXhTazlqbmVCSVFBVGpXZEk4c0Q0V2k5b2ZoN3RkQlBTYU5qejdnbVJmTzQtcHVEM0ZPQ3JseFBUMUdOSlFQdVpQTG1MdHVWdFVHQW42WFZJZXVSUUVxbzZSOUJ0LWZ2M1IybUtEdzNVTGY3SW9ZdUVBLThMUEZn?oc=5",
+      "topics": ["large language models", "academic publishing", "AI tools"]
+    },
+    {
+      "title": "AI on Brink of Making Online Security Useless, Mathematicians Fear [Paywalled]",
+      "summary": "Mathematicians and cybersecurity researchers are raising alarms that advances in AI could soon render widely used online security systems ineffective. The concern centres on AI's potential to crack encryption methods that currently underpin internet security, from banking to communications. Experts are calling for urgent attention to post-quantum and AI-resistant cryptography before the threat becomes operational.",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "topics": ["AI safety", "AI ethics", "technology ethics"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "SAP Job Cuts: At Least 10,000 Positions Under Review",
+      "summary": "SAP is reviewing at least 10,000 positions as the enterprise software giant restructures, with AI-driven automation widely cited as a contributing factor.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTJsNHY3cU9Hd2lTTkxLSE5ELTFkN1AxOExlU2JZaXdsMUlYcjZYWFNIeUFtQTRheE9CWFBSdlBvUHBPY2p1eHNTejVWZDJDdkx0bXU0TnRnMV9NZG1CUDRYcmxoTXMzcFhUWU5RT3phOThMcWxTeFd5TElWcnhCVk9wbw?oc=5",
+      "topics": ["AI industry", "layoffs", "business"]
+    },
+    {
+      "title": "A New Breed of Chip Runs AI Models Using Waves of Light [Metered]",
+      "summary": "A new photonic chip design uses light waves instead of electrical signals to run AI models, potentially offering significant gains in speed and energy efficiency.",
+      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+      "topics": ["AI compute", "AI infrastructure", "AI industry"]
+    },
+    {
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "summary": "Character.ai is reportedly auctioning the private conversations of 21 million users as part of bankruptcy proceedings, raising serious user privacy concerns.",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "topics": ["user privacy", "AI ethics", "chatbots"]
+    },
+    {
+      "title": "Android's DIY Widgets Are a Bit of Vibe-Coding Fun",
+      "summary": "Android's new Gemini-powered widget creation feature lets users generate custom widgets through natural language prompts, offering a consumer-facing glimpse of AI coding tools in everyday devices.",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "topics": ["AI personal assistant", "generative AI", "AI coding tools"]
+    },
+    {
+      "title": "Woman Evicted After Landlord's AI Assistant Told Her She Could Delay Rent",
+      "summary": "A woman was evicted after relying on advice from her landlord's AI assistant, which incorrectly told her she could defer rent payments, illustrating risks of AI in high-stakes consumer interactions.",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "topics": ["AI ethics", "technology ethics", "user interaction"]
+    },
+    {
+      "title": "Morocco's Oussama Elasri Builds AI-Powered Platform to Support Researchers",
+      "summary": "Moroccan entrepreneur Oussama Elasri has developed an AI-powered platform designed to assist academic researchers, aiming to streamline literature review and knowledge management.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFNwT3QwV3diM09mV3BIeDY0eHUwa2ZIMnU5R0ZJSENoVTg1WEsxY1dYYW9tNTdVUHB4LW1nUENmOWVNaW9KSkRuUjZabV9jMDBlNlhBbV9GdXpMS29IaHJrd0FEdnBCZ3ByTXpCNGhDcXQxUmhWMW5kQWlhYmI3N0thekZfZnZwUVVSS2s0d25hVzRJa1A0N3dBWnQzRGRlektiWDJfRU9QbTdtcjVxalR4a3VnZXZDaFhtZFlyZmd5ck0?oc=5",
+      "topics": ["academic publishing", "AI tools", "generative AI"]
+    },
+    {
+      "title": "Saviynt on How AI Is Changing Enterprise Identity Security",
+      "summary": "Saviynt outlines how AI is being integrated into enterprise identity and access management, automating threat detection and reducing response times for security teams.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalFzLUo2LXFXVGt3U2hMNDZmWWVRUzJzOUV5MnUtMmg4QkthUjRZck1LMl90bHhqbkxmaVFnWjJoSURScjYzWG84UXVFYkMwY2hLNEJ3S1pBNEtfN3dHV3AyNjZkb1RlenpENF9QTGd2LUFVT3BJZThUbWU4LTBoTHl4TkhXNGstV29vNjlQV0NJN095ZXBwUWxpRWQ1SkNvYUpKS3ZDdzPSAagBQVVfeXFMT2pRcy1KNi1xV1Rrd1NoTDQ2ZlllUVMyczlFeTJ1LTJoOEJLYVI0WXJNSzJfdGx4am5MZmlRZ1oyaElEUnI2M1hvOFF1RWJDMGNoSzRCd0taQTRLXzd3R1dwMjY2ZG9UZXp6RDRfUExndi1BVU9wSWU4VG1lOC0waEx5eE5IVzRrLVdvbzY5UFdDSTdPeWVwcFFsaUVkNUpDb2FKSkt2Q3cz?oc=5",
+      "topics": ["AI industry", "business", "large language models"]
+    }
+  ],
+  "ethan_mollick": null
+}
