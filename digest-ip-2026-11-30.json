@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "OpenAI faces California lawsuit as US lawmakers question DOJ's copyright support",
+      "summary": "OpenAI is facing a new California lawsuit while US lawmakers have raised concerns about the Department of Justice's statement of interest supporting OpenAI in copyright proceedings. The story highlights growing legislative and judicial pressure on AI companies over copyright issues.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG14azVOSXJFWXBGemVCbVJNQlAzZ2djTjFxdUMteUI1OE9VYWxxLWFMd3JJRnpHZmwxblphSG1pM2tEUThqb2NWbGdTY0w2aVdEaG5Qb2UzdF9qRDFpSGhYZVhFZ09EdGtTb2tHT2ZoRGdkUUxQVm54N2NmbE9sel8yWE04XzFOMlZqOTZPcThOODhxNFYwVEp0ckFnTi0zOExhUDVzcW9zcm9EWVg2LVBiZ2QxdThGdmgyVENkWTF2UQ",
+      "topics": ["AI copyright", "litigation", "policy"]
+    },
+    {
+      "title": "Wizards of the Coast Gives D&D Authors Its Share of the Anthropic Settlement",
+      "summary": "Wizards of the Coast has passed on its portion of a settlement with Anthropic to Dungeons & Dragons authors, leaving recipients described as 'stunned'. The move relates to Anthropic's use of copyrighted book content to train its AI models.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0dpWFdlc21ZZ3djdXdvS0xmbUoxck5QX2tjRHYzRGhfaXBWcEo5VFJLSXdDRWVUdk9FOTZ0UlNsNWVTZktMdEVlQzMwZHJBR2REcVNUZm54TUpocjBFUkdDTi1YbG1xejF3MmV3Tzd0b0dmMExBM1YwZUkwUzB0RUhLRHhwQU1jQXROempLNi1GSnB6",
+      "topics": ["AI copyright", "litigation", "book publishing"]
+    },
+    {
+      "title": "Can AI be recognised as an author under Indian copyright law? Delhi HC to examine",
+      "summary": "The Delhi High Court is set to examine whether AI can be recognised as an author under Indian copyright law, in what is being described as a landmark case. The ruling could have significant implications for how AI-generated works are treated legally in India.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS19nbTN0eUtYcnBfeXdIMjdvaGxJUUtRaUpxcjFRX2tGX2M0VXl5NXBxZUtpX0xLQ1V5MkpHRE5hQ2VzWVFZc1lZN1UwLVlMMzlHZEJBRXJUWXVzRlA5dmhaZjVDU1FISDYtV0pSdmhoOFJBWnc2a3FWMTRVenBTLUNqQnRPdE5QZXNySXpidTBYV0d2ZHliNE5JV2dQVHJza095ZkVNYWdXUkljQWFCNENRMjRUb2dRMTVJ",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "New AI committee report offers cold comfort on copyright for Australian creatives",
+      "summary": "Australia's Joint Select Committee on Artificial Intelligence has released a report on AI and copyright that has disappointed many in the creative sector. The committee recommended a payment mechanism and protections for likeness rights, but stopped short of stronger copyright safeguards sought by creators.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96S3NiS2kzdjJTdmpseWFEMU11YnlsMDRFTFVJMjZHR1FrZXZ6aHJ0clcya2RES0s1SGhOWklZRm9UeDZ6WG9oWnI0Zkc1NmtmUkU1Qk9rN3B3R2MxMkcwd2U0SUJyM1JuWXdJdVBFek8xdEs0anRVbE0waEI5Zw",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Face the music, Suno: Italian Competition Authority probes AI music generator's terms of service",
+      "summary": "Italy's Competition Authority has launched a probe into AI music generator Suno over its terms of service, according to IPKat. The investigation raises questions about whether Suno's terms adequately address copyright issues relating to its training data and outputs.",
+      "url": "http://ipkitten.blogspot.com/2026/11/face-music-suno-italian-competition.html",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "7,000 Creators Sign Letter Opposing Australian AI Training Copyright Exemption",
+      "summary": "Over 7,000 creators have signed an open letter opposing a proposed Australian exemption that would allow AI companies to use copyrighted material for training without permission or payment.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PMFJ2WWhFck5zY0NGVmNCRUZuSU91blc0Sk81S0YxMENZZkRyb0xCNzBKNUZvUnlQeExVbzJxX0MwLWtkZzVyS0tMNHVabm9LUmt1TkhEZEFZTjdKZXJnbDFhSjlXQ3dNX3c",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Coalition MPs would cross the floor to oppose AI-copyright changes",
+      "summary": "Australian Coalition MPs have signalled they would cross the floor to block proposed AI copyright changes, adding political pressure to the ongoing legislative debate.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS19nbTN0eUtYcnBfeXdIMjdvaGxJUUtRaUpxcjFRX2tGX2M0VXl5NXBxZUtpX0xLQ1V5MkpHRE5hQ2VzWVFZc1lZN1UwLVlMMzlHZEJBRXJUWXVzRlA5dmhaZjVDU1FISDYtV0pSdmhoOFJBWnc2a3FWMTRVenBTLUNqQnRPdE5QZXNySXpidTBYV0d2ZHliNE5JV2dQVHJza095ZkVNYWdXUkljQWFCNENRMjRUb2dRMTVJ",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "How the Next Congress Will Tackle AI Copyright Questions",
+      "summary": "An analysis of how the incoming US Congress is expected to approach unresolved AI copyright questions, including training data, licensing, and creator compensation.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZDZaNXUtQzJUTlN2SWNEdGlPbHRNcGdVUWZiN2xfdEFtSFp2c3NfYjNpdXdvWElQaEhTUHo4Nl9oYWxyZEw3cGthdkR2eDVlZ1NEcDdXQ2JyWlFwVXJ2TUprSXFwUWJfQmh4b2tJNFI3aG10R3VCb1BRRk5qdTJlRXBJOFdqZ1RIa3FWT1BZdWdSb0dW",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Can AI-generated 'Brainrot' characters qualify as copyright-protected works? Italian Court examines",
+      "summary": "An Italian court is examining whether AI-generated internet characters can qualify for copyright protection, in a case that tests the boundaries of authorship and originality under existing law.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRy1yQldDUnJFTmdSTDlHSnZ3bG1HZWd6ZkN3OVI3Qi1tQmxPTXFVNng1dE5pcWFHTGQ2N3ZsZTRvX0V4MXFPWnI4aDhEZzBPbzVRZUEyNEQyMVB2SG5LOS1kNmxLX19lYUE3MlJVZWRxX0xQUEZpOE9Hd2dCQ1FvVHlzM0RpTEJwLVVKVkd3OFBVVDVXX0RGRmVwdDFEV25WWGdOY2JfSQ",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "Mind your T&Cs: how AI and copyright reform are unsettling artists",
+      "summary": "An examination of how changes to terms and conditions by AI platforms, alongside proposed copyright reforms, are creating uncertainty and concern among artists and creators.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2hVemt0LXdJRVl0QnF1RjhhSTJrVndpZkg5UkNBWTBOcFhwVTV6YUJySDhFaGhpY1RDU1J0ZkFzeldPSW1HN1Q5ME5hejRsdnJtdnY3akxGNHg4a0MxS0JxNk50cmFlcFI1RUJELVZVcW9TZXJTbk9UUFVFdTYwSHc5c0hfeDZFbHlMbGJYUENxdkFqYWNad2tpaWFfbnVBNm5iaVAtRTI3aGNC",
+      "topics": ["AI copyright", "licensing"]
+    },
+    {
+      "title": "Indigenous creatives facing 'double colonisation' at the hands of AI",
+      "summary": "Indigenous creators are warning that AI systems trained on their cultural works without consent represent a form of 'double colonisation', compounding historical intellectual property injustices.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjZjd240VjFzdFNVb2VPUkNoLWhZX2NYd0NSU2hmYmFSeDdFYkU0WS1rX050dmk4Qmt2S0dvUWxEQjVDWWw5S2Z5XzdhaE9Fb084YWkxRWkwa254aF9XZ2FhemMxNlpWMFRYX3hqMW5aRDhnYm1vbmo1dl9TZktfYUdwbnBJMlQ1MEtMbWJKM1FtazV0d2FwR1JuVVJTckc5WGZz",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Nine tests licensed newsroom access inside corporate AI systems",
+      "summary": "Australian media company Nine is piloting a system to provide licensed newsroom content access within corporate AI platforms, in what could become a model for publisher-AI licensing arrangements.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjMtNWRMMC1aOHJMQUZOT2FBOVlBZFR0M2ZRRXgyTHJWNjNCemZKUFNqRGJrUTFiZkQwLVZqc2FQTzAwSk5RREVyTk4tajNoTURxNnU4Nks4Z290djNNUDFfWW02eTdMcjM4LVFVR3BHU1V1eldBbFptTHlvYWJvV2dYU2hPTS1fTTFVenh2ZTZXbU0xMVJVY2cxd3Z1Vk05UG1jRHNpYzlpTy11Mkt0MlQxbFNrdw",
+      "topics": ["licensing", "AI copyright"]
+    },
+    {
+      "title": "Recorded Music NZ warns of AI copyright risks",
+      "summary": "Recorded Music New Zealand has issued a warning about the copyright risks posed by AI, calling for stronger protections for musicians and rights holders.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNF9nRWkwRThMcnRrMjVfTWd2ZGNBWi1OdUlCTlRDTWpQdktBbm01RG80clZwVjY4ZXFSWENEd3ZZSDBHWTE5NFpoUDZlRWhka0Q5ZXFTbDJjcmlyOUxyVnpldGZ3QzU3aHlYRkVaWFcxRFE2Q2dESGFpZmMzdXpEX0lPSnJzZm94eWQ5YmdJLXJ5YkhDNTZ3LVBFcVJ6VkNaNVJrdXFzcEpmckFCNkMzckRMaXVXSDVj",
+      "topics": ["AI copyright", "licensing"]
+    },
+    {
+      "title": "Firm probes copyright class action against AI",
+      "summary": "A law firm is investigating a potential copyright class action against an AI company on behalf of rights holders whose works may have been used without authorisation for AI training.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkNZY0NPaGNxdEUwaFkwemdpd2JCZXRWNGNMa3pOdEsyMzk3Z1owN2g0V210QjRONUprQnFNeHFxUFRNRlJsVS1vellPSGNibk5YRzlnSHBCOE1hVGJISVpxZ1RHVEZteUduVXpSeThjSEgwM2h4QUFneWE4N2VnNng1RV9lRG5CZjRXbA",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "Other Barks & Bites: House Democrats Troubled by DOJ's OpenAI Statement of Interest; Australia AI Committee Recommends Payment Mechanism and Likeness",
+      "summary": "A roundup covering House Democrats expressing concern over the DOJ's OpenAI copyright statement of interest, and Australia's AI committee recommending a creator payment mechanism and protections for likeness rights.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkIwZUpraGFaY3o4R21kbk1GYWM4SlUyU3QySGYtdk5jeUpxcDN6ek1sUHJoUjQ4T20wMGluaEU5cDdldkxDQnI5cGNvaTNVSkJJaTRBblpDbFcxbEZ3ZF9pa2syUzI4Wjl3cTZja3BCR3NWejVhRVJSa2c5NmRQbWl0SXZCdzRFT2pac096ZnVWdno3WGxrLWxvWUdGN2ZLYWNLQjB1TDJEaUJvMXlSTnMxcjdpVjlYRVVUblRYNWVXYVR1bFE",
+      "topics": ["AI copyright", "policy", "litigation"]
+    }
+  ]
+}
