@@ -1,0 +1,101 @@
+{
+  "top_stories": [
+    {
+      "title": "Anthropic says its AI hasn't broken current encryption standards",
+      "summary": "A mystery cybersecurity paper circulating in the AI world caused alarm by suggesting Anthropic's AI had compromised encryption. Anthropic has responded to clarify that its AI has not broken current encryption standards, though the incident has raised broader questions about AI's potential threat to post-quantum cryptography.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "topics": ["AI safety", "Anthropic", "encryption"]
+    },
+    {
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "summary": "Anthropic has announced it is pausing the release of some of its advanced AI models in order to address safety concerns. The decision reflects the company's ongoing commitment to responsible AI development and comes amid broader industry debate about the pace of AI deployment.",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "topics": ["AI safety", "Anthropic", "generative AI"]
+    },
+    {
+      "title": "Questions mount over the world's biggest scientific journal: 50,000 papers a year, AI-driven errors and millions in revenue",
+      "summary": "The world's largest scientific journal is facing scrutiny over its publication of around 50,000 papers per year, with concerns raised about AI-driven errors and the financial incentives behind its volume-based model. The story raises serious questions about research integrity and the impact of generative AI on academic publishing.",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSzRnQlQ2VjNLTFc2aEtrcWtyUUhpNnY1S1Rta1JhbnQteE9RallfRHJyNl9ISGJVZVpudmlQLS1zMmF3RXpMWHd2ODhaYnpyUkFmel9pQUFtS0gxcF82eDZQd0FoV2doaFYyem43RWFEc3MwcnYydGtDV01RSkJLUEcycDM3WXZUcWNOU0JVQU9xRE1adU1oNnFLUnJubjg2dEZDYnpIcmJ1TXRsX0lTeEZ4NTZGcXE1X3gxWDFLemtZY0h0cU9aUkhKc2M5eHFvd1MwWU9UUWhsZE1TcjAwNkxVSnF2SThZOTB6aVBFQ2xRc2luanV2SWNZdzRJS0Ewd3NHVjdPZC3SAZwCQVVfeXFMTjIwSU1TV0lnc1BZYU5rQjVGTXVheEowNTRGOWxMVHR4eF9hMzNlbGpkd2Vnb3ZXNVVNNmV1WldkbkVaZl9FYk8zZzNwSnR5bDNKak96TU9wMkJUbWpRQ0UxRVVudDlHM3QwNU9IZzRqNDNlVDdfWVJzWGN6dDNQMjMzaUxabTBLeXZCVWIxX3ZscTk3QUI1MFpLS2c3NjhwXzk2dDVxYnRGQXNGZ182YTYxV2hKSzJBeXlnT3BTQl9ZdDdicDV1ZHZScGRzY1U3aWJmUjNpX3phY2N1ZGwtMUI3M3Z2ODhZcWUyM3VXbUkxYjVyQWxaeGQyc2FtbWZMUEZScXdBMHF2bWVFcFpaYjlzQWJjQnVoTWN3YXg",
+      "topics": ["academic publishing", "generative AI", "research integrity"]
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary": "AI systems have made a significant breakthrough in mathematics, helping to crack what has been considered the top unsolved problem in the field. The development is prompting reflection on what AI-assisted mathematical discovery means for the future of human research and academia.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "topics": ["generative AI", "AI research", "large language models"]
+    },
+    {
+      "title": "Anthropic's CEO is still calling for someone to put the brakes on AI",
+      "summary": "Anthropic CEO Dario Amodei has reiterated his call for measured restraint in the development and deployment of advanced AI, even as his own company pushes the frontier. The remarks highlight the ongoing tension between competitive pressures in the AI industry and concerns about safety and governance.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "topics": ["AI safety", "AI governance", "Anthropic"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "summary": "Amazon has launched a suite of AI-powered productivity and office applications through AWS, directly challenging Microsoft 365 and Google Workspace.",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "topics": ["AI industry", "business", "generative AI"]
+    },
+    {
+      "title": "Here's what you need to know about AI's potential threat to encryption",
+      "summary": "MIT Technology Review explains the technical background behind concerns that AI could eventually pose a threat to current and post-quantum encryption standards.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "topics": ["AI safety", "AI ethics", "large language models"]
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn't Break Encryption. But It Could Pose a Post-Quantum Threat [Metered]",
+      "summary": "Wired provides a deeper technical analysis of Anthropic's alleged encryption research, concluding current standards are likely safe but flagging potential longer-term post-quantum risks.",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "topics": ["Anthropic", "AI safety", "encryption"]
+    },
+    {
+      "title": "AI is overwhelming an already overburdened academic publishing system",
+      "summary": "A new report details how the flood of AI-generated and AI-assisted submissions is straining peer review and editorial processes across academic journals.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXZTU0FGTkFVQ3RMR0s2dnRYbFFnck1PSDhWdzhTV3JkSWF4cER5NFlJTjQ4QUFWNU0xczZqSGhDWS1lRnU0cWt0bzlWR25qejFMb0J1VF85MlpKUlZxandzVWk4ZlFxdko2VFRLN0ltaVF1cllKRFFtWFdGdlp0MHo4VEs",
+      "topics": ["academic publishing", "generative AI", "research integrity"]
+    },
+    {
+      "title": "Apple's improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Apple has struck licensing agreements with news organisations including the Associated Press, CNN, and BBC to improve the accuracy and reliability of Siri's AI-generated responses.",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "topics": ["AI personal assistant", "large language models", "copyright"]
+    },
+    {
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "summary": "This week's Import AI newsletter covers Google's development of a self-healing datacenter, advances in autonomous electrical engineering, and the broader implications of AI for scientific methodology.",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "topics": ["AI infrastructure", "AI compute", "generative AI"]
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "summary": "Nvidia CEO Jensen Huang has signalled a tougher stance on compliance with AI chip export controls, following the company's announcement of expanded national security compliance programmes.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "topics": ["AI regulation", "AI industry", "semiconductors"]
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of [Metered]",
+      "summary": "A new AI chatbot called Bel Zero claims to offer end-to-end encryption for user conversations with a large language model, raising questions about privacy, feasibility, and what genuine encrypted AI interaction means.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "topics": ["user privacy", "chatbots", "large language models"]
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "MIT Technology Review explores how humans might better extract knowledge and insight from AI systems, beyond simply using them as tools.",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "topics": ["generative AI", "AI ethics", "large language models"]
+    },
+    {
+      "title": "'Like Being Friends With Your Drug Dealer': Inside AA for AI [Metered]",
+      "summary": "Wired reports on a growing support community for people who feel they have developed unhealthy dependencies on AI chatbots and tools.",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "topics": ["mental health", "chatbots", "AI ethics"]
+    }
+  ],
+  "ethan_mollick": {
+    "title": "The Organizational AI Gap",
+    "summary": "Ethan Mollick examines the growing divide between individual workers who have embraced AI tools and organisations that have been slower to adapt, arguing that this gap is creating both opportunities and risks. He explores why organisations struggle to keep pace with individual AI adoption and what leaders can do to close the gap before it widens further.",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+  }
+}
