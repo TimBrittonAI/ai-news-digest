@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "Anthropic published research on a cryptographic technique that briefly alarmed observers who feared it could undermine user privacy. The subsequent paper clarified the actual scope and implications of the work, which Ars Technica and MIT Technology Review both characterised as less dramatic than initial reactions suggested.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "topics": ["Anthropic", "AI safety", "user privacy"]
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "Ars Technica breaks down Anthropic's cryptography research, arguing that widespread alarm about its implications was overblown. The piece explains what the technique actually does and does not enable in terms of AI model security and data privacy.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "topics": ["Anthropic", "AI ethics", "ai safety"]
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI announced an expanded partnership with Amazon Web Services at the re:Invent conference, deepening cloud infrastructure collaboration between the two companies. The move signals further integration of OpenAI's models into AWS's enterprise offerings.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "topics": ["OpenAI", "ai infrastructure", "ai industry"]
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "Google is updating its privacy settings to let users opt out of having their data used for AI training while retaining their search history — previously the two were linked. The change addresses a longstanding user complaint about an all-or-nothing trade-off.",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "topics": ["Google", "user privacy", "AI regulation"]
+    },
+    {
+      "title": "Google reportedly plans to 'fundamentally shift' Search with AI",
+      "summary": "A new report outlines Google's roadmap to overhaul its core Search product with AI, moving beyond traditional blue links toward more conversational and AI-generated responses. The plan reflects intensifying competition in AI-powered search.",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "topics": ["Google", "ai search", "generative ai"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually [Metered]",
+      "summary": "MIT Technology Review adds further context to Anthropic's cryptography paper, concluding that its real-world implications for AI safety and privacy are more modest than headlines implied.",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "topics": ["Anthropic", "AI ethics", "ai safety"]
+    },
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the 'Most Capable' to Date [Metered]",
+      "summary": "Amazon has released Ergo, an open-weight AI model it claims is the most capable it has produced, entering a crowded field of open models from Meta, Mistral, and others.",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "topics": ["large language models", "generative ai", "ai industry"]
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "Google DeepMind has released CellGemma, a model designed to predict how individual cells respond to treatments, with potential applications in accelerating cancer drug research.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "topics": ["generative ai", "AI research", "healthcare"]
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "Google DeepMind has introduced Antigravity, a tool aimed at verifying citations and curating scientific data to improve research integrity in AI-assisted academic work.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "topics": ["academic publishing", "research integrity", "generative ai"]
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has cancelled its Steam Next Fest February 2027 event, citing an overwhelming volume of low-quality AI-generated game submissions crowding out legitimate indie developers.",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "topics": ["generative ai", "AI ethics", "content policy"]
+    },
+    {
+      "title": "Read Jensen Huang's opening remarks to Congress: 'I made serious mistakes'",
+      "summary": "NVIDIA CEO Jensen Huang testified before Congress, acknowledging past mistakes in a wide-ranging address that touched on America's AI competitiveness and semiconductor manufacturing.",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "topics": ["AI governance", "ai industry", "AI regulation"]
+    },
+    {
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "summary": "NVIDIA has launched Model Risk Bench, a framework designed to help organisations identify and mitigate safety risks in open AI models before deployment.",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "topics": ["ai safety", "large language models", "AI governance"]
+    },
+    {
+      "title": "'Get a Grip!' David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI [Metered]",
+      "summary": "Several high-profile artists and creators have faced significant fan backlash after publicly endorsing or using generative AI tools in their work, highlighting growing tensions between AI adoption and creative communities.",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "topics": ["generative ai", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal [Metered]",
+      "summary": "YouTube deployed generative AI to create highly personalised year-end recap videos for users, going beyond simple viewing statistics to produce custom narrative content.",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "topics": ["generative ai", "advertising", "user interaction"]
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "summary": "NVIDIA has unveiled AI server hardware specifically designed to operate aboard SpaceX satellites, with deployment planned for the following year as part of a push to extend AI compute into orbit.",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "topics": ["ai compute", "ai infrastructure", "ai industry"]
+    }
+  ],
+  "ethan_mollick": null
+}
