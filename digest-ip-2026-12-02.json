@@ -1,0 +1,66 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "OpenAI Challenges Indian Copyright Law's Reach Over Overseas AI Training",
+      "summary": "OpenAI has asked an Indian court to rule that Indian copyright law cannot apply to AI model training conducted outside India. The case raises significant questions about the extraterritorial reach of national copyright statutes in the context of AI development, with Indian publishers arguing ChatGPT's training infringed their works.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TMFdsY1NrZHRJdzV3MXBxOHhIejJWa0tkWTAxNVVIc293OE5TaWxwVkl1V3hnczhkQ3JOYng3bFBhbVVGQnpVREZZRDczVHFsdl90WE9LR3NCaVV3WlM4T3dOM2xRWGVzaG50UEtjWHd3aDZ0X1JfY29OOXM5UQ",
+      "topics": ["AI copyright", "litigation", "policy"]
+    },
+    {
+      "title": "Lost Authors, AI and the Limits of CMO Culture Funding After VG Wort",
+      "summary": "IPKat examines how the VG Wort ruling is affecting collective management organisations' ability to fund cultural initiatives, with particular focus on how AI-related copyright pressures are compounding the difficulties for authors who rely on CMO distributions. The piece explores structural tensions within the collective rights management system in an era of AI-generated content.",
+      "url": "http://ipkitten.blogspot.com/2026/12/lost-authors-ai-and-limits-of-cmo.html",
+      "topics": ["AI copyright", "licensing", "book publishing"]
+    },
+    {
+      "title": "Apple Strikes AI Deals With News Publishers Including AP, BBC and CNN to Power Siri Responses",
+      "summary": "Apple has announced licensing agreements with more than 25 news publishers globally — including AP, BBC, and CNN — to use their content in Siri AI responses, with links back to original reporting. The deals represent a significant development in AI content licensing as tech companies seek to formalise arrangements with publishers.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMlhkUVMxRWxJNFlWUnJESG5sOEFlTFc1Sm9HVHdHT1hzTXhpazRtRmNtZEZoZXJDRDR3MDdXUUR1ZDM4ZkJYdHpodVJNcmZxQjN1blVnWG4wNDBhMjB1bUdzOVJQdTFzb3dlRzNFR0FWN0VJRjhsVnRTQjVENGoycVhRVmlqUzZmcXlhcXVxNUtzOGh0aExKUHVmS1FnN29RMjVfS2JiS0dRalhIUmFWazJYWXpjdjJNWXR0aEJJbW90Qmd4",
+      "topics": ["licensing", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "From Goncourt to AI: Rethinking Authorship and Copyright in French Law",
+      "summary": "An analysis of how French copyright law is being re-examined in light of AI-generated creative works, drawing on the tradition of the Goncourt literary prize to frame questions about what constitutes authorship. The piece explores whether existing French legal frameworks can accommodate works produced with or by AI systems.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdUVDMUVnTjQ5bktLVThtNTU1Z25ncEpBZlhQY0dXQlljdUozQlhGenhtN2RDNURHbUhvMEh2cHE1ZEpSVUwzR3NSOXBCenlwUmlWaVhKSWtYZkpkRFFnc1dwU0g3WFZJY0ZrRWg1aUsyMzNMaVBrVTVYeEd1UmlwWGhWY0wyNEtveGFreVYzdkEyNU5jYnhRcWxvRDlfekpBVWM0eWhQV1d2bnVpdHZRa0cxalQxT2NLakd2aGdIb0xNN29FaTFmR3ZEZVZaOUhoa2hVcg",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Google Backtracks on Controversial AI Training Policy",
+      "summary": "Google has reversed a contentious policy related to AI training data, though the specifics of the reversal and the original policy are covered in the linked report. The move signals ongoing sensitivity among major AI developers to public and legal scrutiny over how training data is sourced and used.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0VmWDlWNkJ0a3k5cmJPQ2RTNlA0Qmt4azdDNG5FMVd3clY3a0VrbXVvX3BsWmtDTVhyYWhWNWNkMzFRaFBFRGVzWXF4RlJtYXZzdzg2RTFrcHJCOUQzV3ZtRkt1N2VoeGhScjBFcHkyTTFoeGExdzFsSHhGMDJXUVpydEZSVndJeXVuNXoxZ3NsUQ",
+      "topics": ["AI copyright", "policy"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "AI Watermark Laws and IP Rights in California",
+      "summary": "An overview of California's emerging legislative framework around AI watermarking requirements and their implications for intellectual property rights.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnRVZFBfMnR4bFg3b21BSjFGcUxFODE3SFZwT1NCbC0zYy1sZGN2ZGphTG1yWFY3ZngybGhOSWV0ZWNGOU9mZUd6dWo2aEdneU5hQ1FveXNUdzkyaWRXbTlXY09mYkVjQ2lHV1dtTUlnMzc2RVcwRW5hZmJrMzNWV096T1o5OXRYbW8xU2VWN1haU2s",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Can Indian Publishers Sue OpenAI Over ChatGPT Training? Here's Why the Company Is Challenging the Law",
+      "summary": "An explainer on the legal background to OpenAI's challenge against the application of Indian copyright law to AI training conducted abroad, and what it means for publishers.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOemp3dlVTci1uT0FBbVBLNGNMUDRzV1dpc3czOTdDOHo1ZW5aZ3ZER0syZXFqclZLVDRhajVrYXFBdjFqOEpuYVJqNjgwWVpfMVU3QlBlQjRTY1FRV05oM3JKRmpabV9rdHJNbi0ySkprZjA3ZThwOWZoUEJZR3Z0MEJsYUpfNWlsal9fZVZBbW02a1NDSWluOUtGUlFrTkpESlNRRktTUU9tTHQxT2tOeE5lYjBLVndjS0NZYmtUaFhpaEhwWTJscm1RTl84RVJkTFQ1WVBNWUtQSFJ2Z2w1NlZMWURDZXlJbm9xV2w1bG5qd9IB9wFBVV95cUxQOVRLZDNmYmZrTkszaEUxSU10dUliQlY5b1dJNXdNbEFmbDFJUUJkQ05MN05oMVFrNkVLajY3bUx1c01sekN3ZGQwWVJUcFJ4NGJ6elkxOWQ2Z2RQZkl6ODNVUHVlREJYRUp6Z1gxWUpVejBja0JjUURlelFlb0s0ajBVdUk1bzdaYjlWa2lvcWRFTmpIVjc3OGpwXzZyckdMSDlLS25mdktxZ1FLLUZKTTJDRlRyQWRJOGhBR0lFMnlPZTlPcHktZ0F3dVdSOGZVM0VEYXBWYjRVQ21NUzZvRHktVFlZTmlFLVlUaHM2SFdYbEFjUkhV",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0",
+      "summary": "The Scholarly Kitchen examines a growing divide within the open access movement over how content licensed under open terms interacts with AI training, raising questions about whether existing OA licences adequately protect authors' works.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/",
+      "topics": ["academic publishing", "AI copyright", "licensing"]
+    },
+    {
+      "title": "Authors Guild Adds Legal, Development Leaders [Metered]",
+      "summary": "The Authors Guild has appointed new legal and development staff, a move widely interpreted as a signal of its intention to expand advocacy and legal action on AI copyright issues affecting authors.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101898-authors-guild-adds-legal-development-leaders.html",
+      "topics": ["AI copyright", "book publishing", "litigation"]
+    },
+    {
+      "title": "Global Literacy Efforts Are Up Against AI and YouTube [Metered]",
+      "summary": "Publishers Weekly reports on how global initiatives to promote children's reading are being undermined by competition from AI tools and video platforms.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/childrens/childrens-industry-news/article/101904-global-push-to-get-kids-reading-is-up-against-ai-and-youtube.html",
+      "topics": ["book publishing", "AI tools"]
+    }
+  ]
+}
