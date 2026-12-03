@@ -1,0 +1,84 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "US appeals court declines to rehear Thomson Reuters AI training case",
+      "summary": "The US appeals court has declined to rehear the Thomson Reuters case concerning AI training data, allowing the earlier ruling to stand. This is a significant development in the ongoing legal debate over whether using copyrighted material to train AI systems constitutes infringement. The decision reinforces the precedent set in one of the most closely watched AI copyright cases in US courts.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUlfUDg4VkQ1MjlyTkNyck40OGFmcHJ6LVZGcDFMak9iQzBlcEhoNTlEX1I2ekxMTkxqVktmNndqZ2dZOGNrcW9nU01lQkJya0hoYW1EYzNWSE5COFhGWThreEhQT2c1dHlYSFdIUWdzV0tRQlhyamV6YVRwUG53X0VWa2ZkQ2IyX1RnR2NsUlpvMEtiOUdlZno2a3lBenJTTEE1Yl9kdnJ6Q1ZGQXlxdzVLTlFmLWVEMkE?oc=5",
+      "topics": ["AI copyright", "litigation", "AI training"]
+    },
+    {
+      "title": "Third Circuit skips redo of landmark AI copyright case",
+      "summary": "The Third Circuit Court of Appeals has declined to rehear the Ross Intelligence AI copyright case, cementing its earlier ruling on the use of copyrighted legal data to train AI. The decision is widely regarded as a landmark outcome shaping how courts approach AI training and fair use. Ross Intelligence had sought a full panel rehearing after losing its appeal.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1h5ZHRNSVhmeV9jZG9YNFpYVU1RWGtjRzVqQ21wZkVaaGoyc1JlNUJVeWF1b25VYV91ZzRpOF9wRU9qOHowM19kWFFBSHVIeUNNcy0xLWx1ODJhdFhCMXJzMURJa19ZeFNXM2czQ1g0ZnpyZGRuODRweWRTSk9mQ1NZY1dmZ0VkeFVuYlpRbw?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "OpenAI challenges reach of Indian copyright law over overseas AI training",
+      "summary": "OpenAI is contesting the applicability of Indian copyright law to AI training activities conducted outside India, in a case that could have significant implications for how national copyright regimes apply to globally operating AI companies. The dispute centres on whether training carried out abroad can be subject to Indian law when the resulting products are deployed in India. The case is being closely watched as a test of jurisdictional reach in AI copyright enforcement.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGVqOGQtZmZleFdhUlVtbnR1SkVVLW9ndjlfX1VNdmJJTDM0Mmc5N2RrN1JmdGU1akstOTBFOGZsNUt3ZlBDazFiaWM1X0s3Umtkczk0azE4cXM4dGl5SVA1N2ROWFhIZS1xb0FIMnZYakIyM0hZdUF3cUlTNUxNVHR5WjdONVFGd1pVeFJDb2UxeE10ZEFhTjhWWlNvZktIbTRmZVVn?oc=5",
+      "topics": ["AI copyright", "AI training", "policy"]
+    },
+    {
+      "title": "Udio ordered to give Sony sample of AI music logs in court",
+      "summary": "A court has ordered AI music generation company Udio to hand over a sample of its AI music logs to Sony as part of ongoing litigation over alleged copyright infringement. The order represents a significant discovery development in the music industry's legal battles against generative AI platforms. The case is one of several brought by major record labels against AI music generators.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFVubHRQRnhMTWV6bjBLT0g5UUtKOGYxNWtqa2ViT05nMUNsQmV2VVFIZVE3R053UUNwZ19DamhFNm9rUjd3NVRrc1FucFB2RFdydDdEdFBBLWNDYWZwS29hWWpZRHlQR244c29Tbk9PbzZkU3U0SEszTDZ6Q3M0Uk9wUnhHWExvcUZCaGdTOWo2Y1l1dllxYkdRUTF5bVF3dGtRNUpaRDJ6cElTYm80Sndhal80RzhqNGZQM3V3?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "UK copyright rules 'pushing AI-powered research abroad'",
+      "summary": "Researchers and AI developers are warning that the UK's current copyright framework is driving AI-powered research activities to other jurisdictions with more permissive text and data mining exceptions. Critics argue the rules place the UK at a competitive disadvantage compared to the EU and US. The story highlights ongoing tensions between copyright protection and AI innovation policy in the UK.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1BLY19xLTJ2Wm5xUjZaTmpUU0o1Sjl0TnFoOTBydlhhb3ZMU3d2QlpBcEljQW9KMlQ4OHh6d3NZQVdNcWo1SUJGMTl6cHdWR0RTczNvcWpYTkN2c3JsNWxhU291QXpNLXFCZ19EWGljVklDNElhRHY4T0J3enBNYkpMYVRDX0ZCdnFjYjZnX0FDOFhwMHJ3TmU2ME93RHUwQkR5MUgwb2ZEQW1iRF9mdEd4b212dE95NFFmZVg0Z1htSjA?oc=5",
+      "topics": ["AI copyright", "policy", "AI training"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "AI Scrapers Drain Publisher Traffic as Antitrust Questions Mount",
+      "summary": "Publishers are reporting significant traffic losses attributed to AI web scrapers, with antitrust questions emerging around the market power of AI platforms that consume content without compensation.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3hJazBFTTdrMkhaVjhZa1Zudjg0T3FWd2MxYmFnUjNWRy1yLWZMc2lYZDZXT3IwZnd3N0VMN0RkOXcyLTFxTFdyeHQ1aXlXcWpTZkpIRDJFM2Y3ZnVVTnpyT1lfb3pHYTBIOEFFTUIwOEx3VEE3Qm5WdnpaaFpEdmhCbDYtSFQyQ1pYRUMxZ2Zadk9WRUJRcWl3NTc5V3dBck1pWk1nYW1icnJBblFlYXI1bnUtTUVKTERZV3BTQQ?oc=5",
+      "topics": ["AI copyright", "book publishing", "licensing"]
+    },
+    {
+      "title": "From Goncourt To AI: Rethinking Authorship And Copyright In French Law",
+      "summary": "An analysis of how French copyright law is grappling with questions of AI authorship and originality in the context of generative AI, drawing on the country's strong author-rights tradition.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdUVDMUVnTjQ5bktLVThtNTU1Z25ncEpBZlhQY0dXQlljdUozQlhGenhtN2RDNURHbUhvMEh2cHE1ZEpSVUwzR3NSOXBCenlwUmlWaVhKSWtYZkpkRFFnc1dwU0g3WFZJY0ZrRWg1aUsyMzNMaVBrVTVYeEd1UmlwWGhWY0wyNEtveGFreVYzdkEyNU5jYnhRcWxvRDlfekpBVWM0eWhQV1d2bnVpdHZRa0cxalQxT2NLakd2aGdIb0xNN29FaTFmR3ZEZVZaOUhoa2hVcg?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "AI Watermark Laws and IP Rights in California",
+      "summary": "An overview of California's emerging legislative framework around AI watermarking requirements and their implications for intellectual property rights in AI-generated content.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnRVZFBfMnR4bFg3b21BSjFGcUxFODE3SFZwT1NCbC0zYy1sZGN2ZGphTG1yWFY3ZngybGhOSWV0ZWNGOU9mZUd6dWo2aEdneU5hQ1FveXNUdzkyaWRXbTlXY09mYkVjQ2lHV1dtTUlnMzc2RVcwRW5hZmJrMzNWV096T1o5OXRYbW8xU2VWN1haU2s?oc=5",
+      "topics": ["AI copyright", "policy", "software"]
+    },
+    {
+      "title": "MIT's Microsoft patent suit points to a new wave of AI hardware litigation",
+      "summary": "MIT's patent infringement lawsuit against Microsoft is being seen as a signal of growing AI hardware litigation, as institutions seek to enforce IP rights over technologies used in AI systems.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYml5TVYwX2xQRkY0RXE2SXppN3p6bnVyWVJiSi1OSnU1WUF6a1NCSVZWRUxoTHQzWV9jR3YyTklXUkhJUlo0T0hDUm1VZUFqMHFiM2RyN2lrWGt2NjYzd0ZMVFA1ZkNwMmd2OEdCQTNOTkZDMXZCdUJDY25SWHFUSGR0bXl2d2VEWlR0SGlscG9oZG1pVVhLb2NrYl90TDNqY25LYQ?oc=5",
+      "topics": ["litigation", "software", "AI copyright"]
+    },
+    {
+      "title": "Siri AI gains live news access from BBC, CNN and over 20 global publishers with direct source links",
+      "summary": "Apple has partnered with more than 20 global news publishers, including the BBC and CNN, to provide Siri with live news access and direct source attribution in AI-generated responses.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS0tqTFhBWXdMR052UnJTWnR6ZVZBdUFScG1IQ0VPbmU5U3gzaDU1eE1kUWNndmRWZkpkWnU3RUhRd2RyOHNPNGV1UWNTU1MwaVJWR0ZnY2FFNklleXBrUHh3ODZVQ0JQd3BKbEI1bTlyWEo1cUtETWVnbWE1WlljT09XVQ?oc=5",
+      "topics": ["licensing", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "Grassley, Lee and Fitzgerald seek DOJ-FTC study of academic publishing",
+      "summary": "US senators have called on the DOJ and FTC to investigate competition practices in academic publishing, raising questions about market consolidation and access to research.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakJRb2hBWjNyR2poWlVWWjludFppenZaMlRpMXBRZVJVbXZKdVJJRVZrSVFIRnNrRUVaOHJvY2liZ3VSQmcyVVg0TEE3X2JqbUxHMjh4aUU3d1A0YUplVEJwSDZaZXFlZm5Od2hDaml1RV9iRjk4Rzg0bS12aHhnUHNWTW5aSGw0MDhz?oc=5",
+      "topics": ["academic publishing", "policy"]
+    },
+    {
+      "title": "Ingram Content Group to Look for a Buyer [Metered]",
+      "summary": "Ingram Content Group, one of the largest book distribution and publishing services companies, has announced it is seeking a buyer, a move that could significantly reshape the publishing supply chain.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/industry-deals/article/101914-ingram-content-group-to-look-for-a-buyer.html",
+      "topics": ["book publishing", "licensing"]
+    },
+    {
+      "title": "Can Billionaires Blog AI Laws Into Existence?",
+      "summary": "An examination of the influence wealthy tech figures are exerting over AI policy and legislation through media and advocacy, raising questions about democratic accountability in AI rulemaking.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jRzVXdjVFZ1MyRzJEVUkybmhsdzhyNmdaWHFuMmd0OTdHQXRoUzJ3cEdUT0Z2cXJEMzZzaVZfYlppaVhYUDBpbVV1RGowcG9rQkFaQm5xc1pPTUktUVg5YXVUUE5jbkxUVkN6TTZjcG16dFcwTWc?oc=5",
+      "topics": ["policy", "AI copyright"]
+    }
+  ]
+}
