@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI has published a detailed look at the growing enterprise and consumer demand for its most capable AI models, arguing that access to frontier intelligence is becoming a core business requirement. The post outlines how organisations across sectors are integrating advanced AI into decision-making and operations. It positions frontier AI as a strategic resource rather than a productivity tool.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "topics": ["OpenAI", "generative AI", "AI industry"]
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "summary": "OpenAI has significantly reduced the price of its Dots personal AI assistant feature, cutting the monthly cost by $80, as part of a broader redesign of its ChatGPT Plus mobile offering. The move signals increased competition in the AI assistant market and a push to widen consumer access to premium features. The changes were announced alongside a redesigned ChatGPT mobile interface.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "topics": ["OpenAI", "ChatGPT", "AI personal assistant"]
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google has launched Gemini 4, a new voice model it claims is faster than its predecessors and capable of beginning to respond before the user has finished speaking. The model represents a step forward in real-time conversational AI, with Google emphasising reduced latency as a key differentiator. The launch intensifies competition with OpenAI's voice and assistant products.",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "topics": ["generative AI", "large language models", "Google"]
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI's Emissions [Metered]",
+      "summary": "A new human rights complaint has been filed targeting OpenAI over its environmental emissions, arguing that the carbon footprint of large-scale AI infrastructure poses risks to human rights. The complaint adds to growing scrutiny of the energy demands of AI data centres and the broader climate implications of the generative AI boom. It raises questions about corporate accountability for AI's environmental impact.",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "topics": ["OpenAI", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "Beyond disclosure: making peer review accountable in the AI era",
+      "summary": "A new analysis calls for stronger accountability mechanisms in academic peer review as AI tools become more widely used in research and manuscript preparation. The piece argues that simple disclosure requirements are insufficient and that journals need to develop more robust frameworks for assessing AI's role in submitted work. It reflects wider concerns about research integrity in the age of generative AI.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajNiZFVTVmJ3ZzdLdk5fQ0dwdXlrWHFocjNCVHpsNktHYTF3ZDFJNHhWREJHN2gxZV9aNm91NnRadkM4ZUU2cWNNbTNlVXRzNS1zaWlOdWVnS3VlQmpJZWEycUdCR25GZ2d5NTdMTkJQVU5WZ0lCODFjaVFhV0VoWGtpY3dGVzJFeTNfS2NGZ1pDdk1sNzdILVI1Z1VFRE5Gd3R5N0xfYUxjcEhfYzAw",
+      "topics": ["academic publishing", "research integrity", "AI ethics"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now) [Metered]",
+      "summary": "Wired reports that current AI systems have not yet demonstrated the capacity for meaningful self-improvement, tempering concerns about runaway recursive self-improvement scenarios in the near term.",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "topics": ["AI safety", "generative AI", "large language models"]
+    },
+    {
+      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+      "summary": "NVIDIA CEO Jensen Huang participated in an agent safety panel at GTC Washington DC, discussing responsible deployment of AI agents and the safeguards needed as autonomous systems become more capable.",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "topics": ["AI safety", "AI industry", "AI ethics"]
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All [Metered]",
+      "summary": "Wired examines the growing case for running AI models locally on personal devices, arguing it could address concerns around privacy, energy use, and dependence on large cloud providers.",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "topics": ["AI ethics", "user privacy", "generative AI"]
+    },
+    {
+      "title": "Further EU AI Act provisions come into force",
+      "summary": "Additional provisions of the EU AI Act have now taken legal effect, marking another milestone in the phased rollout of Europe's landmark AI regulatory framework.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXBUVEc2dVE4OUw3ODNMZjNPZUtBUmViT3hfd2FsOTgzNlpQS3ZYNGlxR2RYSnBKRlBka0pOc0NQN2ZwTzQ4VFFQUGFIeXoxUEdwSnlEb3dCZmNldWdZX2N1aThTdjhXNlJFSGNBZU1sa1N1VzY0bkRaaTZXd2pWQWx4ZV9oSS1FemVTVVRoLTVqdWhCNTZmakVuajlENjA",
+      "topics": ["AI regulation", "AI governance", "generative AI"]
+    },
+    {
+      "title": "Instagram bans 'unlabeled realistic AI content' from recommendations",
+      "summary": "Instagram has announced it will remove unlabelled realistic AI-generated content from its recommendation systems, tightening its content policy as concerns about AI deepfakes grow.",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "topics": ["content policy", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban [Metered]",
+      "summary": "Despite EU regulatory restrictions, apps that use AI to generate non-consensual nude images remain accessible across Europe, highlighting enforcement gaps in the bloc's digital rules.",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "topics": ["AI ethics", "AI regulation", "content policy"]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "OpenAI has joined a joint statement from major technology organisations calling for an accelerated transition to post-quantum cryptography to protect AI and digital infrastructure from future quantum computing threats.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "topics": ["AI safety", "OpenAI", "AI infrastructure"]
+    },
+    {
+      "title": "How Leave a Nest's CIO caught an outdated slide with his dot",
+      "summary": "OpenAI's customer story blog features how Leave a Nest, a science communication company, is using ChatGPT to improve internal workflows and catch errors in research presentations.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "topics": ["OpenAI", "ChatGPT", "AI industry"]
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "summary": "Google has introduced new features to help users surface preferred websites more easily across Search, Discover, and its AI Mode, aiming to give users more control over their AI-assisted browsing experience.",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "topics": ["AI search", "Google", "generative AI"]
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "GameMaker has adopted the same AI content policy as the Godot engine, restricting AI-generated contributions to its codebase in a move aimed at establishing industry-wide consistency on AI use in open-source game development.",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "topics": ["AI ethics", "content policy", "generative AI"]
+    }
+  ],
+  "ethan_mollick": null
+}
