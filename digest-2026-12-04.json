@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "How we measure alignment",
+      "summary": "OpenAI has published a detailed account of how it measures alignment in its AI systems, outlining the methods and frameworks used to evaluate whether models behave in accordance with intended values and goals. The post represents a primary-source disclosure from OpenAI on one of the most closely watched questions in AI safety. It is directly relevant to ongoing debates about how frontier labs assess and ensure safe AI behaviour.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "topics": ["AI safety", "AI ethics", "OpenAI"]
+    },
+    {
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "summary": "Goldman Sachs reports it is observing early evidence that AI is beginning to displace workers in the US labour market, marking a potential inflection point in the debate about AI's economic impact. The findings suggest the transition from theoretical job disruption to measurable employment effects may be underway. This follows years of warnings from economists about automation's long-term effects on the workforce.",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "topics": ["AI industry", "generative AI", "business"]
+    },
+    {
+      "title": "Anthropic Targets India's Growing AI Market with New Lab Planned for 2027",
+      "summary": "Anthropic is planning to establish a new AI lab in India by 2027, signalling a strategic push into one of the world's fastest-growing technology markets. The move reflects broader competition among frontier AI companies to expand their global footprints. India's large developer base and increasing government investment in AI make it an attractive destination for major labs.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkxkT0twZi1yMmFmWndaZnRDZFFtTUt2UVBRU1l2X3pNRTlMT0RzSFpGUURWYTBqQVk0ZzYxVERxT3cxVWM2MHJfMWxSSnpJdk1qTHBmUDJ1emZIU25fY3JlcWtpSUQzQmRUY3lhUXZKU1doVElXQ0EzYU1kM3RMX042YTlCbEpiWnBXWlRkT2pyUVcyTVVlY1MwRUNtUW9yckdJaQ",
+      "topics": ["Anthropic", "AI industry", "generative AI"]
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit has partnered with OpenAI to develop NightFalcon, a system designed to secure complex AI-powered workflows within the financial software company's products. The customer story, published on OpenAI's official blog, details how the collaboration addresses security challenges arising from deploying AI agents at enterprise scale. It illustrates the growing demand for safety and governance tooling as businesses integrate large language models into sensitive financial operations.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "topics": ["OpenAI", "large language models", "AI safety"]
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "summary": "MIT Technology Review examines how organisations are rethinking governance frameworks as AI systems are deployed at increasing scale across industries. The piece explores the structural and policy challenges companies face when moving from AI pilots to enterprise-wide rollouts. It highlights growing pressure on both businesses and regulators to develop more robust oversight mechanisms. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "topics": ["AI governance", "AI regulation", "AI ethics"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "Anthropic, OpenAI, and other organisations have joined CISA in calling for an immediate transition to post-quantum cryptographic standards, citing growing risks to current encryption systems.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "topics": ["AI safety", "Anthropic", "OpenAI"]
+    },
+    {
+      "title": "OpenAI customer story: Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Law firm Pillsbury has worked with OpenAI to develop AI tools that give lawyers faster access to the firm's institutional legal knowledge, illustrating enterprise adoption of LLMs in professional services.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "topics": ["OpenAI", "large language models", "legal"]
+    },
+    {
+      "title": "Sanders Declares a National Emergency on AI",
+      "summary": "Senator Bernie Sanders has called for a national emergency declaration on AI, warning of the technology's potential to concentrate economic power and displace workers at scale.",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "topics": ["AI regulation", "AI governance", "AI ethics"]
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is facing a formal human rights complaint related to the environmental impact of its AI operations, adding a new dimension to scrutiny of the company's social responsibilities.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "topics": ["OpenAI", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "summary": "MIT Technology Review explores how organisations are designing AI systems to support both autonomous and human-collaborative modes of working, with implications for productivity and oversight. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "topics": ["generative AI", "AI industry", "large language models"]
+    },
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "summary": "The NSA has issued guidance urging organisations to begin migrating to quantum-resistant cryptographic algorithms immediately, amid concerns that advances in AI and quantum computing could compromise current encryption.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "topics": ["AI safety", "AI compute", "technology ethics"]
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "The Verge tested agentic AI shopping tools over Black Friday and Cyber Monday, finding that current systems fell short of delivering reliable, useful results for real-world purchasing tasks.",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "topics": ["AI personal assistant", "generative AI", "user interaction"]
+    },
+    {
+      "title": "NVIDIA's Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "summary": "NVIDIA's quantum computing lead outlines how recent breakthroughs in error correction and simulation are bringing practical quantum computing closer, with implications for AI infrastructure.",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "topics": ["AI compute", "AI infrastructure", "AI industry"]
+    },
+    {
+      "title": "Google has a new game-making tool for 'co-creation' with AI",
+      "summary": "Google has launched Pillowfort Labs, an experimental AI-powered tool that allows users to co-create games with AI assistance, marking a new application of generative AI in interactive media.",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "topics": ["generative AI", "AI industry", "Google"]
+    },
+    {
+      "title": "Jensen Huang's Story Keeps Changing [Metered]",
+      "summary": "Wired examines inconsistencies in NVIDIA CEO Jensen Huang's public accounts of key events, raising questions about the narratives surrounding his leadership amid ongoing scrutiny.",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "topics": ["AI industry", "leadership", "AI compute"]
+    }
+  ],
+  "ethan_mollick": null
+}
