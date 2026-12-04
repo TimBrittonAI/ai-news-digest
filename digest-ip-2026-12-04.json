@@ -1,0 +1,84 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Ross Intelligence loses AI copyright rehearing bid in Thomson Reuters case",
+      "summary": "The Third Circuit Court of Appeals has declined to rehear Ross Intelligence's appeal in the landmark AI copyright case brought by Thomson Reuters over Westlaw training data. The original ruling, which found against Ross on fair use grounds, now stands, cementing an important precedent on the use of copyrighted legal content to train AI systems.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPek9UOVc2ZVRUYnpJcUV3eUpobGxDTTJFcjBZU1cwbk9JUHJUWHRHQThzU1ZvbGNBYkZvUW5vdmdyODNTM0Q4cy1CM3N0VXpoV2R4X0JEM09MVDJGbm1xTS1pcmhBTU9DamFvYWxhdjFZa201RmpmaUZ2MlFteVcxNTNmVzltUFJlTjgzcDNtdFMwajZCX3NQNEExTnA3ODhfRUd5Y2wtWUN1aERnNm1fTQ?oc=5",
+      "topics": ["AI copyright", "litigation", "legal publishing"]
+    },
+    {
+      "title": "Creative industries tell UK government to force AI firms to reveal training data",
+      "summary": "Creative industry groups have called on the UK government to appoint a copyright watchdog and require AI companies to disclose what copyrighted material they use to train their models. The demand comes amid ongoing UK policy debate over proposed changes to copyright law that would affect how AI firms access published works.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NeEtpYUt0ZGNuNS1LcDh2MzQwUW56QXJNNnhZRXNuUC1rdmhpMktfcTgwWWMtc25CdFdPaVh5ZUQ0bURvV3dMZS1NNlRHekJfdzZMSW9BREhNQi1VcUNJOUJMLWxJRmgyZXhNOTNwdjZIZWJNQkpTQU1TaWs?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "News Corp, Brave end US copyright dispute over news article scraping for AI",
+      "summary": "News Corp and browser maker Brave have agreed to end their US copyright lawsuit concerning the scraping of news articles for AI purposes. The settlement closes a case that had drawn attention to the legal risks AI companies face when indexing or summarising published news content without authorisation.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDdBNGhXZklIRDY4MEhwQW1sUUZua2ZNNkkyYzZJQnJKakduMXM2bzM1Zy1YdGtsaVpfR2RiN096S1kzSDdDcWN5eE1iMko2Q2loTG1lZ3NPUUdGa2wyM3BDMmJHNjBlMERXNXlsckg0QlV4dmc5Uk5nek9SaGp6RTVoalhCNEhVenE5bUcxMFZ1aFdPbDI0U0pfNmFDV3RkVnlrWGhhZWYyZjlzTWc5WHJ4c1lHY2dfR3pEQjJFUjc?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "German Photographers Take on Stability AI in Major Copyright Test Case",
+      "summary": "A group of German photographers has launched a significant copyright test case against Stability AI, challenging the use of their images in training generative AI models. The case is being watched closely as a bellwether for how European courts will handle AI training copyright claims from visual artists.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVFTLUpnS3NRX1NvMHRDU0FJb2xUaFpOVEhjY3lxcGNLdmNzZ09EQlZyNUlPc2c4MUluWW5QQ29sUUU1QkVZYjc2c0RyV3RrblYzTEFJQnExSF9uMUtEZENBVGNfN2hsN1ZMU0Mtcm1VM0lWYnk1ekVqSVJIQmw5LUJVM3hRZ3JuR2dESVhXMm5GblIzR3FLM2tqcnc3TUxRNms0OExxZw?oc=5",
+      "topics": ["AI copyright", "litigation", "EU law"]
+    },
+    {
+      "title": "PRS For Music joins Koda in Danish legal action against Suno",
+      "summary": "UK music rights body PRS For Music has joined Danish counterpart Koda in legal action against AI music generation company Suno, alleging copyright infringement through the use of protected music in AI training. The case expands the growing international litigation front against generative AI music platforms.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTd5MjBGWkNYdXRiRG0xRS14ZDdTT1o0d3c0X3gydDc1X19iV3ROYzZiODdSYXRZQkx5NHNIMGU2b2xOZzhzcU84NFpmdERVMVNENTBHYlNJSmV1R0tLa21teDlMS0kxVG1jaEVrZDZ6VTlsU3hoNjY2M3lyd1RNVVZab29rTnpkN1JkRTVGcTNFNFB4Q1dfNHR6T0taVkJCUHFPazNSTHhtZzJHMUE?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "OpenAI challenges India's copyright law over overseas AI training",
+      "summary": "OpenAI is pushing back against Indian copyright law provisions that could affect how it trains AI models using data sourced or processed outside India, raising questions about the extraterritorial application of national copyright frameworks.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFNzR1l6RTBWX0FOQmhNVkF6Y0xxajJ5eEI4dFJiWnJYRFZVZEdrcUN4cTVvc0pPYjFjQTB5MTNFTm5BNUxXT3FMSUpsZV9KQVFXNVdFV1JnM1hJYWtwZ0FLSDZTd0wxdlJ3TDRGY1k1MmdwYlRNY09xNnFIWmpWUHB1LURtZVJnamdPSE1vTEdldEdWdVpab011Zw?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "Udio ordered to give Sony sample of AI music logs in court",
+      "summary": "A court has ordered AI music platform Udio to provide Sony with a sample of its AI generation logs as part of ongoing copyright litigation, marking a significant discovery development in the music industry's cases against generative AI companies.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFVubHRQRnhMTWV6bjBLT0g5UUtKOGYxNWtqa2ViT05nMUNsQmV2VVFIZVE3R053UUNwZ19DamhFNm9rUjd3NVRrc1FucFB2RFdydDdEdFBBLWNDYWZwS29hWWpZRHlQR244c29Tbk9PbzZkU3U4SEszTDZ6Q3M0Uk9wUnhHWExvcUZCaGdTOWo2Y1l1dllxYkdRUTF5bVF3dGtRNUpaRDJ6cElTYm80Sndhal80RzhqNGZQM3V3?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "Australia's planned AI copyright shake-up in doubt as Coalition declares it's 'not convinced'",
+      "summary": "Australia's planned reform of copyright law to address AI training is facing political uncertainty after the opposition Coalition said it is not convinced by the government's proposals.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2lWUmhPN3hZcWdLMGt3eDJTekFLQ3lLS1JTcXU4YW9ocXR6M3BuemdDZC1iamN0bXpUU3RWLXJ1N1ptVXF4Q3FFQk5hRW1QeFhjVGNMZFZzWnNDT0U4RzBlYjdtNVhpbk5feDkzNi1tbEhPMmlaMTUyMnpqaXppbXdsLWZyelFsWWVCTG1KY2p1ZTZrZ0h3YkdGWkNuX29iYTAtTWpR?oc=5",
+      "topics": ["AI copyright", "policy", "EU law"]
+    },
+    {
+      "title": "AI Scrapers Drain Publisher Traffic as Antitrust Questions Mount",
+      "summary": "Publishers are reporting significant losses in web traffic attributed to AI scraping and answer-engine behaviour, with antitrust questions emerging around the market power of AI platforms over content creators.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3hJazBFTTdrMkhaVjhZa1Zudjg0T3FWd2MxYmFnUjNWRy1yLWZMc2lYZDZXT3IwZnd3N0VMN0RkOXcyLTFxTFdyeHQ1aXlXcWpTZkpIRDJFM2Y3ZnVVTnpyT1lfb3pHYTBIOEFFTUIwOEx3VEE3Qm5WdnpaaFpEdmhCbDYtSFQyY1pYRUMxZ2Zadk9WRUJRcWl3NTc5V3dBck1pWk1nYW1icnJBblFlYXI1bnUtTUVKTERZV3BTQQ?oc=5",
+      "topics": ["AI copyright", "book publishing", "policy"]
+    },
+    {
+      "title": "Design, Not Content, Is the New Battleground for Technology Law",
+      "summary": "Legal commentary argues that the emerging frontier in technology IP disputes is shifting from content copyright to design rights, with implications for how AI-generated outputs are assessed under intellectual property law.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1dIbUVYMTkzaTBWcUFnMFZlN3hzRXZIMWNiUE9BckxKd0E1amV0dVFmcFVXNm9FU05QTS1OWDYwM3h4NThwMnNuSUdXRzRoOTdrbmRPQVZ4LS1IRjFOUDFvYmptUXdxaTBaY1B1NzlELWxkU1F6VVE0WXJmMmw4b2tHc19GUnJwRHpYN3I5Z0E2T0hpaEFHQ3Jfa0x6bzBxZFExUUNEUFFwdWx3S1RYeHJuZHhXUmdBVmZjM0FGczIyWGR1U0pSU2lR?oc=5",
+      "topics": ["AI copyright", "software", "policy"]
+    },
+    {
+      "title": "The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027",
+      "summary": "The Scholarly Kitchen reflects on the major unresolved questions in scholarly publishing from 2026, including AI's impact on research integrity, copyright, and the future of academic communication.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/",
+      "topics": ["academic publishing", "AI copyright", "policy"]
+    },
+    {
+      "title": "Market Dilution or Market Delusion—Part 1: Competition Is Not Infringement",
+      "summary": "A legal commentary piece examines the distinction between market dilution caused by competition and actionable copyright infringement, with relevance to AI-generated content that may compete with but not directly copy original works.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQl9Kaml3UExhZDRIZkx3WHg4bmM0OTctVEdYalJqNkFvaTYxRTRudVhYTVBvMEc0MnZyWjhqZzc4LUI5RjZzdUd2aXNmSmtIWEdNbl9wNmtZZjdma1JpLVJnSWMyZlpBN0Jiemc2dlJZZk9BTE80cGNfdVZ2a0JyWHM1cGtNakxKc1dLaEVuVDhUM0F2OTZ2STQ5VEdNUkNlRW1wVVVYZ0JTRkxacGc?oc=5",
+      "topics": ["AI copyright", "litigation", "policy"]
+    },
+    {
+      "title": "Green Book Alliance Weighs AI's Environmental Impact [Metered]",
+      "summary": "The Green Book Alliance is examining the environmental costs of AI systems used in publishing, as the industry weighs sustainability alongside the legal and commercial implications of AI adoption.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101913-green-book-alliance-weighs-ai-s-environmental-impact.html",
+      "topics": ["book publishing", "AI tools", "policy"]
+    }
+  ]
+}
