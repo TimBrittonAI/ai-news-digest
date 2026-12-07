@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+      "summary": "A US appeals court has overturned an earlier OpenAI win, reviving a copyright lawsuit brought by news outlets over the use of their content to train AI models. The decision reinstates claims that had previously been dismissed and marks a significant procedural victory for publishers pursuing AI copyright litigation. Multiple outlets reported the ruling, confirming it as a substantive appellate development.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE0em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ",
+      "topics": ["AI copyright", "litigation", "news publishing"]
+    },
+    {
+      "title": "Ross Intelligence loses AI copyright rehearing bid in Thomson Reuters case",
+      "summary": "The Third Circuit Court of Appeals has declined to rehear Ross Intelligence's appeal in its AI copyright case against Thomson Reuters, leaving intact the ruling that Ross infringed Westlaw's copyright by using its legal headnotes to train an AI legal research tool. The refusal to rehear the case represents a further consolidation of Thomson Reuters' legal win in a closely watched AI training copyright dispute.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa20xUXVwSWw4YzYwYlpreTBicUdfNTFYU05XaU0weEd5Z3RvQUlraGVoa0FQV09DZS1PRndiVk1BYTBXQUNWdW00T0JNM01JUEh0QmIxbEcwRFkwTU1ybkY1MEtZSGszc19ZV0pxUWtOaGtoR25pQldDOF8xcmtfdlRWZlJDSmRuc1BkcmZTcnhHaUpyQ3B2eVVRakRnOVdIU3JnWW43MzJyQm8zMlI0MFJDalo",
+      "topics": ["AI copyright", "litigation", "legal services"]
+    },
+    {
+      "title": "German Photographers Take on Stability AI in Major Copyright Test Case",
+      "summary": "German photographers have launched a significant copyright test case against Stability AI, challenging the use of their images in training generative AI models. The case is being watched closely as a potential landmark ruling on AI training data rights in European jurisdictions.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVFTLUpnS3NRX1NvMHRDU0FJb2xUaFpOVEhjY3lxcGNLdmNzZ09EQlZyNUlPc2c4MUluWW5QQ29sUUU1QkVZYjc2c0RyV3RrblYzTEFJQnExSF9uMUtEZENBVGNfN2hsN1ZMU0Mtcm1VM0lWYnk1ekVqSVJIQmw5LUJVM3hRZ3JuR2dESVhXMm5GblIzR3FLM2tqcnc3TUxRNms0OExxZw",
+      "topics": ["AI copyright", "litigation", "image rights"]
+    },
+    {
+      "title": "Creative industries tell UK government to force AI firms to reveal training data",
+      "summary": "UK creative industries have called on the government to mandate transparency from AI companies over what data was used to train their models, and to appoint a dedicated copyright watchdog. The push comes amid ongoing UK policy consultations on AI and copyright, with creators arguing voluntary measures are insufficient.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NeEtpYUt0ZGNuNS1LcDh2MzQwUW56QXJNNnhZRXNuUC1rdmhpMktfcTgwWWMtc25CdFdPaVh5ZUQ0bURvV3dMZS1NNlRHekJfdzZMSW9BREhNQi1VcUNJOUJMLWxJRmgyZXhNOTNwdjZIZWJNQkpTQU1TaWs",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "PRS For Music joins Koda in Danish legal action against Suno",
+      "summary": "PRS For Music has joined Danish rights body Koda in legal action against AI music generation company Suno, expanding the international front of music copyright litigation against AI firms. The case centres on the alleged unauthorised use of copyrighted music to train Suno's AI model.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTd5MjBGWkNYdXRiRG0xRS14ZDdTT1o0d3c0X3gydDc1X19iV3ROYzZiODdSYXRZQkx5NHNIMGU2b2xOZzhzcU84NFpmdERVMVNENTBHYlNJSmV1R0tLa21teDlMS0kxVG1jaEVrZDZ6VTlsU3hoNjY2M3lyd1RNVVZab29rTnpkN1JkRTVGcTNFNFB4Q1dfNHR6T0taVkJCUHFPazNSTHhtZzJHMUE",
+      "topics": ["AI copyright", "litigation", "music rights"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Ontario Court of Appeal Lets OpenAI Copyright Case Proceed in Canada",
+      "summary": "Canada's Ontario Court of Appeal has allowed a copyright case against OpenAI to proceed, adding another jurisdiction to the growing international litigation landscape around AI training data.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zMjktMnJucFVvSzNsVFZjdUI5OWFNY1hDXzkydWZpY2wzWm02aGwzeXI3d0VRSE5vdGFScFR4UkxWWEdCZFozNm1aemhzOWEyaW1JT3MtZkVsMkE",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "News Corp Ends Legal Battle With Brave Over AI Copyright Claims",
+      "summary": "News Corp and browser maker Brave have agreed to end their US copyright dispute over the scraping of news articles for AI purposes, with both parties moving to dismiss the case.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUFqd1N3eXNpcWc3UGlKaW9qVUpjVjV0MEtWZUxRc2VCSU1SaWZDSEdPRGlQNV8yNDFrQl9TOEhSR3BfTG1SX3lPaXRPa29BTXpGU0pCY2Zqcmk5N3VKUVFLbW5oOHNnV25lS2syUUQtdTdjWDFPV2JEVmN5Q1NtZ01aUkNrWWpuTjVpTHA0RU9vOGFIcnZweERFZ1lrX3J6bVRSVjVtTno",
+      "topics": ["AI copyright", "litigation", "news publishing"]
+    },
+    {
+      "title": "Australia's planned AI copyright shake-up in doubt as Coalition declares it's 'not convinced'",
+      "summary": "Australia's proposed reforms to copyright law to accommodate AI training face political uncertainty after the opposition Coalition said it is not convinced by the government's plans.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2lWUmhPN3hZcWdLMGt3eDJTekFLQ3lLS1JTcXU4YW9ocXR6M3BuemdDZC1iamN0bXpUU3RWLXJ1N1ptVXF4Q3FFQk5hRW1QeFhjVGNMZFZzWnNDT0U0RzBlYjdtNVhpbk5feDkzNi1tbEhPMmlaMTUyMnpqaXppbXdsLWZyelFsWWVCTG1KY2p1ZTZrZ0h3YkdGWkNuX29iYTAtTWpR",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "AI copyright fix could bypass Australia's schools, school body warns",
+      "summary": "An Australian education body has warned that proposed AI copyright reforms could exclude schools from key exceptions, potentially disadvantaging educational institutions in their use of AI tools.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzE0SHllUkRjMEt0OWFmNGtkWXMtdmhYSm05aGlqVlJpOXNxYVhsYWxtMWJlWkR2LWs3ZVhXRDN5Y2c0ZElVQk0yaVZaZTR5RTBCM0NOcGlFZ0NtSklRYVZTaFpPRVlsN25BOXgtTTRET2NreHF5Z0F4VWlCZW54QXRsaEVpY3hCVWtydzc5U2dCTFhWcVlOazMtZjA0ejJadGZQODhkOUFaU1Q1cXZ3OW9CaDAxTkU",
+      "topics": ["AI copyright", "policy", "education"]
+    },
+    {
+      "title": "OpenAI challenges India's copyright law over overseas AI training",
+      "summary": "OpenAI is pushing back against India's copyright framework as it relates to AI training conducted outside the country, raising questions about the extraterritorial reach of Indian IP law.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFNzR1l6RTBWX0FOQmhNVkF6Y0xxajJ5eEI4dFJiWnJYRFZVZEdrcUN4cTVvc0pPYjFjQTB5MTNFTm5BNUxXT3FMSUpsZV9KQVFXNVdFV1JnM1hJYWtwZ0FLSDZTd0wxdlJ3TDRGY1k1MmdwYlRNY09xNnFIWmpWUHB1LURtZVJnamdPSE1vTEdldEdWdVpab011Zw",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Raw Story scores major legal victory in copyright battle with OpenAI",
+      "summary": "Raw Story has won a significant legal ruling in its copyright case against OpenAI, marking another court development in the wave of media publisher litigation over AI training practices.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xanl4RjNLbmNQUkpMOTlGN1F2aUhuOGhacWJQNV93RkFsS2UyMURxLW10VmlsOTZlTjFvcG9PWVFGUTJHbzRWMnFwVTRQbmNxM3dwcThB0gFoQVVfeXFMTVdoRWUxMElLS2xfRHhYUS1PZzNFRERkdUdxcHVrUlVNWGYxREg1MXcxQU93XzRDd1h6aHRUQ2xmU2dwYjRwWENjNFBwcF9GMkl5ZXk3Yk5VcHVKTFlDQmRoRm93dUhwMTQ",
+      "topics": ["AI copyright", "litigation", "news publishing"]
+    },
+    {
+      "title": "AI Detection Tools Like Pangram Spark Publishing Scandals in Canada",
+      "summary": "AI detection tools including Pangram are generating controversy in Canadian publishing after being used to flag alleged AI-generated content, raising concerns about accuracy and the reputational consequences for authors.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR015Y0pTWjN1eUx5UmJZY3Z4ZjUxdzRQVFFSb1NnaWJNWDdxU0JkbEZTTGpiRE9Oc1FjbDhLX1dINVdQdEdWTE5NNVg2MlZXODZMdm1IazIwWm5uRXhPSlVSUnlxVDY5c3lyRkZWdlY5WVQ5VTk3V3dLQkdfVXVlaFB1cmJVVXNJekQ2UTA3QWdvNjVyTnhEUXBCSGI0cVZ6MHUzTEtpTzBUbW96aWcw",
+      "topics": ["AI copyright", "book publishing", "testing"]
+    },
+    {
+      "title": "'Disbelief and anger': Cartoonists rally against AI copyright changes",
+      "summary": "Cartoonists have voiced strong opposition to proposed AI copyright law changes, with creators expressing anger at reforms they say would undermine their rights and livelihoods.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTzhSWEZJWGtxSTQzWTFLZGp6UWJ2elRnUDB1QWFwR3pUc3k5TTFQaHVTdFpRYjVLbmhtRkp4Z20wZHZWV2w0a29HbGEtZTFXeXJTQnpBNmhCSUlTODRjcUQzZjRkbXp0SjFjdTNCci10bF9wN3QtR1VWTVJrR0cxWHFEMk9sZEpxcDFjZ053YWo1X1N1MnlqM21wZFBvTlVMeDJR",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Korea's music copyright chief pushes royalties for AI-assisted songs after Meomuru's chart-topping hit earns nothing",
+      "summary": "South Korea's music copyright authority is calling for a royalty framework for AI-assisted songs after a chart-topping hit by AI act Meomuru generated no copyright earnings under the current system.",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNd25LbkNROGhNZ05oZ2ROeXJLZjNVTDFKVlB1a2RaN1hQNGRodklieF9FYzFTSHFsbmdBSjJXRHpHQVRkeG5KdTByclU3bmVvZWpkZk1yUUtCV3dXaWNLSE05SkI0NWJMdEFNOVVZWENianZVWXFaWTcwaXI2b3FYOXNId2JCbUhVYlpaSloxdzdwN180eHd6bWlNYkE1QUY1TzI3VVAzckZaVE14ZzNzS1VtejZaNzBqWkVEUnVGcC1Zb0pRNlZ2N3hNYzZ0TDFPOEQyRGNRV0tSTXg2cDRxRVgtNzR1ZzA2a1NWT3lvMGRVNDhrQU1KVFNYT3dfMlE",
+      "topics": ["AI copyright", "music rights", "licensing"]
+    },
+    {
+      "title": "Business Insider cuts 25% of workforce as online readership falls",
+      "summary": "Business Insider is cutting approximately a quarter of its staff as AI-driven changes to web traffic patterns reduce online readership and advertising revenue for digital publishers.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRWR1Zl9ZdnRNSkk1bjFNLXdnRUx3dldURzNWOXlINGVMTFdmMUFUUkVfaWZJU0wwNzJTRGo2Y2NwQm5zNW9jR3B5NzlnSTFCSDdlM2YtU0twUmNvMTdBRlRCeVJfUzFJcEt2RHpEellUc2lZcXFHVTVqdG1wRjJ6dkkwS3VsZ21XOHV2UnhxbWZjUm01Q09mQWIzb2R2WEVLbXZ2U3c1NlRQMzNXblpUUzdMaWVMeVBrTkkzdHItYWRmWERSTjRia2Fqdw",
+      "topics": ["AI copyright", "news publishing"]
+    }
+  ]
+}
