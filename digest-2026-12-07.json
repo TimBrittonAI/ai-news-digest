@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+      "summary": "OpenAI and Anthropic have published a joint statement revealing their AI systems identified weaknesses in widely used internet cryptography. The findings have prompted discussion about the security implications of AI-powered cryptographic analysis, with the NSA also reportedly weighing restrictions on AI use in cryptography work.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "topics": ["AI safety", "OpenAI", "Anthropic"]
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "Apple is reportedly considering creating a dedicated App Store for AI agents, which would allow third-party AI agents to be distributed and managed through its platform. The move could position Apple as a key gatekeeper in the emerging AI agent ecosystem.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "topics": ["AI personal assistant", "AI industry", "generative AI"]
+    },
+    {
+      "title": "Here's how AI is hijacking the drug industry from the inside [Metered]",
+      "summary": "MIT Technology Review reports on how AI is transforming pharmaceutical drug discovery and development from within the industry, reshaping workflows, research priorities, and competitive dynamics. The piece examines the depth of AI's integration into drug development pipelines and what it means for the future of medicine.",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "topics": ["AI industry", "generative AI", "large language models"]
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "summary": "Harvard Magazine examines the growing legal and ethical questions around accountability when AI systems cause harm, exploring how existing legal frameworks struggle to assign responsibility across developers, deployers, and users. The piece surveys expert opinion on whether new regulatory structures are needed to address gaps in AI liability.",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "topics": ["AI ethics", "legal", "AI governance"]
+    },
+    {
+      "title": "OpenAI expanding AI access for California's public servants",
+      "summary": "OpenAI has announced a partnership to expand AI access to California government employees, aiming to improve public services through AI tools. The initiative marks a significant step in AI adoption at the state government level in the US.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "topics": ["OpenAI", "AI governance", "generative AI"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "The NSA is considering placing restrictions on the use of AI in cryptography-related work following recent findings by OpenAI and Anthropic about vulnerabilities in internet encryption standards.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "topics": ["AI safety", "defense", "AI regulation"]
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI [Metered]",
+      "summary": "Wired reports on the significant error rates found in AI-generated mathematics content and the emerging efforts to use AI tools to detect and correct those mistakes.",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "topics": ["generative AI", "AI ethics", "research integrity"]
+    },
+    {
+      "title": "LinkedIn Used AI Personas for a Report About Startup Marketers",
+      "summary": "LinkedIn reportedly used AI-generated personas rather than real people to produce a research report about startup marketers, raising concerns about transparency and research integrity.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmxieEdoMzFZWWFDaV9vNW9fNTlGcFY0blluZzV2WFAxdzZfR2U2THljLXJZMU1TcU9zX2Z2TFRjLVE5SXVTcXRqeXZCSVhaYnUyenVwUjdsdXJ6R0IydGtWZHpZTnd5VTNaVkxGZGpPZUc5cGx5R3EzYU9Ia0YxaHFjbjduQzYxaWc",
+      "topics": ["research integrity", "generative AI", "advertising"]
+    },
+    {
+      "title": "DoorDash systems were hacked using 'automated AI tools'",
+      "summary": "DoorDash disclosed that a November cyberattack on its systems was carried out using automated AI tools, resulting in a data breach affecting customer and employee information.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "topics": ["AI safety", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what's real",
+      "summary": "New AI video tools from companies including World Labs and Higgsfield can alter and reframe real-world footage in ways that make it increasingly difficult to distinguish authentic video from AI-generated content.",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "topics": ["AI video", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "summary": "Meta's engineering blog details a new long memory search modelling approach that extends historical context for its ads recommendation systems, improving targeting performance at scale.",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "topics": ["large language models", "advertising", "AI infrastructure"]
+    },
+    {
+      "title": "Entry-level publishing jobs 'fundamentally changing' in age of AI, recruiters say",
+      "summary": "Recruiters in the publishing sector report that AI is fundamentally reshaping entry-level roles, with many traditional tasks being automated and candidates now expected to have AI skills.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUhidjZONlZwc042bnd3WUFkVGZBM0FtSVJEVy1QWTQ3NExGckNodHhyOVA3dk1adVA5THRrVXFfVmdZNWJJZTRoQ3hqV1M2Mkp1RktlZVoyVWlBektTQUFVanA0bmVua3RqUS04cW9QWDNEZGg1YUc1OEktT0c4TFJnWE1vcmVOMEFETGFnb3l6bmZNZGFkcldkd0RXQ0piLUw4OTdFUTZZRTk2SG5yV2gzZw",
+      "topics": ["academic publishing", "generative AI", "AI industry"]
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube has begun demonetizing AI-generated music content, in a significant policy shift that affects creators who use AI tools to produce music on the platform.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "topics": ["generative AI", "content policy", "AI ethics"]
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "Brazilian authorities are holding Google financially responsible for AI-generated fake medical advice videos appearing on YouTube, in a case that tests platform liability for AI content.",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "topics": ["AI regulation", "content policy", "legal"]
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "summary": "A sophisticated AI-assisted cyberattack on the Canadian government has exposed vulnerabilities in defence contractor systems, raising concerns about the growing threat of AI-powered cyber operations against national security infrastructure.",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "topics": ["defense", "AI safety", "AI governance"]
+    }
+  ],
+  "ethan_mollick": null
+}
