@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "OpenAI's chief scientist: "We must establish a stopping point" [Metered]",
+      "summary": "OpenAI's chief scientist has called for establishing a defined stopping point in AI development, raising significant questions about the pace and limits of scaling. The piece explores concerns about AI progress and what guardrails may be needed as models grow more capable.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "topics": ["AI safety", "OpenAI", "generative AI"]
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "Nvidia, Microsoft, and OpenAI have announced a collaboration to create interoperability between AI agents across their respective platforms. The partnership aims to enable AI agents built on different systems to communicate and work together more seamlessly.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "topics": ["AI industry", "OpenAI", "AI infrastructure"]
+    },
+    {
+      "title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+      "summary": "OpenAI and Anthropic researchers identified vulnerabilities in widely used internet cryptographic standards, prompting urgent attention from the security community. The findings have raised concerns about the intersection of advanced AI capabilities and foundational internet security infrastructure.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "topics": ["OpenAI", "Anthropic", "AI safety"]
+    },
+    {
+      "title": "AI's cryptography scare exposed a communication problem that isn't going away [Metered]",
+      "summary": "MIT Technology Review examines how the recent AI-related cryptography alarm highlighted a deeper, structural problem in how AI risk findings are communicated to the public and to policymakers. The article argues that unclear or sensationalised messaging around AI security threats is a recurring issue that could undermine trust and effective response.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "topics": ["AI safety", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "The Download: OpenAI's chief scientist has an AI slowdown plan [Metered]",
+      "summary": "MIT Technology Review's daily briefing covers OpenAI chief scientist's proposal for slowing AI development at a defined threshold, contextualising it within broader industry debates about AI scaling and safety. The piece summarises the key arguments and reactions from the AI community.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "topics": ["OpenAI", "AI safety", "AI industry"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic [Metered]",
+      "summary": "Wired reports on how vague social media posts about AI breaking encryption have spread disproportionate alarm, outpacing the actual technical findings and complicating public understanding of AI security risks.",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "topics": ["AI safety", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "summary": "Google replaced a cryptographic signing key in Chrome just eleven days before the NSA issued an AI-related cryptography warning, raising questions about the timeline and coordination of the response.",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "topics": ["AI safety", "Google", "AI industry"]
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "summary": "Jack Clark's Import AI newsletter covers semi-autonomous AI conducting research, Google's new large language model focused on cellular biology, and a cultural reflection on human-AI relationships.",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "topics": ["large language models", "generative AI", "AI research"]
+    },
+    {
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "summary": "Meta's engineering blog details how the company has used AI agents to scale and optimise its ads inference infrastructure, combining domain expertise with automated decision-making.",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "topics": ["AI industry", "advertising", "large language models"]
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "summary": "New York City public schools have disabled AI-powered features in Google Search tools used in classrooms, citing concerns about appropriate use of AI in education.",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "topics": ["AI ethics", "AI governance", "generative AI"]
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "summary": "The Verge examines growing public anxiety around AI-generated content, using the Shrek 5 reaction as a lens to explore how audiences are increasingly suspicious — sometimes mistakenly — of AI involvement in media.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "topics": ["AI ethics", "generative AI", "technology ethics"]
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop [Metered]",
+      "summary": "Music streaming service Tidal is developing features to filter out AI-generated music and prioritise human-created content, positioning itself as a platform for artists amid the flood of synthetic audio.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "topics": ["generative AI", "AI ethics", "content policy"]
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "A Brooklyn arts venue has received significant community backlash following its decision to host a holiday party for Palantir, the data analytics and defence contractor with deep AI and surveillance ties.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "topics": ["AI ethics", "defense", "technology ethics"]
+    },
+    {
+      "title": "Microsoft Puts $2.5B Behind Enterprise AI Adoption as Integration Takes Center Stage",
+      "summary": "Microsoft has announced a $2.5 billion commitment to accelerating enterprise AI adoption, with a focus on integrating AI capabilities across business workflows.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41azhtTmtKb29xTkdiU2xIamwxWERPNFRMWjBZVkx4cElRYmZ3Q3pGeWxteV9SREhBc0RRcVlzaG9CalhZeWpFY0NFaGU3cFFnbWhmQnFrdkI0Nkd1OGZBZlFuR0pFZTVBVjVGUGQweWlDeTYwWHBXWUh1elloaU0?oc=5",
+      "topics": ["AI industry", "Microsoft", "business"]
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "Vitalik Buterin offers a technical walkthrough of the mathematics underlying a sub-n-log-n multiplication algorithm, examining how AI approaches and solves problems in advanced mathematics.",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "topics": ["large language models", "AI research", "generative AI"]
+    }
+  ],
+  "ethan_mollick": null
+}
