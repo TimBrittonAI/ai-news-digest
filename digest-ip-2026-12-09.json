@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement",
+      "summary": "The New York Times has filed a copyright infringement lawsuit against SpaceX's AI unit, alleging that its Grok AI system was trained on the newspaper's copyrighted content without authorisation. The case adds the NYT to a growing list of major publishers pursuing legal action against AI companies over training data practices.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+      "topics": ["AI copyright", "litigation", "news publishing"]
+    },
+    {
+      "title": "The publisher of Harry Potter has received $9.3 million from AI company Anthropic as the first payment under a licensing deal",
+      "summary": "Bloomsbury, publisher of the Harry Potter series, has received $9.3 million from Anthropic as the first payment under a licensing agreement covering the use of its content in AI training. The deal represents one of the most significant publisher-AI licensing arrangements to date and signals a commercial path for resolving AI copyright disputes.",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNTjlFUUJQU0d2SWZ0N2V0c1B6NmpMQ1JyU0VyNFA4OVhaM0tya2JkMVNVMWdtOVBMUWRrWXJFRzhGckpSRktjTXUtbURheDVBRjRWeFYxWFFKSnh3eTR1SzlTLTNjbzZwcVlrWS12U0VRaFVUQUNsdUN3MWtwYzVMM0RRZ1k5NGtRRVgxaWR1MnpBVlVlamFBMzRjTzBVZlNnX1o2QV90aFdyLTNLUThkQ3VvRkVuZnNVQ0U5LXFBZm1IeXZxUS13MDNzZ2RYcll0dFZ0QjRiM05OVS1rS1ZVaU9ha1NNbHR2SFVJRk9PTDh3NTdqckZ6V1pkVjdEdGxZYk5sMlZsOHpqNFlnWm9rV1hRUlp4ZHppaWQ3cGkydjVER09fNGkyWk9OTnM4QXBTMWVOSVBvTDFaN0I2VXVIX3hxTHNSMVdDMFVqVDQ5T1JtdkR4Rl9TbXVPQ01zVWIwZ1Jra24tSFBVVzlrazIteVpmNzYxdTBzUTNjV01BTHNYc2x0UXfSAYsDQVVfeXFMUERWZm1lMm02MDg1ZnU0eWN0ZnFqZ3NwYUlNRkhUcVRLYVVDM3h3VndrSXJKanUzeWtVQk9od1pWZWR5bzYtZXdrNzBKMkxjVUE3RzRKZ0xLenM1alU3WU0tUjRQbVF5RDVGSkdqZWV3Z29MRHNSSDJyQU9xS0s4WVVscnRmNG1lNzQ5S0FUNmtPZTJSLTlJNm5rclM4LUZySnNBOHlYS1lMVDAweUZPQWdORHlndTE0SkQxbW9BMkg0T1kxX2dlUG1mZzhUQlJWb2x6VmhCN0lPS1Z2UGx5bVNuN2ZoZmdSM2xtT1Q3NEUyejBtVnFVdDZyYUVIcVd4ZDRWcTdCNEdWY2d1Y0Z0eE5zVDFqOUxud2c1QlFGTXhqRnBfQ3VkcElablJuT1V0WmlzRm8yRlUzbk1MNjVrelM5bDhYZm1jQVlTMGtqX2hRc0IzX05EVThoWEV5R0dDWDJGTm41ZWhaanRPS0ZpLTFnb1c1MVNrS09IZEdtdzkwUWpRVU1nNjhEZnc?oc=5",
+      "topics": ["licensing", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "Publishers challenge OpenAI, Microsoft's fair use defence in copyright case over AI training",
+      "summary": "Publishers have filed arguments challenging OpenAI and Microsoft's fair use defence in an ongoing copyright case concerning the use of published works for AI training. The case is a key test of whether fair use can shield AI companies from liability for ingesting large volumes of copyrighted material.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ2hJRXR6M1JGM3pzRUFGaFozYlVLNFgwT3N2dXhDalJTcWhnWW5wc1FCYVVHbkFpNkZ6U19kWnRnaThqUGlGNFhtUVN4N2VfTm5aaFcwVHlHeDJiTzBqVXQzcVJEVWRGMjBwRmRWODFaRFIwTlpiS2NxUjB4V1N4LVVQLVJpT1ZIbGp3SEdnTXE3UEhRTG5CN1JNRXRLNjVEak41MlBuRm1wM2FMejA0cnA3VDc5Y1cxRkxpeWdkYmR2LTVaa3VsQ3g3MW94WTFOMklnelRMbXBqenhjNng5dUtJMDY0UmViQmoxeFp0X3BOSF9z0gH6AUFVX3lxTFBSWWdOTHFXY2cxMGFVOVkwT0V5UEtvcGN3a3NZNTQyejBVUW9UeXhCbVJJS0RkMjNDWXF0U2lZYkxpMHl5ZlA2U1BfRjBIZC1BdUdDMzhhNUJ0a1JJaEd4dGU5emFuUzJMdWpibmdYUG5jRkt5YnlMV3lGZlM1U1kybTFaZERMR0YtSFJjSjJQWFlsYnlOVWp4dFRjNzZCYmw4VVhabXhZWEhXWm5zYk8tYjRTYmE4YnctYzJiQzdOdTkza1BWSkU5X0FRa0VfZDA4T0ZucExkcVplX0RyeWRlY1VJbWI2aFVheTBoYjdIR3ltQkV4YTVfWkE?oc=5",
+      "topics": ["AI copyright", "litigation", "fair use"]
+    },
+    {
+      "title": "3rd Circuit Denies Rehearing After Copyright Decision In Legal Publishers' AI Case",
+      "summary": "The Third Circuit Court of Appeals has denied a rehearing petition following its copyright ruling in a case brought by legal publishers against an AI company over training data use. The decision closes off an appeal avenue and may shape how lower courts handle similar publisher claims going forward.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb3JPYnBqWXNsX1ZQUjNiVDBhWXdKNTAxQ2Q3RW1TUTAtWFRyVlM0dFFOMTVSNE51Wm80VUYtRjNvMWg4NWZfU0RnaGMwMGs0cTlXc0NRZ21LbGNBbUloRXllWkFGMVhKNzB1c1Ixc2NJM0xPa2VPbXNTSGVZRTdnSDJyNzB5cjBfTUxFb2ZRMVJUTEF6Qi1ZRUZGS2ptT1U1ZXBCcG1kVTBRZ3g0VHBNNU1GZk4tQlVJVXRTTTF3VEc2SmJLbWlBREl3X3dxUE1vVkRGdC1udWg2amJ0enVBZTBkbXM2U0NkdW5majhPWXJxQdIBYkFVX3lxTE02ZnpfRHZJVURZbUFKdHQ5a0tTcjA3cjRENnVOdjBtMHpiWnRqWnFNQzJYVHlyZWloOTFab1Jabm1ITkZuR3pBaVJaRlJtSGU0VjYweG9Wc1A4MzQtUXJkZ1Vn?oc=5",
+      "topics": ["AI copyright", "litigation", "legal publishing"]
+    },
+    {
+      "title": "Copyright changes to allow AI scraping a threat to existing contracts, lawyers say",
+      "summary": "Legal experts are warning that proposed copyright reforms that would permit AI training on scraped content could conflict with and undermine existing contractual agreements between publishers and their partners. The concern relates to Australian policy discussions but has broader implications for international licensing frameworks.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUxyUG53OW1uOFBSQTBEQ3U5TlBxR3dBME9oZVhwbmtTWGdjdHRBYW1xZEtfYzBhQjctM1FkRFBtbllCUjdWRGRRODNOTVFEYkV0clpDOEZfR0NEazRnMnF4WXgtY3JGaEZxZHNDSXVFS1l5djc2OHhMeTJDMVhBZ1d0VnpsaXNuNTNDX3lwWEtfb19EanRLbWhQakVURG9KeFJkZmg4WQ?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Harry Potter publisher gets £7.2m payout from Anthropic",
+      "summary": "Bloomsbury's £7.2 million payment from Anthropic for AI training licensing is also reported in UK outlets, confirming the same deal referenced in dollar figures elsewhere.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkUtZ2hsSDdJLWNXYmM1VGtBa05xbGF2aFZfOXJJSHVlNU1ZSXBIX0R3YlI2ODZxTHJ1d3VCekpKQ216UEJMeEYtQ2NzaVhQdUdjWlRhOEZPZ2hoYkllWFVfQjNWQkFTdmdha3dyWFNnbGxCYXZwMHRNb1BVSXVsdFdJejZ1M0k5NGlMYnFKaDFkOHpPOUExcGxGTkJ6WjRyV3hMQ0dTUG95bWMtSzAxSjFFVVI5a3JlR3RubHYyejZYb2dJUGdHcXVkYnQyUQ?oc=5",
+      "topics": ["licensing", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "AI is learning from creators' work. Who gets paid and who gets asked?",
+      "summary": "A broader examination of how AI companies use creative works for training, who receives compensation, and what consent frameworks are emerging across the industry.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01lbEdQMHpTS2FlV1hpQVhkdUdYOWRLWndVSkJfUkxZUDBTOHJUVjRFSXhfWldCTjFYeUloZnBVclRkR3BLQUxiaHB3MV9uSks1VWRjRWZ6MTYwb1FaMmQ5cFAwRlFJbkJWcUpXRmQyQUpqTWxURmlFZVpGcWpCQ2RucFBjbWlFYWhNeEt1eUNTM2FfQks3V1NvSVFVY3BzUHI0VklnSElTTzhCWS1BaFdZcw?oc=5",
+      "topics": ["AI copyright", "licensing", "policy"]
+    },
+    {
+      "title": "AI copyright fix could bypass Australia's schools, school body warns",
+      "summary": "An Australian education body has warned that proposed AI copyright exemptions could disadvantage schools and educational institutions in ways not anticipated by policymakers.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzE0SHllUkRjMEt0OWFmNGtkWXMtdmhYSm05aGlqVlJpOXNxYVhsYWxtMWJlWkR2LWs3ZVhXRDN5Y2c0ZElVQk0yaVZaZTR5RTBCM0NOcGlFZ0NtSklRYVZTaFpPRVlsN25BOXgtTTRET2NreHF5Z0F4VWlCZW54QXRsaEVpY3hCVWtydzc5U2dCTFhWcVlOazMtZjA0ejJadGZQODhkOUFaU1Q1cXZ3OW9CaDAxTkU?oc=5",
+      "topics": ["AI copyright", "policy", "eu law"]
+    },
+    {
+      "title": "Protecting Cultural Creations From \"The Largest Theft of Labor in Human History\"",
+      "summary": "An analysis of the arguments that AI training on creative works without compensation constitutes an unprecedented appropriation of creators' labour, and what legal or policy remedies may be available.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNURDR01PMXdRbXdJM3NubzlXaDYwUjRTVGdvaVZlSDc5MXRRWlh2LWYtYnZQYmFTclktTkxOcTJsSmxsMFBZckF2WmxBOEJ4cG9TUmZ4cFlub25zSklFUHBiWEprTks0T3ktR1RPZVNUNEtPNkk2UjRB?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "AI Contracts: Whose Prompts, Whose Outputs, Whose Rights?",
+      "summary": "An examination of the contractual and intellectual property questions arising from AI-generated outputs, including who owns prompts, outputs, and the underlying rights in commercial AI engagements.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLVZKZk95dVJQY3hlZ2hKTUZ3azUxLXVQeVNtRHh5LXJOMFRZTFA5Q2JRQUxIcHlXUzVqVzcwbmdKUVdQcVhseXFubTBUeFhQZ0lQSE8xSWMyel9CWTdCMV92bElYUUk0WDRVWlhCZnBqS19DX2t0bFc2SnlFMlN2eFpSNW44Z1ZRLWlzSUZVZUxoQmJVRmJSSDFCMV9kR2tDZ29wd2tOUjlUaVBRT3hrQXNCX1k2TlV4?oc=5",
+      "topics": ["AI copyright", "legal services", "software"]
+    },
+    {
+      "title": "Posthumous Digital Rights: Can AI Resurrect the Dead Under Indian Law?",
+      "summary": "A legal analysis of whether Indian law permits AI systems to simulate deceased individuals and who, if anyone, holds enforceable rights over such posthumous digital recreations.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOak12VEZQWlpVeVdtLV9maXprZjZFMFR6LU9OTm94MDNOSnVaLVA4NmRabS1Kamx2ekYwci1uUFFHLTd4QVdNcHFlbnVZVW9FT0ZyQW45UkdDOE5NYTRZUVJXMVpiT2V0X01QbWcwX2k0dUF6Ym5IWGxEb3YzN21TWk1UUDFSUlN4OU5scXE2ZFhFb3FzcDNwSG5VYnRpQ0hBbThRTlJKYw?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)",
+      "summary": "The Scholarly Kitchen reports on a publisher survey examining how academic and trade publishers are approaching AI discoverability strategies for their content.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/",
+      "topics": ["academic publishing", "AI tools", "book publishing"]
+    },
+    {
+      "title": "[Guest post]: Rethinking Music Licensing in Games — The Dialogue Continues",
+      "summary": "IPKat publishes a guest post continuing the debate on how music licensing frameworks should adapt to the gaming industry, with implications for AI-generated and AI-assisted music.",
+      "url": "http://ipkitten.blogspot.com/2026/12/guest-post-rethinking-music-licensing.html",
+      "topics": ["licensing", "AI copyright", "software"]
+    },
+    {
+      "title": "Wiley's Profits Rise in Q2 Despite Continued Decline in Learning [Metered]",
+      "summary": "Academic publisher Wiley reported rising profits in its second quarter despite ongoing declines in its learning division, reflecting broader shifts in the academic publishing market.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101976-wiley-s-profits-rise-in-q2-despite-continued-decline-in-learning.html",
+      "topics": ["academic publishing", "book publishing"]
+    },
+    {
+      "title": "Goodreads Included In Latest Amazon Layoffs [Metered]",
+      "summary": "Amazon has included Goodreads in its latest round of layoffs, raising questions about the future direction of the book discovery platform.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101966-goodreads-included-in-latest-amazon-layoffs.html",
+      "topics": ["book publishing", "software"]
+    }
+  ]
+}
