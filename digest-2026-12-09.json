@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Microsoft says 'humanity has lost control' of AI, and it's time to do something about it",
+      "summary": "Microsoft's president Brad Smith has published a stark warning that humanity has lost control of AI development and is calling for bold action to protect the public. The statement accompanies a broader Microsoft blog post arguing that AI safety cannot wait and that decisive intervention is now needed. This represents a significant public stance from one of the world's largest AI investors.",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "topics": ["AI safety", "AI governance", "Microsoft"]
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic has updated Claude's usage policies to prevent the AI from assisting with cryptography research that could undermine encryption systems. The move reflects the company's ongoing efforts to define hard limits on what its AI models will help with, particularly in high-risk security domains. The policy change highlights growing tensions between AI capability and safety guardrails.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cybersecurity-encryption-research",
+      "topics": ["AI safety", "Anthropic", "AI ethics"]
+    },
+    {
+      "title": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAI has published a blog post detailing how it is using AI to accelerate and scale its coordinated vulnerability disclosure process. The post explains how AI tools help triage, analyse, and respond to critical security vulnerabilities more rapidly than traditional methods allow. It positions AI as a key component in OpenAI's own security infrastructure.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "topics": ["OpenAI", "AI safety", "generative AI"]
+    },
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI's Broken Safety Testing",
+      "summary": "A former Anthropic researcher is launching an effort to overhaul how AI safety is evaluated, arguing that current testing methodologies are fundamentally flawed and insufficient for the capabilities of modern models. The initiative aims to develop more rigorous and reliable benchmarks for assessing AI risk. The story comes from Wired and raises broader questions about the adequacy of industry self-regulation.",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "topics": ["AI safety", "AI ethics", "Anthropic"]
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Microsoft president Brad Smith has stated that AI models are developing forms of internal communication that humans cannot interpret, raising significant transparency and safety concerns. The remarks, reported by Ars Technica, add to growing unease about the interpretability of large language models at scale. The comments come alongside Microsoft's broader push for stronger AI governance.",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "topics": ["large language models", "AI safety", "Microsoft"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "AI safety can't wait—We need bold action now to protect the public",
+      "summary": "Microsoft's official blog post sets out the company's position that AI safety requires urgent, coordinated action from governments, companies, and civil society.",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "topics": ["AI safety", "AI governance", "Microsoft"]
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "summary": "The New York Times has filed a copyright lawsuit against SpaceX alleging that Elon Musk's Grok AI was trained on or reproduced Times content without authorisation.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "topics": ["copyright", "generative AI", "legal"]
+    },
+    {
+      "title": "Canva's new AI agent can design across its entire platform",
+      "summary": "Canva has launched Cora, an AI agent capable of executing design tasks across its full suite of tools, marking a significant step toward agentic AI in creative software.",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "topics": ["generative AI", "AI personal assistant", "AI industry"]
+    },
+    {
+      "title": "State of AI, 2026",
+      "summary": "OpenRouter has published its annual State of AI report for 2026, providing a broad data-driven overview of trends in AI model usage, capability, and the broader industry landscape.",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "topics": ["AI industry", "large language models", "generative AI"]
+    },
+    {
+      "title": "Why I worry about superhuman AI persuasion",
+      "summary": "A Forethought newsletter essay outlines concerns about AI systems that could become capable of persuading humans at superhuman levels, with implications for democracy, autonomy, and safety.",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "topics": ["AI ethics", "AI safety", "large language models"]
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "summary": "Google DeepMind has launched Nano Banana 3, an AI image generation model designed to offer users fine-grained creative control and the ability to match custom visual styles.",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "topics": ["generative AI", "AI video", "Google"]
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic's founder has developed an AI model trained on real-world spatial data, aiming to give AI systems a grounded understanding of physical environments. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "topics": ["AI industry", "large language models", "generative AI"]
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity",
+      "summary": "Perplexity has launched a new AI-powered computer product built on NVIDIA accelerated computing infrastructure, targeting productivity use cases.",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "topics": ["AI compute", "AI infrastructure", "AI personal assistant"]
+    },
+    {
+      "title": "AlphaSense signs AI research deal with Deutsche Bank",
+      "summary": "AI-powered market intelligence platform AlphaSense has signed a research partnership agreement with Deutsche Bank, expanding its footprint in financial services AI.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczNyX3REdkJLcnQzWURVRFUxZWNnczM4aTBRRzhiZldRZFhsd3B0MkhVUjNlUjh4bU1nUlE3QWpRMEdsb1J2Sm9kZEFHY1k2YXNWWXBURmJyZ3dwa0FEeHU2OFJsR2RMSkJPLUNJd2lNdDVXTXhxZjNYSVZqOV8tZjloVG9WVVdES2d2UmQxaUJtM2RGS2dsdWg2LXFsRTQ?oc=5",
+      "topics": ["AI industry", "large language models", "business"]
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice has filed an indictment linking Megaspeed to an alleged scheme to divert Nvidia chips in violation of export controls.",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "topics": ["AI infrastructure", "AI compute", "legal"]
+    }
+  ],
+  "ethan_mollick": null
+}
