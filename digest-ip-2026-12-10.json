@@ -1,0 +1,66 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "New York Times Sues SpaceX Over Grok AI Copyright Claims",
+      "summary": "The New York Times has filed a copyright infringement lawsuit against SpaceX's AI unit, alleging that its Grok AI system was trained on the Times's copyrighted content without authorisation. The suit seeks destruction of the Grok models. This is the latest in a series of major media copyright actions against AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcERVOHZxWjUzc0ZYT0lTR1FvVkRVVTlTUmR5TGFnSy1rNWRHNjNFM0lMbm94QjBBbG5EYkJZd1Q1U21JNlQyV2Q2VThfbGZOWHZhb2pTTF9QekY0YXVKR3lXSEJXSHVZc0Q2S0U0SWVkSFlmd3NBUENXMUlIdm1IaUNERTZ0enRWNEUtX19YWHQ?oc=5",
+      "topics": ["AI copyright", "litigation", "media publishing"]
+    },
+    {
+      "title": "Second Circuit Gives Publishers A Path To Pursue Copyright Management Information (CMI) Claims Against AI Companies",
+      "summary": "The Second Circuit Court of Appeals has opened a legal avenue for publishers to bring Copyright Management Information claims against AI companies, potentially strengthening the toolkit available to rights holders in AI copyright disputes. The ruling could have significant implications for ongoing and future litigation between publishers and AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHdEeVkyMW9pbWxiX1dkQWxtUlg2a2xmUTZkT2k5aVdBczdfZlRWZ1FVV1AyS0MxcVVHOVFBc1hMODNzNWFGZi1lcVJOVmhxenRjVlk5VGkzSGZIRDd6ejJTcDI0Q1lmbGJZSlJLTWhSVHdBQkFHRkJmeWdJWFNOY2l1bjUwMTBnUlZPay1IblpUMVlESnFFbV9kRXFCdm9UN2hTbmYwMEtGWGc3OGkwcklWU2M4VlB0UTlKSUZEbzZIOHhBU2hLUkRSSU5WUE1LRE1YSGd6ZU4zQjFqNklXM2dwX0NaaFRhemxTVUctOFkxR1lJT3NUa2dCMk5KWi1ISUNINy00VS13VTFxN0Q5ckwzaXdzZw?oc=5",
+      "topics": ["AI copyright", "litigation", "publishing"]
+    },
+    {
+      "title": "Landmark AG opinion in Like Company v Google: can EU copyright law keep pace with generative AI?",
+      "summary": "An Advocate General opinion in the Like Company v Google case addresses whether EU copyright law is equipped to handle generative AI, with the AG's analysis potentially setting important precedent for how the EU's copyright framework applies to AI training and output. The case is being closely watched across the European legal and publishing communities.",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVmpxeHFNbWJPZ3lJMWxPZXpMSWVUYXpDcl9tdGlVZXE2UDJ5Z1J0a1BOSkNGdUZ5TW9fc3lqZmdmZG0zcDlnTTlPdGZSV010VFp2S2l3cVlOUzBKeFdUN2N0Q1JmSFRmQVotWmpscUwwLVQzNnFubnFFOXQyeXVDYVJrZEVBUDhHdHotc00yN1VGVlBzSmN4MG0yTENSektCdURQOUwxM2JSSEl6Rzh6OGFwamF3bTEzQ1BzOWRtZ3pzLW5fUFEyTGc1eGp4YnQwdGxISkpiZW1OUlExQ01NOVVrNXZCOWhYRUxOSnk2bDZhTllnV3lEWVdzaFVIRVM5aFpEemo0WFJ6NTBVYVA4dg?oc=5",
+      "topics": ["AI copyright", "EU law", "litigation"]
+    },
+    {
+      "title": "The publisher of Harry Potter has received $9.3 million from AI company Anthropic as the first payment under a licensing deal",
+      "summary": "Bloomsbury, publisher of the Harry Potter series, has received $9.3 million from Anthropic as the first payment under a licensing agreement covering use of its content for AI training. The deal represents one of the more significant public licensing arrangements between a major publisher and an AI company to date.",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNTjlFUUJQU0d2SWZ0N2V0c1B6NmpMQ1JyU0VyNFA4OVhaM0tya2JkMVNVMWdtOVBMUWRrWXJFRzhGckpSRktjTXUtbURheDVBRjRWeFYxWFFKSnh3eTR1SzlTLTNjbzZwcVlrWS12U0VRaFVUQUNsdUN3MWtwYzVMM0RRZ1k5NGtRRVgxaWR1MnpBVlVlamFBMzRjTzBVZlNnX1o2QV90aFdyLTNLUThkQ3VvRkVuZnNVQ0U5LXFBZm1IeXZxUS13MDNzZ2RYcll0dFZ0QjRiM05OVS1rS1ZVaU9ha1NNbHR2SFVJRk9PTDh3NTdqckZ6V1pkVjdEdGxZYk5sMlZsOHpqNFlnWm9rV1hRUlp4ZHppaWQ3cGkydjVER09fNGkyWk9OTnM4QXBTMWVOSVBvTDFaN0I2VXVIX3hxTHNSMVdDMFVqVDQ5T1JtdkR4Rl9TbXVPQ01zVWIwZ1JrS24tSFBVVzlrazIteVpmNzYxdTBzUTNjV01BTHNYc2x0UXfSAYsDQVVfeXFMUERWZm1lMm02MDg1ZnU0eWN0ZnFqZ3NwYUlNRkhUcVRLYVVDM3h3VndrSXJKanUzeWtVQk9od1pWZWR5bzYtZXdrNzBKMkxjVUE3RzRKZ0xLenM1alU3WU0tUjRQbVF5RDVGSkdqZWV3Z29MRHNSSDJyQU9xS0s4WVVscnRmNG1lNzQ5S0FUNmtPZTJSLTlJNm5rclM4LUZySnNBOHlYS1lMVDAweUZPQWdORHlndTE0SkQxbW9BMkg0T1kxX2dlUG1mZzhUQlJWb2x6VmhCN0lPS1Z2UGx5bVNuN2ZoZmdSM2xtT1Q3NEUyejBtVnFVdDZyYUVIcVd4ZDRWcTdCNEdWY2d1Y0Z0eE5zVDFqOUxud2c1QlFGTXhqRnBfQ3VkcElablJuT1V0WmlzRm8yRlUzbk1MNjVrelM5bDhYZm1jQVlTMGtqX2hRc0IzX05EVThoWEV5R0dDWDJGTm41ZWhaanRPS0ZpLTFnb1c1MVNrS09IZEdtdzkwUWpRVU1nNjhEZnc?oc=5",
+      "topics": ["licensing", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "Richard Holden has the economics of AI and copyright backwards",
+      "summary": "A commentary piece challenges economist Richard Holden's arguments about the economics of AI and copyright, contending that his framing misrepresents the incentive structures and rights of creators whose work is used to train AI systems. The piece contributes to the broader policy debate around fair compensation for rights holders.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc2OVc4NlNLOTUzX3VyazlZak1vNVU2aDktTHpnMjNSQjZLZ3lCSGwzZi1xb2p6TmpDcUp1aFlxWWY5Q0tfWmdDQTlPX2lHNFYxcGhlcDhSamFWamRjNktkZGo1UlBkZDJIRkdJRHQ4M1hibnhmR0lTRGxJVFRIUVZ0Tm1CLTg4SjVseHEtbTFYc25hTW5RcXM0MFF6N3U2Mml4RV91b0VpdU5RT2FpU3lkUQ?oc=5",
+      "topics": ["AI copyright", "policy"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "GUEST ROOM | Claude, Gemini and Copilot Walk Into a Bar. The Lawyers Are Right Behind Them",
+      "summary": "A commentary piece examines the growing legal exposure facing major AI assistants including Claude, Gemini and Copilot, as copyright and IP litigation accelerates across the industry.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUtfanlYMXJoWG9fMkhuQUkxSF9Pd3VuWUVlSGNtY1pUeGFzTFFfTjJkWHI1T2VsWENtVmpCb3hkNm4tTmFCdENlbkh3dXYteXNzWG1KMlpTT2ROeGhEU3RCdDV2WHlGS1ptT2lONHg0UmNnamE4aElEQmVvRGNscDZ6cjE3d2lkSUZzVWtYRmFjSjBSaHNnaTExSThLTVNfMTFXMExFa2JiTzRlQUNucHNGZUk2ZDRPT3dES1BsN3ZtM1RKbFE?oc=5",
+      "topics": ["AI copyright", "litigation", "legal services"]
+    },
+    {
+      "title": "Generative AI Copyright: Law & Litigation",
+      "summary": "An overview resource tracking the current state of generative AI copyright law and ongoing litigation across jurisdictions.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSlVlX1pRaUZRTWVGV19nd2NwMVUyMkZTcjVxdEhKMi1PNWRxX1YtSWdXeHBVMEJ3emtWTzBCS0tFZU9vcHp2c0Vwa0dvdDg0YmNOZ2NGZmdRUQ?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "A Security Researcher Broke Claude With Beyoncé Lyrics",
+      "summary": "A security researcher demonstrated that Claude's content filters could be bypassed using Beyoncé lyrics, raising questions about how AI systems handle copyrighted material in adversarial contexts.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGdaOWRMRExXZUdzQWloRXFxWVc4a2tUOGVuN3lCSWNJcTh0TjZsUVFYT3VLVEF6c0lDYXF3WkN1OTU4OXVrWVU5SWpLY3o3WjUxTnNmWW5CdmJFaUlZTzhNbS1XclZZa0Y0bVVTYkxxWDhFV3h0VUduX0t4cjV1MkdDXzl1cHpKeUtxckh5MXprWGYxNzVMTUR3?oc=5",
+      "topics": ["AI copyright", "testing", "software"]
+    },
+    {
+      "title": "AI reverse engineering: independent discovery or trade secret misappropriation under Thai law?",
+      "summary": "A legal analysis examines whether AI reverse engineering constitutes independent discovery or trade secret misappropriation under Thai law, contributing to the growing body of international AI IP jurisprudence.",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLWdaMjhkdGY0YlhTekZIakR6Z202ZkxGWUY0S0dHWGRwQlc1TjBLOVROQm8yUk5QbEJqbUlwQkIxTTNNR3hCQm0zTUlMdXVVYi1zTFFXazNYcUVYWnljNDJocFBWaTFXUG1NNDZaQTBjRlU4aFFTTGFfTllXMVkzRmdkenVaczdjbjVYNmN1bkxVZjRVaTZjay05cU5SUGhxbzNVMXUyM1k4M0NoSWNDTjlMTHNNTVV4QmFEcGdzREs1ZmtXY29UUmZCX1BTcm5NSU5DbzlqQ3ZZUU8yX2dsNkdDRFBfOXF6MDlydlBrUzZXQnpQaWY3Q1pWOA?oc=5",
+      "topics": ["AI copyright", "software", "policy"]
+    },
+    {
+      "title": "Can An AI System Be Registered As The \"Author\" Of A Copyrighted Work Under The Indian Law? (Video)",
+      "summary": "A video analysis explores whether Indian copyright law permits an AI system to be registered as the author of a copyrighted work, reflecting ongoing global debates about AI authorship.",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVpZM1RTT2lsa3E0LXgwSGVBelphYUpYZlg3RzUzLTN5UWRoSDNBRDFTTHh1ckduTlVFWjFLVW5TVW5ZQmJLTjNtczRITkVFU0ZOX1g3RXhVZ19zQ3JmdjdtVWxVS29adTdlMUNZeFNhTTZ2ZnUtUEtKRUc1RU1rQWVJeFFNZ3d3eTJqUTE4WTkwMnZEXzFNNHltRExQTzUzd0I5LUYtX1Q3SWVlOGRuR0JjUkc4TU91Y2tCcWpqRVhKRFZBeGZGUHpIR1dOaVRCbTZuTldUem9QTUZwb0xVSHFoYWVOQ2ViazJDTVJRZ08?oc=5",
+      "topics": ["AI copyright", "policy"]
+    }
+  ]
+}
