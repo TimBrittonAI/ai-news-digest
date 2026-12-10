@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "OpenAI has introduced new safety interventions in ChatGPT designed to identify and respond to conversations involving a risk of violence toward others. The system will now offer earlier, more proactive responses in such situations, in partnership with Moonshot CVE, an organisation focused on countering violent extremism. This represents a targeted expansion of ChatGPT's content safety infrastructure.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "topics": ["AI safety", "ChatGPT", "content policy"]
+    },
+    {
+      "title": "Oxford University Press Pilots Link Between Its Academic Content and ChatGPT Edu",
+      "summary": "Oxford University Press is piloting a connection between its academic content and OpenAI's ChatGPT Edu platform, marking a significant step in the integration of established academic publishing with generative AI tools. The initiative raises questions about how scholarly content will be licensed and surfaced within AI systems. This story is notable for its intersection of academic publishing, AI, and content rights.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTJFbjdyTXF3dTZxUElxOU9ma2lSYUhYQk9SMHZac0VMb2JTc2pmNWlweUJaR21zSmpOamVaeksyWWlTMS11UGxBZTI3UTQ4RXFEZG4tMmtQUW5xSjhncEFzNWZTMWYzQndseVUtTFFGS2liQ1lXdHFac3FSZWttWTFHMlBxV0U",
+      "topics": ["academic publishing", "ChatGPT", "generative AI"]
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "summary": "OpenAI has published a detailed breakdown of the water and energy consumption associated with running its AI systems, including ChatGPT. The post reveals that heavy users of its models drive disproportionately high resource usage, with power users consuming significantly more water and electricity than average. The disclosure comes amid growing scientific and public scrutiny of AI's environmental footprint.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "topics": ["AI infrastructure", "generative AI", "OpenAI"]
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it's on track [Metered]",
+      "summary": "MIT Technology Review revisits a major AI risk report that predicted catastrophic outcomes from advanced AI by 2030, assessing which of its forecasts are tracking toward reality. The piece examines progress in AI capabilities, safety research, and governance against the report's original timeline. It offers a rare empirical check on some of the most prominent claims in the AI safety debate.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "topics": ["AI safety", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "summary": "Google has begun rolling out Gemini AI agents designed for workplace use, expanding its agentic AI offering to enterprise customers. The agents are built to handle work tasks autonomously within Google's productivity ecosystem. The move reflects intensifying competition with Microsoft and OpenAI in the enterprise AI assistant market.",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "topics": ["AI personal assistant", "large language models", "Google"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "summary": "A US draft bill has emerged that could impose restrictions on the publication of open-weights AI models, with significant potential implications for the open-source AI ecosystem.",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "topics": ["AI regulation", "AI governance", "generative AI"]
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a 'risk of violence' to others",
+      "summary": "The Verge reports on OpenAI's new safety measures for ChatGPT that target conversations flagged as potentially involving risk of violence, complementing the primary OpenAI blog announcement.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "topics": ["AI safety", "ChatGPT", "content policy"]
+    },
+    {
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "summary": "Nature reports on new scientific research quantifying the scale of water consumption by AI data centres, finding usage is far larger than previously disclosed by industry.",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "topics": ["AI infrastructure", "AI compute", "generative AI"]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "OpenAI details a partnership with Mazda using its Astra model to assist in automotive design processes, marking an expansion of generative AI into industrial design.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "topics": ["generative AI", "OpenAI", "AI industry"]
+    },
+    {
+      "title": "New York governor says she made 'over 500' reforms with the help of AI",
+      "summary": "New York Governor Kathy Hochul claims AI tools helped her administration identify and implement more than 500 policy reforms, in one of the most prominent examples of AI being used directly in government decision-making.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "topics": ["AI governance", "generative AI", "AI industry"]
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "summary": "A Reuters/Ipsos poll finds growing public skepticism toward AI in the US, alongside declining favourability ratings for Nvidia CEO Jensen Huang amid a personal scandal.",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "topics": ["AI industry", "consumer research", "generative AI"]
+    },
+    {
+      "title": "Microsoft renews push for US cloud providers to scrutinise AI customers",
+      "summary": "Microsoft is pushing for US cloud providers to implement stronger checks on AI customers, raising questions about oversight and responsibility in the AI supply chain.",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek5sM2dIWkNlOGVCbDgwR3JFMUNtWUhVLWRfbXdMeW9hdmxUVkNBNlNrYy11NTdBaVFydHN0ZTlfcEk3MFdqSmt2U01yS3FFbTBrczc3RGlTRHo0NGhucm1ZSTJSUVlTUG5tZHBFSXM5dzI4VWFZbEwxY0ZENFU4NTJVanNBSUlDdTN2U3RPaXhuOWF4b3pwU1dGeWZQeDZ4YmZ5bEdQbGlQNG1QdXp2aTZZdWoyYmVxX3BNRFpVeE9WeXZDSk04eFBRU3A4Qjh0ajlUZjdUemtHbElqY3FrRWVEMmVpM3F3TlVnR2drQ0s2N2JKRWZtcnlCVVF0dGRNSnc",
+      "topics": ["AI governance", "AI regulation", "Microsoft"]
+    },
+    {
+      "title": "The malware Iran used to hack US water utilities was disruptive, simple, and likely AI-coded",
+      "summary": "Wired reports that malware attributed to Iranian actors used to attack US water utilities appears to have been generated with AI assistance, raising concerns about AI's role in lowering the barrier to cyberattacks.",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "topics": ["AI ethics", "generative AI", "AI industry"]
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "summary": "Google announces that its AI Ultra subscription plan is now available within eligible coding agents, expanding access to its most capable AI tools for developers.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "topics": ["AI coding tools", "large language models", "Google"]
+    },
+    {
+      "title": "MDRC 2026: AI, Academic Publishing and Research Methods Take Centre Stage at IIFT Kolkata's Colloquium",
+      "summary": "A major academic colloquium at IIFT Kolkata spotlights the growing convergence of AI, academic publishing, and research methodology, reflecting broader institutional engagement with AI in scholarly contexts.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1J0RGZlQTVBUk9fMzJ1ZlhGaWh1Y3prOFU5VWJYLVlBMmw1YWxuSDVqemd6Z3l2LWEwOTAtZHhBQ3MtQTJ6R0pORmxlcUpjMDhYdENXc3N3NTNJVS1QM01yTDJuSVR1SDlsTVlIQWNvVFZJbk41LTJSTWRwbVhYMS1QbkMtOUFUSW9oem9UYm85YkdiQ3NNVktXa0VDTEp6cW5GVUFmTlh0LUlGdTJKR2RWVmRLcXEydE14WGJsdUZURVVoc0FQaFdZZlN4eGFCU1N2RzVB0gHbAUFVX3lxTE8xd190STZSSExkc2ZBM3VKbUhHdkgtakpGLXk5aGR2UE5WQ2FUbHJleTZxb1pXM1VucHpNSXpYdlZYUWVldDlmZk1GMlEtVWNiT1ZlNUx0YjdXOWdOME9LLWlFLS1jV3FEMWZEbDBqRGtrX3pocTh5ekR0ZFEwVHRwVTRtaGRCbFptT2pnbDN3cVdSMmg5aDcyZXVjSWpGTjAxZFZvQmt2VFljdXE3V3RaOTRLRHFPa3I4bkZtbEZpd0pLY0VudGh0ZlNxMkJNRW10LWg3RE5WSGdIQQ",
+      "topics": ["academic publishing", "AI industry", "research integrity"]
+    }
+  ],
+  "ethan_mollick": null
+}
