@@ -1,0 +1,66 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Stability AI Wins Landmark UK Copyright Appeal Against Getty",
+      "summary": "A UK court has rejected Getty Images' copyright appeal against Stability AI, ruling that an AI model trained on copyrighted photos does not itself constitute a copyright violation. The decision is a significant precedent for AI training data disputes in the UK. Multiple outlets confirm the ruling, with the primary reporting coming from established tech and legal press.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1BVQktwSGY5ZXBqdlM2TFF2ekZTUmpXV2czeXA4Y1pEZmR0UEhDU2dLcjB6cmRjU0htS0xicFJRRndQYnFXZk5UckN2ZUZybHBSUjVGd3c1S1VuZGpOWmQ3ek5TT3p1aWY0OEtGc3BUYldzSzgyaDl3LVRQN0FLTzJRLUt4dDVnTGU0a2FOZzFPTlFJZFEydnFQUkxBM3dvM3NTRHNlaUdXMUNHeGVQa1l1a1Y?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "New York Times Sues Musk's AI Company, Seeks Destruction of Grok Models",
+      "summary": "The New York Times has filed a lawsuit against Elon Musk's AI company, seeking the destruction of Grok AI models in a copyright dispute over training data. The case adds to a growing wave of major media organisations taking legal action against AI developers over unauthorised use of copyrighted content.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2xaTGtvbWluUk5qbm9EaDc1Y3hYNzVrNnV2Mk5obkFVZkp0SkRRckhsWHkzTkl1SnZfZzVZZkk3RDVvVmVNTU1EU2lXZ3JaREp3YVhlNmFwTmN2cC14UVlkczVjSF9VUnFkWkQ4MlRkY1l3Y1NGdklpSFhQZDE1clZ3?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "Intellectual property: Why artists are worried about proposed copyright changes in Australia",
+      "summary": "Australian artists are expressing concern over proposed changes to copyright law that could affect how AI companies use creative works for training. The debate reflects a broader international tension between AI development interests and the rights of human creators.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QXNCeUFZVW4tZ2k4REhOUThPZWMwTmlMU2RsLVVSS0ZnUWhLM3JDQ3BfVnhpNnFRRnVZOHc1bGRyaExoYXJ0RDFsaXhhNVJhNW5uQ2lPeGwwcmdYdUE?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Bad day to be a platform? Ohio court clears Google's Shopping Ads but sends Amazon's print-on-demand service to the jury",
+      "summary": "An Ohio court has dismissed copyright claims against Google's Shopping Ads but allowed claims against Amazon's print-on-demand service to proceed to a jury trial. The IPKat reports on the divergent outcomes, which have implications for platform liability in intellectual property disputes.",
+      "url": "http://ipkitten.blogspot.com/2026/12/bad-day-to-be-platform-ohio-court.html",
+      "topics": ["litigation", "AI copyright", "book publishing"]
+    },
+    {
+      "title": "Richard Holden has the economics of AI and copyright backwards",
+      "summary": "A commentary piece challenges economist Richard Holden's argument on AI and copyright, contending that his economic framing misrepresents the incentive structures underlying copyright protection for creators in the context of AI training.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc2OVc4NlNLOTUzX3VyazlZak1vNVU2aDktTHpnMjNSQjZLZ3lCSGwzZi1xb2p6TmpDcUp1aFlxWWY5Y0tfWmdDQTlPX2lHNFYxcGhlcDhSamFWamRjNktkZGo1UlBkZDJIRkdJRHQ4M1hibnhmR0lTRGxJVFRIUVZ0Tm1CLTg4SjVseHEtbTFYc25hTW5RcXM0MFF6N3U2Mml4RV91b0VpdU5RT2FpU3lkUQ?oc=5",
+      "topics": ["AI copyright", "policy"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "The Adobe AI Clones: Where Is The IP Line Drawn?",
+      "summary": "An analysis of where intellectual property boundaries lie when AI tools such as Adobe's clone features replicate or closely mimic copyrighted creative works.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRm5UOEJYOEgyODF2ajBmWmxIbWNabDA3a1B6STNpNWNFWnE4YjB1RDBtcHRTR2FKOUd4TGYydVh6LWl1V1pRU25DLWZhMlctM3RxTC0tbTJaajZlOEE2S0tQQnZRRWIxYUtfWU12OEJYYTB5VUM3elZpMlNUMjVXTmJ6TzR0eGF2RkN1T2RfWXlCeW90RUhYaGVZQ2hWR2dWWU9ERDJGV0hHeWFDX2JWXzIwWks?oc=5",
+      "topics": ["AI copyright", "software"]
+    },
+    {
+      "title": "A FOI request, a disclaimer and a copyright claim walk into the High Court",
+      "summary": "IPKat reports on a UK High Court case examining the intersection of Freedom of Information requests, legal disclaimers, and copyright ownership.",
+      "url": "http://ipkitten.blogspot.com/2026/12/a-foi-request-disclaimer-and-copyright.html",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "The Future of Scholarly Publishing — SSP Pulse Check Report",
+      "summary": "The Scholarly Kitchen publishes the SSP Pulse Check Report examining trends and challenges shaping the future of scholarly publishing, including the role of AI.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/",
+      "topics": ["academic publishing", "AI tools"]
+    },
+    {
+      "title": "When Legal AI Gets the Facts Right and the Case Wrong",
+      "summary": "An examination of how legal AI tools can accurately retrieve facts but still produce incorrect legal conclusions, raising concerns about reliability in legal services contexts.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0tFSlRoWklwWkEydnVoVFBzMEplWU5iYUtWaHRiSXdPQjV5QnM2SzlUdmpONGQ5aktreGJadXJjeFY2TEJqX0RKNDBFUF9JejhlRU1fVEpIZHYwbFRSRC10UGUwUkVreWU3YXNBUXFvMHlsUDBCM0F1aGoxdXQtWHByaE5SMlhCQl9rRl95S0xvLXFFMmJxa040RDU0V3pn?oc=5",
+      "topics": ["legal services", "AI tools"]
+    },
+    {
+      "title": "Does Malta need a new law in AI-generated works?",
+      "summary": "An analysis of whether Malta's existing copyright framework is sufficient to address the legal status of AI-generated works or whether new legislation is required.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVldGMjZpSW53U2NQMlFKOGQ0aG9jRnJDc1BVVlhONWNPS1VWZW5TYUtSeFNVT1dKZ3VkS2JRNDUzUzl1aE5uY0Q0VlB0WS11TnlFVEZxMjBKQVg0Sk9VOTZCb0FuMXJYUi1NYngzdWktdUF6SWZTMkF0Wm05Ul9UNXpwaw?oc=5",
+      "topics": ["AI copyright", "eu law", "policy"]
+    }
+  ]
+}
