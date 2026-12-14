@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Getty Images v Stability AI: Court of Appeal decision exposes limits of UK copyright law",
+      "summary": "The UK Court of Appeal ruled against Getty Images in its copyright claim against Stability AI, finding that the AI model trained on copyrighted images does not itself constitute secondary copyright infringement. The judgment has been widely noted for exposing gaps in UK copyright law, including the possibility that AI firms could 'offshore' training to circumvent UK rules. The decision leaves significant AI-copyright risks unresolved.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHZfdHo0dloycFZaQ3l3QUZ3Nkd6djlMSWdIREpLSEFsSzZHOG9FYVNHZXpDMlk4NkVRb081Y3pzTjc0aThnMW5sNWd3LTVQa0JlOVUzb1M0NFl5LURNMHI5dENGYWJvMHdyY2JUWVFjemh3N1R4Y0x3NGNQVXk1QXY0RTF3TVg4aXZrTnRLRzhWRlZtclhYREdpQkFXaDlMV3ZweDZxRE51ODdMMnhjYXh4NG1zV3c",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+      "summary": "The US Senate passed a funding bill that includes a provision giving President Trump greater control over the Copyright Office, raising fears among AI critics that the administration could steer copyright policy in favour of AI companies. The move has alarmed publishers, authors, and copyright advocates who warn it could undermine protections against AI training on copyrighted works. The story has been covered across multiple major outlets including the New York Times and Ars Technica.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2x5eFI4by1aa0RuZ0dMeVh5Y2xfR3Jya084d1ZIWDJIVUZRNXQxcHNrb0YtaTlsdDNJZS10T1FqYTlZWWZvaGY5RGZQSWRRblV0TjlhR2d2b013cXFlXzVpdlczTXphakVac2dmN0k3ay1NMUpLQ0hhZnI3Q0gwODVpVkl5WVR3NUhRdGJiU0xCYWNlbkNYOUVXWHdnN25Ga2c",
+      "topics": ["AI copyright", "policy", "US law"]
+    },
+    {
+      "title": "AI companies can circumvent UK copyright rules by \"offshoring\" training says Court Of Appeal judgement in Stability vs Getty battle",
+      "summary": "Analysis of the Getty v Stability AI Court of Appeal ruling highlights a significant finding: AI companies could potentially avoid UK copyright restrictions by conducting model training outside the UK. The judgment has drawn attention to the inadequacy of current UK legislation to address cross-border AI training practices. Legal experts warn this creates a major loophole with broad implications for rightsholders.",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaTVmc1AySm9rT1hJYzNXWEFwM3JXY2xVcm5haUYzY1FQVmM0M1N6NF9NS21oLVU5UEVMX2E1MF9ZVXdlR0RyRjUwRzg1OTNIeXJNZTc5QWkzX3FFWFpSWU5scU9JN2NvVHI4WUR3ZFlFdS1xOElhZ0N5R3B1OGNqZmo2Yjd6UzdqVmt2OW11SzNmQU1fU0g2THJVTTZQSXRaTWpVNHl6ZmdXSHoxLS1Rcl9oaEhtYXp3a0pmdktwRktVaFJ1UE82dkpMMXhiMGsydkMwZHE4aWl3b0t3X21qc19qYlFKbnp0UDU5YnNqR2FsMF9O",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "Artists can't see what AI learns from their work. EU wants to change that",
+      "summary": "The EU is exploring measures that would require AI developers to disclose what copyrighted material their models are trained on, responding to artists' and creators' demands for transparency. The proposal is aimed at giving rightsholders meaningful information to enforce opt-out rights under the EU's AI Act and existing copyright directives. Artists and advocacy groups have argued that without such transparency, copyright protections are effectively unenforceable.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZC1tckxhTUdzeUJpMVVGNndJdEE3R1hBaW90YThlZS16MlNndDFfdnY0RDVNOGYxRDk1N0tsUDREVWRHcTBpR3VqWGNIbk9jd0t3RkkwVHh5OGVXRmtNZmtTXzZhRzZkRTV6NVJTSWZ1UHFESXJPcjM4YVU2N1BPMXBKX2Y",
+      "topics": ["AI copyright", "EU law", "policy"]
+    },
+    {
+      "title": "Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine",
+      "summary": "The Scholarly Kitchen publishes a conversation with Roy Kaufman — a prominent figure in publishing rights and licensing — and early career researcher Victoria Buckland, covering AI's impact on academic publishing, incentive structures, and the risks of over-reliance on AI tools in research. Kaufman addresses the tension between AI capabilities and the intellectual integrity of scholarly work. The piece touches on licensing frameworks relevant to AI and academic content.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/",
+      "topics": ["academic publishing", "AI tools", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Getty Images v Stability AI: Sparkly legal gymnastics à la Lord Justice Arnold",
+      "summary": "IPKat provides a detailed legal analysis of the Court of Appeal's reasoning in Getty v Stability AI, focusing on Lord Justice Arnold's interpretation of secondary copyright infringement and the technical findings around AI model imports.",
+      "url": "http://ipkitten.blogspot.com/2026/12/stability-ai-v-getty-images-sparkly.html",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "'Dilution Theory' Is About Copyright's Whole Purpose",
+      "summary": "A commentary piece examines the 'dilution theory' of copyright harm in the context of AI, arguing that the mass ingestion of creative works by AI models strikes at the core purpose of copyright protection.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbURtdExPTUV3RU9mVl84XzBHa002eEg0RTZ0V3dsNnlWTzdIMzBjVU9zYVItejM0WTE1bjVJaHBiUHJMT05BS2Q0MFpOdjdma3ZnbUNxMHFBMHp5Mzc0SDFiN2k1SzdyUmM5ZlVPVVBrU2FoeExUREVfeVRYdnV0WjNILTlyYUpFcG9ueg",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Market Dilution or Market Delusion—Part 2: Lower Prices Are Not a Copyright Harm",
+      "summary": "A follow-up analysis challenges the argument that AI-driven price reductions in content markets constitute actionable copyright harm, examining what economic effects courts should and should not consider in AI copyright cases.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTFmRWtZTnFlZnNHbHozd1lGc2h6OWRoQ05mSVZoYlhPOFdPM1N3R1hQeTRZNmJkNTBkU0x6cHNnQ1BseTVEaWtuSnN5TTVQLUJ3ekNsbXd0Y1pub2d4T3Rpbnk5czdWT1IxUHJhYzhHVjdYOGgxS2VTV2J5SVl1eGdycDZOUDZFMEpIazBaclVIQjl0MTBvbGtOVXROWnZmZjYwSDByYXhrRTllbUdvNWNpb2RxQQ",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "US lawmakers give Trump greater control over copyright office",
+      "summary": "Reporting on the legislative provision buried in the US funding bill that transfers greater executive authority over the Copyright Office to the president, with implications for AI policy and ongoing copyright disputes.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHZhNmdGdmxndUNHWU8zWFNqcU81UU1mWmtfUHhKbmlaZjJEMVJJU3ZxY0dSLVpEdGVaZWxEUGxELTlaa3JheW4zLUl4TC1heE12OGNCSnVLSW82OHJmSU5jQjVhc3JuS0dNTEY5VHZmckQ5c3F4aF9BcmQtUlJBaEduNXYxZ3g0RUhnNHoxaDVFMEJsMTM0N3RzTnNRLWdpbmc4VXBR0gGrAUFVX3lxTE82Y1ZKV0ljOHdqVkN2aUEwSzNVTTI5T3hCTnlBTWFOZzFUWnNrUkV4bEZWMENBWlVYbG1MTFkxajFRZmVDZTlTQTNQWnptUHVjWTRHVkpveDdIUFZ3ajlXTFZQSmhJM3dXYjBUVDRRWFF0bUJGMWpVenBsYlBBRTVEYksyczhMVV9IU0ZRUE9ISGFQM2NHa0pQV2tBeWVfdFQzMjYtYkFsWi1fYw",
+      "topics": ["AI copyright", "policy", "US law"]
+    },
+    {
+      "title": "This AI Startup Says It's Sending Unsolicited Checks to Hollywood Studios. Experts Are Skeptical",
+      "summary": "A startup claims to be proactively compensating Hollywood studios for AI training use of their content, but legal and industry experts question whether the payments have any legal basis or practical significance.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFZ5aC1ZUHRKYTB2VGJFdE9oU2UxV05YYUxOTWJsZzFrV05CTDhoaFhGTHV2YnFtNFZ2RmVfdldUVW1kYnRNQXRSS1JZOEZCVk5YQkEyYkJFM281anA2UTh5SUVaVllWdHFLamU2OXFMdjJ1WWVLMEZoY3F6Vkc2NExXNEJzSGpieFhvNk9FU3owaW9zb25xQk5ROWkxbmthMWZDQTR3",
+      "topics": ["AI copyright", "licensing"]
+    },
+    {
+      "title": "Bad day to be a platform? Ohio court clears Google's Shopping Ads but sends Amazon's print-on-demand service to the jury",
+      "summary": "An Ohio court dismissed copyright claims against Google's Shopping Ads but allowed claims against Amazon's print-on-demand service to proceed to a jury, in a ruling with potential implications for platform liability and IP.",
+      "url": "http://ipkitten.blogspot.com/2026/12/bad-day-to-be-platform-ohio-court.html",
+      "topics": ["litigation", "AI copyright", "software"]
+    },
+    {
+      "title": "Intellectual property: Why artists are worried about proposed copyright changes in Australia",
+      "summary": "Australian artists and creators are raising concerns about proposed changes to copyright law that could expand exceptions for AI training, potentially weakening protections for creative works.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43QXNCeUFZVW4tZ2k4REhOUThPZWMwTmlMU2RsLVVSS0ZnUWhLM3JDQ3BfVnhpNnFRRnVZOHc1bGRyaExoYXJ0RDFsaXhhNVJhNW5uQ2lPeGwwcmdYdUE",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Does Malta need a new law in AI-generated works?",
+      "summary": "A commentary piece examines whether Malta's existing copyright framework is adequate to address ownership and protection questions arising from AI-generated creative works.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVldGMjZpSW53U2NQMlFKOGQ0aG9jRnJDc1BVVlhONWNPS1VWZW5TYUtSeFNVT1dKZ3VkS2JRNDUzUzl1aE5uY0Q0VlB0WS11TnlFVEZxMjBKQVg0Sk9VOTZCb0FuMXJYUi1NYngzdWktdUF6SWZTMkF0Wm05Ul9UNXpwaw",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "When Legal AI Gets the Facts Right and the Case Wrong",
+      "summary": "An analysis of the limitations of AI legal research tools, finding that while they may accurately retrieve facts, they can misapply or mischaracterise relevant case law in ways that could mislead practitioners.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0tFSlRoWklwWkEydnVoVFBzMEplWU5iYUtWaHRiSXdPQjV5QnM2SzlUdmpONGQ5aktreGJadXJjeFY2TEJqX0RKNDBFUF9JejhlRU1fVEpIZHYwbFRSRC10UGUwUkVreWU3YXNBUXFvMHlsUDBCM0F1aGoxdXQtWHByaE5SMlhCQl9rRl95S0xvLXFFMmJxa044RDU0V3pn",
+      "topics": ["AI tools", "legal services"]
+    },
+    {
+      "title": "YouTube Launches Landing Page for Books [Metered]",
+      "summary": "YouTube has launched a dedicated landing page for books, signalling a move to deepen engagement with book content and authors on the platform, with potential implications for publishing and content licensing.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/102016-youtube-launches-landing-page-for-books.html",
+      "topics": ["book publishing", "licensing"]
+    }
+  ]
+}
