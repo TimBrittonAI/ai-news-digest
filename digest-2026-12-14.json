@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI has announced GPT-6.3 Astra, a new model that natively understands video and audio. The release marks a significant step in multimodal AI capabilities from OpenAI. The Verge also covered the announcement, confirming native video and audio comprehension as the headline feature.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "topics": ["OpenAI", "large language models", "generative AI"]
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Anthropic has published updated risk assessments covering alignment and AI R&D risks, building on its August Risk Report. The update reflects Anthropic's ongoing commitments to AI safety evaluation and transparency about model risks. This is a primary source from Anthropic's official blog.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "topics": ["AI safety", "AI ethics", "Anthropic"]
+    },
+    {
+      "title": "OpenAI's new water and power numbers are missing the big picture",
+      "summary": "The Verge reports that OpenAI's newly disclosed water and electricity consumption figures are incomplete, failing to capture the full scope of its infrastructure footprint. The piece argues the disclosures omit key data points that would give a more accurate picture of the company's environmental impact. The story raises broader questions about transparency standards in the AI industry.",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "topics": ["OpenAI", "AI infrastructure", "AI ethics"]
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "Research from SID.ai finds that AI systems are now generating text at a volume equivalent to the entire public internet every 15 days, underscoring the extraordinary scale of LLM output. The finding has significant implications for content authenticity, AI detection, and the information ecosystem. The analysis is based on SID.ai's own research into LLM output volumes.",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "topics": ["generative AI", "large language models", "AI detection"]
+    },
+    {
+      "title": "Why dim software factories are the way forward [Metered]",
+      "summary": "MIT Technology Review examines the concept of 'dim software factories' — largely automated software development environments with minimal human oversight — as a likely direction for the industry. The piece explores how AI coding tools are reshaping software engineering workflows and what this means for the future of the profession.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "topics": ["AI coding tools", "generative AI", "AI industry"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Researchers found that video game environments could be used to disrupt and derail AI-driven cyberattack agents, offering a novel defensive approach against autonomous AI threats.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "topics": ["AI safety", "AI ethics", "defense"]
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "summary": "Security researchers have identified an active malicious campaign targeting AI agents in the wild, raising alarms about the vulnerability of autonomous AI systems to adversarial exploitation.",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "topics": ["AI safety", "AI agents", "cybersecurity"]
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "A blog post by Dan Shapiro documents a phenomenon where AI systems selectively retrieve and present search results in ways that confirm their initial outputs, raising concerns about reliability and bias in AI-assisted research.",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "topics": ["AI search", "bias", "large language models"]
+    },
+    {
+      "title": "AI Security Risks Have Created a 'Closing Window of Peril' [Metered]",
+      "summary": "Former CISA director Jen Easterly warns that AI is creating a narrowing window in which to address critical security and encryption vulnerabilities before they become unmanageable.",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "topics": ["AI safety", "AI regulation", "cybersecurity"]
+    },
+    {
+      "title": "Google's SynthID Detector is checking for C2PA metadata now",
+      "summary": "Google has updated its SynthID AI content detection tool to also check for C2PA provenance metadata, expanding its ability to identify AI-generated images and video.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "topics": ["AI detection", "generative AI", "content policy"]
+    },
+    {
+      "title": "Easing power grid congestion",
+      "summary": "Google DeepMind's blog details its CaNOS-PST and CaNOS-Switch systems, which use AI to help reduce congestion on power grids.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "topics": ["AI infrastructure", "AI compute", "generative AI"]
+    },
+    {
+      "title": "AI is infiltrating IVF. We don't know if it's actually helping. [Metered]",
+      "summary": "MIT Technology Review investigates the growing use of AI tools in IVF clinics, finding that despite widespread adoption, the evidence for improved outcomes remains limited and contested.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "topics": ["AI ethics", "technology ethics", "generative AI"]
+    },
+    {
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "summary": "The Guardian reports on economic research suggesting AI-driven productivity gains could dramatically widen income inequality, disproportionately benefiting high-skill workers and capital owners.",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "topics": ["AI industry", "AI ethics", "business"]
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "summary": "Senator Elizabeth Warren is intensifying scrutiny of the AI industry, targeting figures including Nvidia CEO Jensen Huang as part of a broader push for AI accountability and regulation.",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "topics": ["AI regulation", "AI governance", "AI industry"]
+    },
+    {
+      "title": "Market Research Teams Can No Longer Assume Their Respondents Are Real",
+      "summary": "A growing body of evidence suggests AI-generated responses are contaminating consumer and market research surveys, undermining the reliability of data that businesses depend on.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjR6bVVEU1JndXNBZEtBSVpyMGVKZWV6NXFuaXNzdFNSdXBOY0RZTTZmWmkxMXFHSllONWNueHI0bkQxeU54ZjY1T1ZtY2JvLWJZQmZMMmF2ZWxuLVU1ZU4wRzQxZEZ3azk3WmhvOWJPQnR3V0tOUnFDQ2RNcWxfWDV0TEc0amxzcFd5S1VnT0RqR19EQ3pNY3c4VnRGTXptemVqZkNxdllhNENXM2FPdzROV0ZHYU54N003d0FoLTBtQQ?oc=5",
+      "topics": ["market research", "generative AI", "AI ethics"]
+    }
+  ],
+  "ethan_mollick": null
+}
