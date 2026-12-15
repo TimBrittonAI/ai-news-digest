@@ -1,0 +1,84 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Getty Images loses AI copyright appeal in 'disappointing result for the creative industries'",
+      "summary": "The UK Court of Appeal ruled in favour of Stability AI in Getty Images' copyright infringement case, finding Stability AI not liable for secondary copyright infringement. The decision has been described as a setback for the creative industries and exposes limits of UK copyright law in the context of AI training. Cross-border uncertainties remain unresolved as the case's implications differ from parallel US proceedings.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenZvWG5pTDRPSU9OR2RTQkFxbXlqU2xEYk1FZXhRNXBmd3loVklsUVVHcTQzOVA5ckV5WEJGRHZ4NzBzZlJLdW1zVlVkT19PSlRsanl2aTBXTzZ2YS14Q3BGVnMyRnJTdlBXZG1kSldHWjF4SDdkZnNsQWRubjFNQlhHT3hxRGFuNHhoeEYzRE11LWpBOEdDWFk2a2lNXzZTSmlyUWdOc2V0ZGxQd0puZDU3THZRUG8xaUhia1JlU2tURVU?oc=5",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "Publisher Says AI Cos. Pirated Books To Train Grok",
+      "summary": "A publisher has filed a claim alleging that AI companies pirated books to train xAI's Grok model, adding to the growing body of AI copyright litigation centred on training data. The case follows a pattern of publishers and rights holders challenging AI developers over unauthorised use of copyrighted works.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWpOUHoyM3hqeURfM1dqT0stbWFHWnFVNDJwOFhWRnc3UW1yRHZNSG9CUG9Ua04wNldiYjRhMzlZQ1lSSHpYZXdDa084RVQxVUFVRkwtMGdrMFJtWDdQQTM3RjN0S1BxVE03LU9zODBZMVZqWUZUZWNQTnpxelBiUUJGcDJtM01jT3daQlpJbVBQeUhTTzMzRHRIYlpNT0dPWnJQQmZkdUQ5NUJoZVN3OWpR0gFeQVVfeXFMUGtfOTIwNjl5SXlZaFd6Vkg0UmFPUmxLdHMxVFU3OHNTU3g2ZjdLQWMtbERUWHZMbWZncXJDdllhMVY5N1dabHZmdzB3T1ZESG5vWFRFX1RIYVAyMmt2dw?oc=5",
+      "topics": ["AI copyright", "litigation", "book publishing"]
+    },
+    {
+      "title": "Rehearing Denied: The Third Circuit's Landmark AI Fair Use Ruling In Thomson Reuters v. Ross Stands. Is The Supreme Court Next?",
+      "summary": "The Third Circuit has denied a rehearing in Thomson Reuters v. Ross Intelligence, letting stand its landmark ruling on AI and fair use. The decision is being watched closely as a potential precursor to Supreme Court review, with significant implications for how fair use applies to AI training on copyrighted material.",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRkdwTk1mRVdqOHMxcVduMGtxckdYZks1Umt4eWllTng2dWlTeEVDYmRfdmZ6T0tJazVPWVBwVFM4Q3Y3VUlpcmR4UmI2WS1rTUVXREZzd2JNOXdUZTFzX2lPMWxzOW1zaVZ2RHFITEFRRlAybmNGSV81YW04SS1MRXRYb1hmTkMxa2F3XzZTN3djQnhZR3VyT3RfaWJJSVJDY1M1ZVpiaGtpLUZLNnhPbXBZUzAxZzVzYk9udC10cWhuMkxxbUJGWUxncHM2dHJUODduT284NEtDTVVOcWFOVEZJdUg3SkpWSzJrMEpxNnZibkJvQkV4eVpWZ0hhY1FHNjQ4c3JySXZzYll3YUpCdXdhNC1USjBZcGJxMEhIUnV5QQ?oc=5",
+      "topics": ["AI copyright", "litigation", "fair use"]
+    },
+    {
+      "title": "Congress Gives Trump Power Over Copyright Office, Raising AI Concerns",
+      "summary": "A US government funding bill has passed that transfers significant control over the Copyright Office to the Trump administration, raising concerns among AI policy observers and rights holders. Critics warn the move could influence how AI-related copyright disputes and policy are handled at a critical moment for the industry.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTURoUmhGamxvNEo2dFJHXy1HMGthU210b1lLekNxcUROYjJBTThxa3JQNC1MbzRSQ2hsenZVSEFRSldWbkhVR0NSTDh4dHc3cThqMTNEYnBEaHZsallSZ056Yko5QlJMZUptZkw2dGVPY2d3MDc2WkdBRGxYWnF5Z19PZ0tLWHltLXc4LXRTSEVNUEtyTmgxYnR2TURicVpyWnNZWF9pZ1p3ZXc?oc=5",
+      "topics": ["AI copyright", "policy", "US law"]
+    },
+    {
+      "title": "Some Publishers to Give Their Share of Anthropic Settlement to Authors [Metered]",
+      "summary": "Following a settlement with Anthropic over alleged copyright infringement in AI training, some publishers have announced they will pass their share of the settlement proceeds on to authors. The move reflects ongoing questions about how compensation flows through the publishing industry in AI copyright disputes.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102015-some-publishers-giving-their-share-of-anthropic-settlement-to-authors.html",
+      "topics": ["AI copyright", "book publishing", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Stability's UK appeal victory leaves AI-copyright risks unresolved",
+      "summary": "Analysis of the UK Court of Appeal's Stability AI ruling finds that while the decision favours AI developers on secondary infringement, broader copyright risks for AI firms remain legally unsettled.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2s0VFRlQWZpR2tNWVJBZmtaaHlGdWtYUVBMTGY4SEhFMXZ4UmFYaldWcmwtT3kwS1RRQXNaeHJuNktXczRGM19EVUlyd2IwX29NUVMtM1BOYmExYWxOTkhRNWtvWnNmMUViVW5uT2Z6QVNoQmRwRmpmd05SbXlxSFFFdEhWb1hndGE1T0VhM3lWMFF1cG1sUUVUc19LbjZhQUxhaHRfUnJiakRheUp3?oc=5",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "South Korea publishing group opens AI copyright marketplace",
+      "summary": "A South Korean publishing group has launched a marketplace designed to facilitate AI copyright licensing, offering a new commercial model for rights holders seeking to authorise AI training use of their content.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV044cHhab0s1TkpxcWhVRlg1YTZwTGlpNTFnWWtpYzZ4U1NtSnAwdmRDX25VeXZDUjUyVmpxX3JjbGZENDFWaHhmR09qMHQ4Q3NyeEJIZnJzU0czUC1yZ1c1R1Y0eXNRWmN6bFlUM29wSTNCck1rcnRNaTBvUTBYNWNHRTc0VDE3QTlkRk83eHJ1bnhlcmZRU01PWm1idDkxcklpV0lCN2pZVWtleXN2ajBHd1oxbkFvd3h0aGc1WVhkQdIBWkFVX3lxTE5WaEZTZXNOUEtSTzFlN0FNX2FEckd5bVgxajhCTl9MUFNmaWFZX2NSTDNHcTBJa3FBRURNYnBZM29uYUhUWjdyR050QnBjaW0wbjUtTTU0YUhXdw?oc=5",
+      "topics": ["licensing", "book publishing", "AI copyright"]
+    },
+    {
+      "title": "Artists can't see what AI learns from their work. EU wants to change that",
+      "summary": "The EU is exploring transparency requirements that would give artists visibility into how their work is used to train AI models, as part of broader efforts to implement the AI Act and related copyright frameworks.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZC1tckxhTUdzeUJpMVVGNndJdEE3R1hBaW90YThlZS16MlNndDFfdnY0RDVNOGYxRDk1N0tsUDREVWRHcTBpR3VqWGNIbk9jd0t3RkkwVHh5OGVXRmtNZmtTXzZhRzZkRTV6NVJTSWZ1UHFESXJPcjM4YVU2N1BPMXBKX2Y?oc=5",
+      "topics": ["EU law", "AI copyright", "policy"]
+    },
+    {
+      "title": "'Dilution Theory' Is About Copyright's Whole Purpose",
+      "summary": "A commentary piece examines the emerging 'dilution theory' in copyright law and its relevance to AI, arguing it speaks to the fundamental purpose of copyright protection.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbURtdExPTUV3RU9mVl84XzBHa002eEg0RTZ0V3dsNnlWTzdIMzBjVU9zYVItejM0WTE1bjVJaHBiUHJMT05BS2Q0MFpOdjdma3ZnbUNxMHFBMHp5Mzc0SDFiN2k1SzdyUmM5ZlVPVVBrU2FoeExUREVfeVRYdnV0WjNILTlyYUpFcG9ueg?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Copyright Law in India 2026: Landmark Judgements, AI, Music Royalties and the Future of Digital Ownership",
+      "summary": "A review of India's copyright landscape in 2026 covers landmark judgements, the intersection of AI and intellectual property, and developments in music royalties and digital ownership rights.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83NnJiTkZCX0wxM1U0TlBLRlpmbmJNZTFyVzloRnpCZnZjUnVNOXhSZUhxZlVjdVZaZU5NQ2xhMGU4OFV2blBwd3MzNURfeWl0RnY3MWNmaExUZ2xPR1NVdFdibDY5NkdObTlvRW16eUpCck9oaEhzQ2tQQllnZEk?oc=5",
+      "topics": ["AI copyright", "licensing", "policy"]
+    },
+    {
+      "title": "AI And Intellectual Property: Three Risks Businesses Can't Ignore",
+      "summary": "An analysis identifies three key IP risks for businesses arising from AI adoption, covering training data copyright, ownership of AI-generated outputs, and infringement liability.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzdnaHdlWXNNNHhsd2JNSG5hVnA0XzRTWjRtN2RJX0xfekxYQjRjNDVnS0tmc1pLbVlhZnh1TlJGYlBRcHFFLVlRQVNZbWtLbWNDSlgzd09WbG9IeHFQejh4QUVabS1KVFpIYUxpMWdlNGluakx4ZldCMHREWF8xN0hHalAtbTQ4cFpzY0VvV2hfMmlINjIyZVV6RUp5czdwVV9OLWdiZkg4RGcwNTRQZFA5Q2ZtZnd0a1dHSy1qc1p5TjF0?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "Does Malta need a new law in AI-generated works?",
+      "summary": "A commentary examines whether Malta's existing copyright framework is adequate to address AI-generated works, or whether new legislation is required.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVldGMjZpSW53U2NQMlFKOGQ0aG9jRnJDc1BVVlhONWNPS1VWZW5TYUtSeFNVT1dKZ3VkS2JRNDUzUzl1aE5uY0Q0VlB0WS11TnlFVEZxMjBKQVg0Sk9VOTZCb0FuMXJYUi1NYngzdWktdUF6SWZTMkF0Wm05Ul9UNXpwaw?oc=5",
+      "topics": ["AI copyright", "policy", "EU law"]
+    },
+    {
+      "title": "Law Firms Plan to Reduce Junior Associate Ranks, as AI Reshapes Big Law Pyramid",
+      "summary": "Major law firms are planning to cut junior associate headcount as AI tools take over tasks previously performed by entry-level lawyers, reshaping the structure of large legal practices.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPenZvWG5pTDRPSU9OR2RTQkFxbXlqU2xEYk1FZXhRNXBmd3loVklsUVVHcTQzOVA5ckV5WEJGRHZ4NzBzZlJLdW1zVlVkT19PSlRsanl2aTBXTzZ2YS14Q3BGVnMyRnJTdlBXZG1kSldHWjF4SDdkZnNsQWRubjFNQlhHT3hxRGFuNHhoeEYzRE11LWpBOEdDWFk2a2lNXzZTSmlyUWdOc2V0ZGxQd0puZDU3THZRUG8xaUhia1JlU2tURVU?oc=5",
+      "topics": ["legal services", "AI tools", "software"]
+    }
+  ]
+}
