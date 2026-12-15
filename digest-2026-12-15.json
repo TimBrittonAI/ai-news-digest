@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Meet Skydive — OpenAI claims ChatGPT will use your computer faster than you can",
+      "summary": "OpenAI has announced Skydive, a new computer-use capability for ChatGPT that the company claims can operate a computer faster than a human user. The Verge reports the feature is designed to let ChatGPT take control of desktop environments to complete tasks autonomously. This marks a significant step in OpenAI's push toward agentic AI products.",
+      "url": "https://openai.com/index/meet-skydive",
+      "topics": ["OpenAI", "AI personal assistant", "generative AI"]
+    },
+    {
+      "title": "OpenAI on AI safety and insurance: 'Is insurance the answer?'",
+      "summary": "OpenAI has published a post exploring whether insurance mechanisms could serve as a framework for managing AI risk and safety. The piece examines how financial instruments might be used to incentivise responsible AI development and deployment. It reflects OpenAI's ongoing engagement with AI governance and safety questions as its models grow more powerful.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "topics": ["AI safety", "AI governance", "OpenAI"]
+    },
+    {
+      "title": "OpenAI: Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI has published a post on the importance of maintaining human understanding and oversight as AI systems approach and potentially exceed human-level capabilities. The piece addresses concerns about over-reliance on AI and the risks of humans losing meaningful comprehension of the world. It sits within OpenAI's broader AI safety and ethics communications.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "topics": ["AI safety", "AI ethics", "OpenAI"]
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Publishers are alleging that Meta's 'Project Vellum' was a large-scale operation to scan millions of books to use as AI training data, according to The Verge. The claims add to growing legal and ethical scrutiny of how major AI companies acquire training data. Meta has not publicly confirmed the project.",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "topics": ["generative AI", "copyright", "AI ethics"]
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is rolling out a significant update to Gemini that gives it agentic capabilities comparable to Meta's Muse, according to The Verge. The update enables Gemini to operate more autonomously across tasks and integrates new model capabilities for enterprise users globally. The move represents Google's push to keep pace with rivals in the AI agent space.",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "topics": ["generative AI", "large language models", "AI industry"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves [Metered]",
+      "summary": "MIT Technology Review reports that pharmaceutical companies are paying doctors up to $500 an hour — and up to $3,000 each — to train AI replicas of themselves for use in drug-company market research.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "topics": ["AI ethics", "market research", "consumer research"]
+    },
+    {
+      "title": "The AI clone economy [Metered]",
+      "summary": "MIT Technology Review examines the emerging industry of AI-generated clones, exploring how businesses and individuals are creating digital replicas for commercial purposes.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "topics": ["generative AI", "AI ethics", "business"]
+    },
+    {
+      "title": "Where does AI leave peer review?",
+      "summary": "A news article examines the growing tension between AI-generated research and academic peer review processes, raising questions about research integrity in an era of generative AI.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQkNremI5UkZyQnNlaXdOOExZV0N0RUd2Sml0SjJhZnZRdFdNYnp3cHhUTmliMThxbW9ibThYei1qb0NKT2tERzBXUTZtS3A3bTNoeFVGSHB5UktkdHE4elFQZ0pJbzhTTnpHS3BXQXF5d21VLXNuOGJiRm5TMGc",
+      "topics": ["academic publishing", "research integrity", "generative AI"]
+    },
+    {
+      "title": "Apple's iOS 27.3 update expands Siri AI",
+      "summary": "Apple has released iOS 27.3, which expands the capabilities of its Siri AI assistant, though the company is separately delaying its Siri Recap and Live Rewind features.",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "topics": ["AI personal assistant", "large language models", "AI industry"]
+    },
+    {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "summary": "Meta's engineering blog details how the company is using AI tools to identify privacy vulnerabilities in its systems, outlining the methodology and early findings.",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "topics": ["user privacy", "AI tools", "generative AI"]
+    },
+    {
+      "title": "Stack Overflow's boss insists it isn't dying",
+      "summary": "Stack Overflow CEO Prashanth Chandrasekar discusses how the platform is adapting to the rise of AI coding agents like Claude Code and Codex, arguing the site remains essential for developers.",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "topics": ["AI coding tools", "large language models", "AI industry"]
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Nvidia's blog explores the strategic question of where businesses should direct AI investment given the rapid pace of model improvement, arguing for infrastructure and application layers over model development.",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "topics": ["AI infrastructure", "AI industry", "business"]
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to 'NORAD Tracks Santa'",
+      "summary": "OpenAI has announced a partnership with NORAD to integrate AI into the annual NORAD Tracks Santa holiday experience, expanding interactive capabilities for users.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "topics": ["OpenAI", "AI industry", "chatbots"]
+    },
+    {
+      "title": "How AI is impacting Math 55 at Harvard [Paywalled]",
+      "summary": "The Wall Street Journal reports on how AI tools are changing the experience of Harvard's famously demanding Math 55 course, with students and faculty grappling with the implications for mathematical education.",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "topics": ["generative AI", "AI ethics", "large language models"]
+    },
+    {
+      "title": "Is Your AI Employee Struggling? Try Saying 'I Love You' [Metered]",
+      "summary": "Wired examines research into how emotional language and encouragement directed at AI systems can affect their performance, raising questions about human-AI interaction and anthropomorphism.",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "topics": ["large language models", "user interaction", "AI ethics"]
+    }
+  ],
+  "ethan_mollick": null
+}
