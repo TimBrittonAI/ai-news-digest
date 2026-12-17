@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "AI's challenge to aged UK copyright law spotlighted by Getty-Stability judgment",
+      "summary": "The Getty Images v Stability AI judgment has thrown into sharp relief how outdated UK copyright law is in handling AI training on protected content. The case highlights the tension between existing legal frameworks and the rapid development of generative AI, with implications for how courts and legislators may need to respond.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSDRGekdQNDFsSFN5NFdWVklRcEp0UEIxM3hCVURucjgxM0Z6UXhoWHY2V2ZYdXIwbXhRUmJDbzRwdVNub3FiTzJUYkF3UEJNSEQ2YlBNaHE3YmJDOWYyU0xrMVJJUFNXMW5aVS1RU19FeWt0T01qY1lGTWEyQTN0TVlfLWdKeDNjbGdPWW1uUnIyZ29xTlVvdGcxcTAwRTdxOVpNeTJRSEQwSEJ6dTRNWlZvSmVOb2xyQlZlTXlXd2lKRUZNaXVfRW1raWZaMTNXQjlWeUd3WnprRmp5UlpF0gFaQVVfeXFMUERTS3JTNExUVnhveVJzeWJRMVlOVjRrSlJGNTlBQkJOUjZ4ZXgyWVRVd3BpMC1TUzd1QUdKX0dQaXFxbTVmN2UtbjhQNUZ5SFQ2dFVBaGk1TUxR",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "Skyhorse Charges Elon Musk's AI Company with Copyright Infringement",
+      "summary": "Publisher Skyhorse has filed a copyright infringement lawsuit against Elon Musk's AI company, alleging unauthorised use of its books to train AI models. The case adds to a growing wave of litigation by publishers against AI developers over training data.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmtfOWdvbVRXamRNck8zZVVMY1dvSmdDazRvMndmVHBtMmp2NEtGelEzbGlhRkpwOFFJbHp3NXhRLWpmeUlJRmFYR2lPUTlSQ2FlSERFaWJWR2NBMExjdVZFbzEtNExoV3NrY2J6ZXFiaHlUMTR3NXlTWjFEdmg4Wi1IUGYyY1BQV3RZQU10b0g0V2VuSThOb2VsMzNoZjB6YUZCd1U5el9qUWd0OGlmaE5qT3NjQTE4ZUtEQi1ZS1lrOHhqRzEwZGN2TV9PNGVUMUFGcEdyRFF0UWtISEE",
+      "topics": ["AI copyright", "litigation", "book publishing"]
+    },
+    {
+      "title": "N.Y. Times strikes AI deal with Google as it fights copyright battles in court",
+      "summary": "The New York Times has reached a licensing deal with Google to allow use of its content for AI products, even as it continues its copyright infringement lawsuit against OpenAI and other AI defendants. The dual approach illustrates the split strategy major publishers are pursuing — litigating some AI relationships while licensing others.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXY3ejBsUVlCLWttdlEzdlhzU3d5VTdOZUZTdTFJcHVsREpxakk1bU9LOWdrenlGMkZWOFFoSVlaVkNjVUtoeWZTSHJsaFdMRXlBTF80SUVSdjUxVFBFQWhnTThzd2QtclpUaEFFVGtJQnlrd2JqS3dQVlpTWFhOWDFwQTlyTjVOa21DY1c2cVhkN0F6U1laNmRaNzRSTk5nZTJLZGMxbi12dUNqNjRBMkRBN3l2d1k",
+      "topics": ["AI copyright", "licensing", "litigation"]
+    },
+    {
+      "title": "What does Trump's new power over the Copyright Office mean for AI?",
+      "summary": "Following the Trump administration's assertion of control over the US Copyright Office, questions are being raised about how this political shift could affect AI copyright policy and pending legal battles over training data. The piece examines what a more politically aligned Copyright Office might mean for how AI fair use claims are assessed and regulated.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc",
+      "topics": ["AI copyright", "policy", "US law"]
+    },
+    {
+      "title": "NYT v OpenAI: The Publishing Sector's AI Content-Scraping Conundrum",
+      "summary": "An analysis of the NYT v OpenAI case examines the broader dilemma facing the publishing sector as AI companies scrape content without authorisation or compensation. The piece outlines the legal and commercial stakes for publishers trying to protect their content while navigating a rapidly shifting AI landscape.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOai05TVRBTENQQmdsNHhWeGxNaFZwcUtTOXVuZFFHdzlJakxDSUlEaFRRSGVKbjZjcUFnRUtPT2Z4a2FiMTNOcWp0Vmw3RE1DeHliVkszRnNZUWlMWGgtbU1YUUdTdDJQdnJjU0haaFdrLU5IVTNPQVZvOTVaRmNvX0NQWmFiOGwzcFpuakg4Y2xzbnFYMFVoZmxCdHdyOVJDTkJ5SG1MTmNVY09oeGpNYTlVeE9oZzNKVnpfeWhRXzNqNjRRV28xLWptUnlQaEg2TGYtYURXNEc",
+      "topics": ["AI copyright", "book publishing", "litigation"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "🤖 AI trained on Getty's photos. Getty still lost its copyright claim (here's why)",
+      "summary": "An explainer on why Getty Images did not prevail on all of its copyright claims against Stability AI despite the AI being trained on its images, examining the legal reasoning behind the judgment.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcV9nN1hMTjhsb1RnTnNjdkNoTlFSN1ZNN3UzZUZOdHN1UFJPNXE2Wk55RVZwZGdEcktUam0tbjRTZnctWHRDSlF6am1Zc055eDc5Z0c1QmF4d2JBTEVGY2x3aHBwc2o4WDBoYmdINzJieEsyZXo3b19RRjFxRk96amR2WmVfMTk2VXQ1bnVsSU9RaUhzOGtnMlVYVk9fZng0dmNIYg",
+      "topics": ["AI copyright", "litigation", "UK law"]
+    },
+    {
+      "title": "Who's suing AI and who's signing latest: NYT adds AI to Google partnership and sues Elon Musk's SpaceXSI",
+      "summary": "A roundup of the latest AI copyright litigation and licensing developments, including the NYT's Google deal and new lawsuit against Musk's AI venture.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmlBOGF2YlY3cWZ0dXBrNWU2WV8yMGtJVjFCRUx2eUs3b0NNTzBsenpyOEloaVppUlpMOGxOMWtRX3BJYkcxbV9mZ1d5VzZLMmMzM1RNcXUycnRRTGpKV21FT3dJVkpuYTdQeEdJbzgwdUpJcV9kMEVwbkN3VDZKUVV1RlNEVVI5ZGN4eA",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "The Art Of AI: Protected By Copyright Law Or Up For Grabs?",
+      "summary": "An overview of the ongoing legal uncertainty around whether AI-generated works can attract copyright protection and what that means for creators and AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXFvVzQ2cENJSmEtLXlKblk1aXpzU3QzdHlwbUhURzVqZE8tLS02V3ZfV1QyVjBBbFlYbmh1elJXdmZzYTVaWlVrOGF1c09falVZRE5vRy16VVFqTVE1S0pMNkhjQTVHVjVscFhodjRCM0w2TjRFc1R4TkRGTzVTelFGUFptRFlDSGlLb3d1UXFzZzRzYmE1YVplTk1IMXlNaW5GcUFnVmw5aTgxNFlCM19RTDNtV1F6MmZaTWwtS3o",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "House Democrats' AI Bill Of Rights Calls For Protection 'From Bots That Scrape Content Without Permission'",
+      "summary": "House Democrats have introduced an AI Bill of Rights that includes explicit protections against unauthorised AI scraping of content, signalling growing legislative pressure on AI training data practices.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3plaC1EakRzTFJWWkZTam9BNG4yV0VYTWIxTnRNcnJBck40YkUwQTRDT0ZTZGhMSXAzRjJYaHJjdWd3RnBUcThJNFBWTkNCcDQ0RFNqRHppejhJbGpxdWtFZmNfMU5TbFdWM3dONDhsaUlBTExnWEprdXZwd0NjQy1BMUY",
+      "topics": ["AI copyright", "policy", "US law"]
+    },
+    {
+      "title": "Comedians Scramble to Shut Down AI Avatars Stealing Their Jokes",
+      "summary": "Comedians are taking action against AI tools that replicate their personas and material without consent, raising questions about copyright and likeness rights in the age of generative AI.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEJYWEtMQi03akFyQWU4N2lialVJRDFDSzUzYWlOTTdJYWJqV0I5cHZoaG5DTkFlcHJSeUxIempMYkhPV2c3S052eFRvSEN5MFpMZXh6TjBib3BDYlF1cU5ibHJnXzJJUi1Rb0JfbzU1NU5GMEdKNjVua09ycThJcEM5WktTMVFnV3ZBZTh4NnQzOVhST3JabVJSeU9VVlFRQ3c",
+      "topics": ["AI copyright", "licensing"]
+    },
+    {
+      "title": "Australian band loses temper with Albanese over use of song in AI post",
+      "summary": "The Temper Trap has publicly criticised Australian Prime Minister Anthony Albanese for using their song in an AI-generated social media post without permission, highlighting copyright concerns around AI content in political contexts.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjhrUzRxRGUxbU9xWFh3bTRYQ0swMV9xN0F1dHRkUjdwOEdBaHpQZUxrZW9MUXNMalNCcnREUDcxWVk5QXNlS3piQmgtNTZ4QjhrRTluWWVORG8wUUh6ZG5WZm5xdk45RnNISUFQZ2thSnZXU21saTJNSjhfcXFvamFza2JoOTZVcHJlaXNJc1JQRzBfalo1emRxVWlVbUFDNFVVZGhDQzQ2RHNFQjJGWlVJbTZndUpvaU5hY19wTlhZUWYySXBocFd5Z3RvbUpDRTNvbQ",
+      "topics": ["AI copyright", "licensing"]
+    },
+    {
+      "title": "AI-Generated Holiday Art: Who Owns the Sleigh?",
+      "summary": "An accessible explainer on the copyright ownership questions arising from AI-generated imagery, using seasonal art as a case study.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QNzBCbnVPM0k4WWlIYUU0OVROTlpKREZqWWNEZ0NIdXFfTGFCMXpkdEFOWXdRLVc4WWpGM2NwX09KLXlPZ0ZQMVNpeFRmLUdUUGp6blFCZGtSLVdydkVqRy1aQVN0N05lMkc1UkhQTEZxbldhR0RCaTZxQ0pYd9IBgwFBVV95cUxPM3JQX2RMUzVqSGN5SzJUUkY3bEJLMUJkS19jR21wY0pWdDJJWWl1MmFNTVNoU1lob0hkZVZPSEttVVg4UjZsNFAwMlRwSnc3V3l4MDAzZUNDTTFaWlNFOHU5SkhMSmg2MnZIajd1ZHU0ZTkxMW9NVWF3T3hMcXdSdkZmZw",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "AI Patent Strategy: Managing Patent Litigation Risk",
+      "summary": "An analysis of how companies developing AI are approaching patent strategy to manage growing litigation risk in the sector.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2p5WVB5NGZWeDZldERPd09xZXFFUkFHMVpsQjBjUmNkbHY3SnZFamtYR29NSlJYd0ItbHg3UHBubVo3aUdUazNlYzA3QU9ZTGFDVUhPemZNVmxPc293T0M2V2VfMHhCSVMxaWJEczY1SXR5alpaYkp5c1JZc0ZKYWZrcWxLOGJBbnRXQTJSblZWYlFwcEE",
+      "topics": ["AI copyright", "litigation", "software"]
+    },
+    {
+      "title": "All Hands, No Judgment: Is AI Really a Team Member?",
+      "summary": "The Scholarly Kitchen examines the growing use of AI tools in academic and publishing workflows and the IP and attribution questions this raises.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/",
+      "topics": ["academic publishing", "AI tools"]
+    },
+    {
+      "title": "Publishing Sales Jumped 15.7% in October [Metered]",
+      "summary": "Publishers Weekly reports a significant rise in publishing sales in October 2026, offering a snapshot of the sector's current commercial health.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/102028-publishing-sales-jumped-15-7-in-october.html",
+      "topics": ["book publishing"]
+    }
+  ]
+}
