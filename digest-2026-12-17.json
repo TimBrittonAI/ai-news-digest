@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "OpenAI Thinks AI Agents Need to Get Simpler",
+      "summary": "OpenAI executive Thibault Sottiaux argues that AI agents are currently too complex for widespread adoption and that simplifying agentic systems is key to making them useful for everyday business applications. The interview outlines OpenAI's approach to building more accessible agent workflows. This reflects a broader industry debate about how to productise agentic AI responsibly.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "topics": ["AI agents", "OpenAI", "generative AI"]
+    },
+    {
+      "title": "States Sue AI Giants to Halt 'Ultrahazardous' AI Development",
+      "summary": "A coalition of US states has filed lawsuits against major AI companies, seeking to classify advanced AI development as an 'ultrahazardous activity' subject to strict liability. The legal action represents one of the most significant state-level challenges to frontier AI development to date. The suits raise fundamental questions about AI safety governance and corporate accountability.",
+      "url": "https://www.theverge.com/policy/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "topics": ["AI safety", "AI regulation", "legal"]
+    },
+    {
+      "title": "Google to Pay $1B, Let Schools Opt Out of AI Mode in FTC Settlement",
+      "summary": "Google has agreed to pay $1 billion and allow schools to opt out of its AI-powered search mode as part of a settlement with the Federal Trade Commission. The deal resolves concerns about Google's plan to require schools using its services to accept AI-generated summaries in search results. The settlement signals growing regulatory scrutiny of AI integration in education.",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "topics": ["AI regulation", "Google", "AI governance"]
+    },
+    {
+      "title": "Pushing the Frontier of Natural Conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Google DeepMind has announced two new conversational AI models — Gemini Live 1 and Gemini Live Duplex 1 — designed to enable more natural, real-time spoken interactions. The Duplex model is specifically built for two-way conversational exchanges, pushing the state of the art in voice-based AI assistants. The announcement marks a significant update to Google's consumer-facing AI capabilities.",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "topics": ["large language models", "generative AI", "AI personal assistant"]
+    },
+    {
+      "title": "Bots Have Taken Over the Internet. The Data Confirms It [Metered]",
+      "summary": "New data analysis published by MIT Technology Review shows that automated bots now account for the majority of internet traffic, driven in large part by AI-powered crawlers and agents. The findings have significant implications for web infrastructure, content publishers, and online advertising. Researchers warn the trend is accelerating as more AI systems are deployed to interact with the open web.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "topics": ["AI infrastructure", "generative AI", "AI industry"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "UC Berkeley Professor Launches Platform to Help Academics Protect and Publish Their Work in the AI Age",
+      "summary": "A UC Berkeley professor has launched a new platform aimed at helping academic researchers protect their intellectual property and navigate publishing in an era of widespread AI training on scholarly content.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeVV6UGk2dkt4LWdLVGZvZy02TkhzQTkwU002dmFoN05nSTgzb0xXeWNiVVhDc2FZa0ZyTlEyZm5VQnYwWUJ2UUkxSERiZUJ6ekNneHRBSUtnaTRod1FZQ0FFUzR2cHlROGhtQjZjVmRWMnhXdXBZQkhabVhRblMzNmh2SzdUVVRSNnJURllWbnpOTE5oVTJRaDVJWi1wbFVTS2JyeTE0N3BLXzYwRGsxNGUteWZxVDN5WTFVM3pnYzZaUQ?oc=5",
+      "topics": ["academic publishing", "AI ethics", "research integrity"]
+    },
+    {
+      "title": "Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal [Metered]",
+      "summary": "Former OpenAI CTO Mira Murati speaks openly about her departure, her new AI venture, and how she has been depicted in a recent film about OpenAI's turbulent leadership period.",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "topics": ["OpenAI", "AI industry", "leadership"]
+    },
+    {
+      "title": "Photoshop and Lightroom Will Let You Disable Generative AI",
+      "summary": "Adobe is adding controls to Photoshop and Lightroom that allow users to fully disable generative AI features, responding to concerns from professional photographers and illustrators about unwanted AI integration.",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "topics": ["generative AI", "AI ethics", "content policy"]
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I'm Scared [Metered]",
+      "summary": "A Wired writer reflects on the experience of using proactive AI agents that anticipate tasks before being asked, raising questions about autonomy, privacy, and the shifting human-AI relationship.",
+      "url": "https://www.wired.com/story/my-ai-agents-are-starting-to-anticipate-my-needs-help/",
+      "topics": ["AI personal assistant", "AI ethics", "user privacy"]
+    },
+    {
+      "title": "Advancing Frontier Cyber Defense with Gemini Titanium",
+      "summary": "Google DeepMind details Gemini Titanium, a new model variant designed specifically to assist with advanced cybersecurity defence tasks at scale.",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "topics": ["AI safety", "large language models", "generative AI"]
+    },
+    {
+      "title": "ChatGPT's Skydive Is a Wild Vision of the AI Computer Future",
+      "summary": "The Verge goes hands-on with Skydive, a new ChatGPT interface concept that envisions AI as the primary layer through which users interact with their entire computing environment.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "topics": ["ChatGPT", "AI personal assistant", "generative AI"]
+    },
+    {
+      "title": "The Week in Tech: OpenAI Lays Out the Future of Advertising in the UK",
+      "summary": "OpenAI has outlined its vision for integrating advertising into its AI products, with the UK emerging as an early market for testing the approach.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tYzZDQ3hVVk1Ra0RBTmMybGVwTTZzNWI1bzZZLVgxUDJZbno2S1BqSzVueVZLcVlqQTdiRVlVR291Rk1Dci0xUE41aUJ1c1k1cmNTMnFDemp0RjMxUGc1MWQzaG9KSWJsalFsOEtZMnlMelk?oc=5",
+      "topics": ["OpenAI", "advertising", "AI industry"]
+    },
+    {
+      "title": "AI Attack Tools Are Making Margin Calls on Tech Debt",
+      "summary": "Security researcher Brian Krebs reports that AI-powered attack tools are dramatically lowering the bar for exploiting legacy technical debt, accelerating threats to organisations that have deferred infrastructure modernisation.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "topics": ["AI safety", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "10 Years After 'Stop Training Radiologists', AI Fails 81–93% of Full CT Reports",
+      "summary": "A new benchmark study finds that despite a decade of hype, current radiology AI systems fail to correctly interpret the vast majority of full CT reports, raising serious questions about real-world clinical deployment.",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "topics": ["AI ethics", "research integrity", "bias"]
+    },
+    {
+      "title": "AI Was Cheap Until We Couldn't Work Without It",
+      "summary": "An analysis of how AI tool pricing is rising as dependency deepens, with businesses finding themselves locked into higher costs once workflows have been restructured around AI products.",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "topics": ["AI industry", "business", "generative AI"]
+    }
+  ],
+  "ethan_mollick": null
+}
