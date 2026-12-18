@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Authors Seek Ruling Against Meta On AI Training Claims",
+      "summary": "Authors are seeking a court ruling against Meta over claims related to the use of copyrighted works for AI training. The case is part of a broader wave of litigation by creators against AI companies over unauthorised use of their work. No further detail is available from the headline source alone, but the case represents a significant moment in AI copyright litigation.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTi1ZNWRGeDRuTGhlcHRkbmQyMnJ2bFJyMTVRNmthV3dOUFQxRDNMUWtWbFlhaV9jMEVUbE5BOEN4T09xTDNTVkE5RUVpbFZuZXdxOXQ3anE3SnA0VjhyU2xramJZRlhNUXBhcU80b080NzhTZ28zZ2FkMFJfSExlWmFQdHVJN3djSU4xQUZSUXAweVRpOHR5VThB0gFWQVVfeXFMUEl2Z1RKMllFTDl0clBZcXNTYmhOWUZfbzBKN1ZwUHhqeW9hVGFBbENENW9URjlPUmR2REt4ZkZaeS01YzFKY0VDYk5LemY5WGhYal9FVGc",
+      "topics": ["AI copyright", "litigation", "AI training"]
+    },
+    {
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "Newsweek has filed a lawsuit against OpenAI alleging that the company violated copyright by using its content to train AI models without authorisation. The case adds to a growing list of media organisations pursuing legal action against AI developers. It has been filed as a class action, broadening its potential scope and impact.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0",
+      "topics": ["AI copyright", "litigation", "AI training"]
+    },
+    {
+      "title": "Judge Questions Authors' Claims in Anthropic AI Copyright Suit",
+      "summary": "A judge has raised questions about the strength of authors' copyright claims in a lawsuit against Anthropic over its use of books to train AI systems. The judicial scepticism could have significant implications for how courts assess AI training copyright cases more broadly. The case is being closely watched across the publishing and AI industries.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG50b1BOMHpoRDR0NGdNcXVTNTVlTFZScnNkMUcxanJFbnBGcWlqa1Qtdy1UdklyYnZXblZEQ0NQVnlaSnhHT1Bnd3RKb1Jnbm5aVWJMcHFjeUJ6VlhZek9SN0FBZElXVFBPUjJ6OXNqNDVWaUFGUjc5eFlZSXVRZlI3eW5RRkFjNVVnV21sVjJpRElQWVNyNExnNFlnOFE",
+      "topics": ["AI copyright", "litigation", "AI training"]
+    },
+    {
+      "title": "AI's challenge to aged UK copyright law spotlighted by Getty-Stability judgment",
+      "summary": "The Getty Images v Stability AI judgment has thrown into sharp relief how ill-equipped the UK's existing copyright framework is to handle AI-generated content and training data disputes. The case highlights the urgent need for legislative reform as courts attempt to apply decades-old law to AI technologies. Legal commentators say the ruling has implications well beyond the two parties involved.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlk2eXNoUFh6enljbFpSa0lyQzR0c1hmbFY1WHpDUVhRaThXUDZSbnRRU2w3czNCTXlWanVVSHZKN2VKWFhuSHVXMExSTXpid1dHVk1aT3dnMF9udXNPOHpMWGJQbEpFRHp2Z04zZXMtMWtwU0FHemsxb3Z5c1FPdmJXYy1QNGhtRmQyTnUwU1pncld0dmlKWWh6ZVp5amlqZ29HQ1dYR25oenpZU0Qxb3d0STBPdnhmeHV5M3ljc0RVZkN3c2ZiTWVjQ0NLa1NLMkpYNXBHX0lKOGJE0gFaQVVfeXFMUERTS3JTNExUVnhveVJzeWJRMVlOVjRrSlJGNTlBQkJOUjZ4ZXgyWVRVd3BpMC1TUzd1QUdKX0dQaXFxbTVmN2UtbjhQNUZ5SFQ2dFVBaGk1TUxR",
+      "topics": ["AI copyright", "litigation", "policy"]
+    },
+    {
+      "title": "What does Trump's new power over the Copyright Office mean for AI?",
+      "summary": "Following political changes that have given the Trump administration greater influence over the US Copyright Office, questions are emerging about what this means for the regulation of AI and copyright. The Copyright Office has been a key player in ongoing debates about whether AI training on copyrighted material constitutes fair use. Observers are watching for signs of a policy shift that could affect pending litigation and future licensing frameworks.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc",
+      "topics": ["AI copyright", "policy", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Skyhorse Charges Elon Musk's AI Company with Copyright Infringement",
+      "summary": "Publisher Skyhorse has filed a copyright infringement claim against Elon Musk's AI company, adding another major publisher to the list of content owners pursuing legal action against AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmtfOWdvbVRXamRNck8zZVVMY1dvSmdDazRvMndmVHBtMmp2NEtGelEzbGlhRkpwOFFJbHp3NXhRLWpmeUlJRmFYR2lPUTlSQ2FlSERFaWJWR2NBMExjdVZFbzEtNExoV3NrY2J6ZXFiaHlUMTR3NXlTWjFEdmg4Wi1IUGYyY1BQV3RZQU10b0g0V2VuSThOb2VsMzNoZjB6YUZCd1U5el9qUWd0OGlmaE5qT3NjQTE4ZUtEQi1ZS1lrOHhqRzEwZGN2TV9PNGVUMUFGcEdyRFF0UWtISEE",
+      "topics": ["AI copyright", "litigation", "book publishing"]
+    },
+    {
+      "title": "N.Y. Times strikes AI deal with Google as it fights copyright battles in court",
+      "summary": "The New York Times has reached a licensing deal with Google for AI use of its content, even as it continues its copyright lawsuit against OpenAI, illustrating the dual-track strategy some publishers are pursuing.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXY3ejBsUVlCLWttdlEzdlhzU3d5VTdOZUZTdTFJcHVsREpxakk5bU9LOWdrenlGMkZWOFFoSVlaVkNjVUtoeWZTSHJsaFdMRXlBTF80SUVSdjUxVFBFQWhnTThzd2QtclpUaEFFVGtJQnlrd2JqS3dQVlpTWFhOWDFwQTlyTjVOa21DY1c2cVhkN0F6U1laNmRaNzRSTk5nZTJLZGMxbi12dUNqNjRBMkRBN3l2d1k",
+      "topics": ["AI copyright", "licensing", "AI training"]
+    },
+    {
+      "title": "House Democrats' AI Bill Of Rights Calls For Protection \"From Bots That Scrape Content Without Permission\"",
+      "summary": "House Democrats have proposed an AI Bill of Rights that includes explicit protections for creators against bots scraping their content without permission, signalling legislative momentum on AI copyright issues.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3plaC1EakRzTFJWWkZTam9BNG4yV0VYTWIxTnRNcnJBck40YkUwQTRDT0ZTZGhMSXAzRjJYaHJjdWd3RnBUcThJNFBWTkNCcDQ0RFNqRHppejhJbGpxdWtFZmNfMU5TbFdWM3dONDhsaUlBTExnWEprdXZwd0NjQy1BMUY",
+      "topics": ["AI copyright", "policy", "AI training"]
+    },
+    {
+      "title": "Perlmutter Hearing Delayed; 'AI Bill of Rights' Proposed [Metered]",
+      "summary": "A congressional hearing involving former Copyright Office head Shira Perlmutter has been delayed, while a separate AI Bill of Rights proposal has emerged, according to Publishers Weekly.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102055-perlmutter-hearing-delayed-ai-bill-of-rights-proposed.html",
+      "topics": ["AI copyright", "policy", "book publishing"]
+    },
+    {
+      "title": "AI \"Reskinning\" Is Stealing Creators' Performances, Even Their Bedrooms",
+      "summary": "A reported practice of AI 'reskinning' — where AI tools replicate creators' on-screen performances, environments and likenesses without consent — is raising new questions about intellectual property protections for digital creators.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTg4UFhGdDcyT3dTSEZ0SzFOOUw3TUR6MmtJYUhXUGFUQkowLXpVRG4tVl9HQ29BeDhPOGozUXVqVUF4VDlnRU1jS3RIbnB0ZW9ncXhPN0kwdG40NWhVS1hxbG1hTXRyem8yVEhIZTZkS0RyY3lpTmo0VFJlenpnWHFrVUVSUkpLS1RzZS01bmF3WlFhTFRmWm9n",
+      "topics": ["AI copyright", "digital creators", "AI training"]
+    },
+    {
+      "title": "Comedians Scramble to Shut Down AI Avatars Stealing Their Jokes",
+      "summary": "Comedians are reporting that AI-generated avatars are being used to replicate their performances and material without consent, prompting urgent calls for stronger IP protections for performers.",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wZkZfVms2OEpHVTN0UkxoeXI5UzBwZGhzWjdTNlZITmh6aVIxanFDd1FDNzF2T2V1dXBJ",
+      "topics": ["AI copyright", "digital creators", "policy"]
+    },
+    {
+      "title": "NYT v OpenAI: The Publishing Sector's AI Content-Scraping Conundrum",
+      "summary": "An analysis of the NYT v OpenAI case examines the wider challenges facing the publishing sector as it grapples with AI companies scraping content for training without licensing agreements.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOai05TVRBTENQQmdsNHhWeGxNaFZwcUtTOXVuZFFHdzlJakxDSUlEaFRRSGVKbjZjcUFnRUtPT2Z4a2FiMTNOcWp0Vmw3RE1DeHliVkszRnNZUWlMWGgtbU1YUUdTdDJQdnJjU0haaFdrLU5IVTNPQVZvOTVaRmNvX0NQWmFiOGwzcFpuakg4Y2xzbnFYMFVoZmxCdHdyOVJDTkJ5SG1MTmNVY09oeGpNYTlVeE9oZzNKVnpfeWhRXzNqNjRRV28xLWptUnlQaEg2TGYtYURXNEc",
+      "topics": ["AI copyright", "book publishing", "litigation"]
+    },
+    {
+      "title": "🤖 AI trained on Getty's photos. Getty still lost its copyright claim (here's why)",
+      "summary": "An analysis explains why Getty Images did not prevail on all its copyright claims against Stability AI despite evidence of training on its images, with implications for how courts evaluate AI training data disputes.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcV9nN1hMTjhsb1RnTnNjdkNoTlFSN1ZNN3UzZUZOdHN1UFJPNXE2Wk55RVZwZGdEcktUam0tbjRTZnctWHRDSlF6am1Zc055eDc5Z0c5QmF4d2JBTEVGY2x3aHBwc2o4WDBoYmdINzJieEsyZXo3b19RRjFxRk96amR2WmVfMTk2VXQ1bnVsSU9RaUhzOGtnMlVYVk9fZng0dmNIYg",
+      "topics": ["AI copyright", "litigation", "AI training"]
+    },
+    {
+      "title": "The Art Of AI: Protected By Copyright Law Or Up For Grabs?",
+      "summary": "An overview of the current legal landscape around copyright protection for AI-generated works, examining where courts and regulators currently stand on the question of authorship and ownership.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXFvVzQ2cENJSmEtLXlKblk1aXpzU3QzdHlwbUhURzVqZE8tLS02V3ZfV1QyVjBBbFlYbmh1elJXdmZzYTVaWlVrOGF1c09falVZRE5vRy16VVFqTVE1S0pMNkhjQTVHVjVscFhodjRCM0w2TjRFc1R4TkRGTzVTelFGUFptRFlDSGlLb3d1UXFzZzRzYmE1YVplTk1IMXlNaW5GcUFnVmw5aTgxNFlCM19RTDNtV1F6MmZaTWwtS3o",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "Guest Post — The 'Amazonification' of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?",
+      "summary": "A guest post on The Scholarly Kitchen examines how major academic publishing platforms are increasingly treating authors and editors as customers rather than partners, with implications for the future of scholarly communication.",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/",
+      "topics": ["academic publishing", "AI tools", "licensing"]
+    }
+  ]
+}
