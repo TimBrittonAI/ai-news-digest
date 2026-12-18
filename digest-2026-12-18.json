@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "summary": "Researchers and AI safety advocates are proposing the use of AI agents to conduct automated audits of frontier AI laboratories, arguing that traditional human-led auditing cannot keep pace with model development. The proposal raises questions about the independence and reliability of AI-driven oversight mechanisms. The piece explores the growing tension between the need for rigorous AI governance and the practical limitations of existing audit infrastructure.",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "topics": ["AI safety", "AI governance", "AI ethics"]
+    },
+    {
+      "title": "Who's responsible for what an AI agent does with your money? No one's sure",
+      "summary": "As AI agents increasingly take autonomous actions in banking and shopping on behalf of users, legal frameworks for liability remain largely undefined. The Verge examines how existing consumer protection laws struggle to address scenarios where an AI agent makes a costly or harmful financial decision. Legal experts and industry figures disagree sharply on where responsibility should fall — with the user, the developer, or the platform.",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "topics": ["AI ethics", "legal", "AI personal assistant"]
+    },
+    {
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists' Help",
+      "summary": "Anthropic is making a push into biological research, positioning its Claude models as tools to accelerate scientific discovery across fields including drug development and genomics. The company is actively recruiting scientists to help shape how AI is applied in research contexts, acknowledging that domain expertise is essential to making the technology useful. The initiative reflects a broader ambition to move beyond language tasks into high-stakes scientific domains. [Metered]",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "topics": ["Anthropic", "generative AI", "AI industry"]
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "summary": "Anthropic has launched a new Quick Write and dictation feature for Claude, allowing users to dictate text that Claude then drafts or refines within third-party apps and websites. The feature is rolling out as part of Anthropic's effort to make Claude more deeply integrated into everyday workflows. It represents a step toward Claude functioning as a broader personal productivity assistant across the operating environment.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "topics": ["Anthropic", "AI personal assistant", "large language models"]
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "MIT Technology Review rounds up the year in AI through ten key data visualisations, covering shifts in model capability benchmarks, compute costs, investment flows, and adoption patterns across industries. The piece offers a data-driven retrospective on how rapidly the landscape evolved over 2026. Key themes include the accelerating pace of model releases and growing enterprise deployment. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "topics": ["AI industry", "generative AI", "large language models"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Signal's Meredith Whittaker warns AI could end private messaging within two years",
+      "summary": "Signal president Meredith Whittaker argues that AI-powered surveillance and content scanning tools could effectively eliminate private messaging as a practical reality within two years.",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "topics": ["AI ethics", "user privacy", "AI safety"]
+    },
+    {
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China's",
+      "summary": "Mistral has released new open-weight models it claims are cost-competitive enough to outpace Chinese rivals on price-performance grounds. [Metered]",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "topics": ["large language models", "AI industry", "generative AI"]
+    },
+    {
+      "title": "OpenAI Global Post-Election Report",
+      "summary": "OpenAI has published a report examining how its models were used and misused in the context of global elections, detailing influence operation attempts and platform policy responses.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "topics": ["OpenAI", "AI ethics", "content policy"]
+    },
+    {
+      "title": "AI startup flags 500 research papers over fake data, peer review system needs an update",
+      "summary": "An AI startup has identified over 500 research papers suspected of containing fabricated data, intensifying calls for reform of the academic peer review process.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGZlS1htTk9jMW95aThzY1BfdTc4VWZxNHJIOS1tUWZOVHVkUjhzM25ndzUxV3hMa1paVzBzbDVLVHZLd3ZXVmVuR0NBY296ZEh5ZjRIQTlkemhQVkh1SVNTRWxUOHN0V000eU1xVWFTNHQ4UVNTYmNkUUlVTFBZSU1sb0cyY3B4Y1BlRzdXOUZEM19qYXhEcTRpazhFLVFFalkzZWxISVVMZDQ5TE1lRkFLa0hpRWpwTW1V?oc=5",
+      "topics": ["academic publishing", "AI detection", "research integrity"]
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I'm Scared",
+      "summary": "A Wired writer reflects on the growing proactivity of AI agents that now anticipate tasks before being asked, raising questions about autonomy, trust, and user control. [Metered]",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "topics": ["AI personal assistant", "AI ethics", "user interaction"]
+    },
+    {
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "A UC Berkeley professor has launched a new platform aimed at helping researchers protect their intellectual property and navigate publishing in an era of widespread AI-generated content.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVc1bjN1aktGM3F1TThfeGM0TDZ1eC1qTDdnRVRCZUctUXkxQzIwSFFiYV9DYU0xS2p4VWpiYjFJNU1iLTAzdXRkV0RnYVRqNTBrT091VDZBRmpFZDFpRDVOWmFoMW8xQ2RYUzdsZE44ZHZ5Q1kxQVFWU2hGV19NSENFelQ1UEJjN3FrblVrOUlHOWo2SHlzZGQwZDA1UkhqaWFLX2Rqa0FWWEZXc0FQT2dvTFVjbzhJbEVaOHhiQkNIdTB4WmR4QVdtMUZ4aGVwR3dZ?oc=5",
+      "topics": ["academic publishing", "copyright", "generative AI"]
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has abandoned a proposal that would have required schools to permit AI-generated search summaries as a condition of using Google Search.",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "topics": ["Google", "AI regulation", "AI ethics"]
+    },
+    {
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "summary": "Wired investigates Nigerian content creators using AI tools to mass-produce fake celebrity gossip designed to generate outrage and advertising revenue. [Metered]",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-videos-for-rage-clicks/",
+      "topics": ["generative AI", "content policy", "advertising"]
+    },
+    {
+      "title": "Meta's massive AI data center is putting Congress' new permitting law to the test",
+      "summary": "Meta's planned large-scale AI data center is becoming an early test case for new federal permitting legislation, with its approval process drawing scrutiny from lawmakers and environmental groups.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "topics": ["AI infrastructure", "AI compute", "AI regulation"]
+    },
+    {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "summary": "Meta's engineering blog details a new technical framework for anonymising unstructured data at scale, with implications for privacy-preserving AI training pipelines.",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "topics": ["user privacy", "generative AI", "AI ethics"]
+    }
+  ],
+  "ethan_mollick": null
+}
