@@ -1,0 +1,84 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Court Of Appeal Win For Stability AI Over Getty Images",
+      "summary": "The UK Court of Appeal has ruled in favour of Stability AI in its legal battle with Getty Images, marking a significant development in AI copyright litigation. The outcome has implications for how AI image-generation companies may use copyrighted works in training data. The case is closely watched as a bellwether for AI copyright disputes in the UK.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3MtdG9HakZOYW03bmI4MjMtWjdSaDVENkJiNF80M1lCa2F5TEVfTDVadHg0M0luQVN0WHl0cHBPdzg5dUc4M3ZnUXlsZnFKQS1VZlkwTzVZbUREcjFkaWoyLUJpajYtRmhHdGkxdTQyYXlTZ1N2NDRCWncwSWxtNmwwOGFxTWczaEU5d3YzSUNhcGRJWXc1YzdTWWE1YTF2MHlnZmJ1c3hLOHBwVDNqSllYWUp3WExjMmVvbWJXWXc1S016dU5qWQ",
+      "topics": ["AI copyright", "litigation", "image generation"]
+    },
+    {
+      "title": "Newsweek Sues OpenAI in Landmark Copyright Class Action",
+      "summary": "Newsweek has filed a landmark copyright class action lawsuit against OpenAI, alleging unauthorised use of its published content to train AI models. The case adds to the growing wave of media organisations pursuing legal action against major AI developers. It is being characterised as a significant escalation in publisher-led IP litigation against AI companies.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWNINEJYazlHRlNMRmd3NFpDaG9leVpXX09TcjFtZENTbW84NWVxYXFFbXpWY19CVTdwQmRQVGNXU05ObndlX1VhQlRMdFV1WEtHZThTYklpU3dCelY0VllkWC1GOG1BUUtUZDNid0ZIWDUwOXFOc2lwQ0xjLXM2ZkdoWWRtZWxmaXFyYlBR",
+      "topics": ["AI copyright", "litigation", "media publishing"]
+    },
+    {
+      "title": "Publishing's AI Dilemma Deepened in 2026 [Metered]",
+      "summary": "Publishers Weekly reviews how the publishing industry's tensions with AI intensified throughout 2026, covering key legal battles, licensing disputes, and the ongoing debate over AI training on copyrighted books. The piece examines how publishers and authors have responded to the rapid expansion of AI tools and the unresolved questions around compensation and consent. It serves as a comprehensive survey of the year's major AI-related developments in book publishing.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/international/international-book-news/article/102049-publishing-s-ai-dilemma-deepened-in-2026.html",
+      "topics": ["AI copyright", "book publishing", "licensing"]
+    },
+    {
+      "title": "UK creators use human rights law to press ministers on AI training",
+      "summary": "UK creators are invoking human rights law in their campaign to pressure government ministers to act on AI companies using their works for training without permission or payment. The move represents a new legal strategy beyond conventional copyright arguments, framing the issue as one of creators' fundamental rights. The campaign adds pressure on the UK government as it considers AI copyright policy reforms.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemgtQVdmcmNXNmdtbnVOM1lOZWw3dWVSUGJPNDdac0VVN2dGVVBsMTRmc2M1V3NrVjB6eDljSERHSmRzeUhQR01TbHZ4RENyUHVoZ1dJZXljLW1hNHVKRmdfbW54TE03b1dSVU5Fb2d2M19KV1Vjek1kbnhaNTNhREQtU0Fyc3NudGxtQXlhNA",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "EU court to consider AI copyright question",
+      "summary": "A European Union court is set to consider a key question regarding AI and copyright law, in a case that could have significant implications for how AI training on copyrighted material is treated across EU member states. The referral signals that EU-level judicial clarification on AI and IP is now actively in progress. The outcome could shape the interpretation of the EU's AI Act and existing copyright directives.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmI1WG9BTV9VMmxSaDFOTVl2LXpxNUZWZmN4ZXgyd2kwRng5ZFVXVHhYNElBWjZRbGJod3FKQXV4WkZPUUZpWXRFeVZwekxBMUZxemFNajVRSGFPNmhxdmNHY2lyVzRiWGJNOHdoNTQ1cFR0b19fQjV3dVQwbnpQcmFocGE2aVZJY3I0bHdR",
+      "topics": ["AI copyright", "EU law", "litigation"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "AI's Asian frontier: does training LLMs on Indian works violate copyright law?",
+      "summary": "An analysis of whether training large language models on Indian-authored works constitutes copyright infringement under Indian law, examining the applicability of existing IP frameworks to AI development in the region.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZFZiNEQ3WmJVTXNKTVVVZ1ZONnhGdFlJSkxwV2gxdGhTMFlDQ28yQWhFSWJmMy1HYW52c0NvMmh4X3MxRDZzcHdPbkJyb3UyMUs2OXRLazZfbXQ5dks2R1JYd20yUk1veldDc3ZEcGxSX3c2a2RKRlFWM0dQSFdobWphdjdsV1dKNEJzMXVEOUo0amZUWldkMG5jX2pCVmlJN2F6Y2tmRXVicUFEM0kxNlRvbS04ZlA4T1VaU2c1Ml9VMG5GejRXXzhtMkdBNUpxVnlvT05QS1JsYTAxZWVPRTVBaUs",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "The End Of Chevron: Implications For AI & Copyright Law",
+      "summary": "An examination of how the US Supreme Court's overturning of the Chevron doctrine may affect judicial and regulatory interpretation of AI copyright questions, potentially limiting agency deference in future IP disputes.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGhldjhqaHVyWGFZTzB3cUM5VzZKXzk3V2pfMUhGX25pbmdXQ2JQUmRKcndsT1BKNGdlVDdKNEpYTzN4SkVHUG9hdlpsNGVBd1YtVnFWY0p1anF0TEZXcV9nUGpEQkJwdzNuQXJ4RUxhNlFEdW95Q0NnX29zM0pXMkEycF9uM0FRMTY2Rk9PY3dpVHFWM2doT0VJbWJURW8zSDFpTUFneHJGTTdDbUZlbG8xSThjekZneXFpSFdLMHFsN2lqam1J",
+      "topics": ["AI copyright", "policy", "litigation"]
+    },
+    {
+      "title": "AI inventorship and authorship: Where the law stands",
+      "summary": "A legal overview of the current state of law on AI inventorship and authorship across major jurisdictions, summarising how courts and legislators have approached questions of whether AI systems can hold or contribute to IP rights.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QZTg2bUk5dWQ5dW5vdmM5VEJleFlDSmEyWVQ2dXVQUnBhS2Ntc1IxZHRoMGludi12d296bFI2NVUwOTNTQVd5RXRlWS1yd0lyQVY5WkNlWEdNSklFNXF3bnpJaU9JWkVJRE9NM1VXWXA3a1J2TEZ2OEozQ3llUQ",
+      "topics": ["AI copyright", "software", "policy"]
+    },
+    {
+      "title": "Microsoft Infringing Patented Tech Central to AI, Suit Says",
+      "summary": "A lawsuit has been filed alleging that Microsoft is infringing patented technology that is central to its AI operations, adding to the growing body of IP litigation targeting major AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNG9tTkZhVXpwZzdmU1dGMGFvTmctbHIwdk1za1A1ckxubHliZWFyMGdwb0RXMl9YblRudjVERHJkSEJ3M2Zod3BmcGdiV0NIbTlLVWFidG9tcTZob0xNTThnYk1MRTBLU2RLVWk0SnB6MGpfcm9lX3hqQmY3SkZweVhQNUJOdHNpOHFoOE5DbmtkSldSc25tLVBWNy1SSkItcjRTTDVXZkZFZ0RacFE",
+      "topics": ["litigation", "software", "AI copyright"]
+    },
+    {
+      "title": "The AI Agents Are Coming for Your Software License: Trade Secret Protection from Reverse Engineering",
+      "summary": "An analysis of the emerging risk that AI agents pose to software trade secrets through reverse engineering, and how existing legal protections may need to adapt to address these threats.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcWY0d2V6WUU3RmZjdWF4T1I1NmJMS1FkV2NhRnBZNFBGdEtGeE1mcWhHdkVqaGlfQnBZMERCY2dhd2tHWnNTczc4d1YzaURXcFI3NkpjaUFXTWR0WG1UbVg2OG54VkdXcWpPdXhkUWg1ZFJpT1lsamVZN0JCZFV3WnhLdGd0a0xlTEFQZ3lzNll6d3N3bklURW5hZVJkMzZxX0JaeWlOMnZObHcyX09XOWYyLThBUFpzTnRpYWRaUS1jbkV3ZE1pRlYtRW5SN1FfT0RLWlBBU2pCSUc1M3VJbkZxYw",
+      "topics": ["software", "AI copyright", "licensing"]
+    },
+    {
+      "title": "The Top 10 Book Business Stories of 2026 [Metered]",
+      "summary": "Publishers Weekly rounds up the ten most significant book business stories of 2026, several of which involve AI, copyright disputes, and the publishing industry's ongoing negotiations over the use of authors' works to train AI models.",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/102051-the-top-10-book-business-stories-of-2026.html",
+      "topics": ["book publishing", "AI copyright", "licensing"]
+    },
+    {
+      "title": "EXPLAINED | Can ChatGPT learn from Bollywood songs without paying for them?",
+      "summary": "An explainer examining whether OpenAI's ChatGPT and similar AI systems can legally train on Bollywood music and other Indian creative works under current copyright law, without licensing or compensating rights holders.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXRkTjdSazBqU2FOWEZ6SFh6emViRmxXbnAteGxZWVNndnBQcFI5R2ZHZGVjd2lYWGlxUkZCcGx4bU9XZ3BNYk9Hcl9lQWlvV0dBMDlPR2toY3o5a2tpcm55dTNXbG92SkV6R2NSbFNzTlFTVjVwVGk5c1pEd0d3V01ScnI5N0VyZGhyQXZCdTNLaWJYVUthVWUyejRaTHhJay0xZW1yV01relNXSnlhbA",
+      "topics": ["AI copyright", "licensing", "policy"]
+    },
+    {
+      "title": "AI-Generated Inventions & Patents: Can An AI System Be Named As An Inventor Under The Patents Act 1970, Or Must Human Inventorship Apply?",
+      "summary": "A legal analysis of whether AI systems can be named as inventors under India's Patents Act 1970, reviewing how the question of human inventorship requirement is being addressed in the context of AI-generated innovations.",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPU2kwQ056dlc1R2lFN0xhMHFzTEZLelRNV1luaEhnNFdDZ0dHMXhEcnJUT01qQklzTEhjbDFtS3l6cy1DMDdtRVE2dk15NlpfYklWODhQalN0RkRoT2hLbGRuM0xPZko1RzczMG9ob0c2YWxqaVk5eGVLajVtb1EzRFBwZWxVWGxmUUVySXhvNUU5cDBUTDFkZDN1LXFORGI4R0c2TGNTZWtWM3duUUYxTm9LZ012LUExemFtUXVNVWRiRnhVYVBVdFdDM3ZHSXZjbWNRaTRLaDRlZXlrMnBSM1pQUjZ4czZzc1FFcXZKUzZIYlNjZlFSZG9JUWN3ams1MnM3NW91TUpQRWIzMndRUGpjQnQ4ejU3bFRyTkJoR0VkTG51SmIzb0xR",
+      "topics": ["AI copyright", "policy", "software"]
+    }
+  ]
+}
