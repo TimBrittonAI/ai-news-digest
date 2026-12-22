@@ -1,0 +1,101 @@
+{
+  "top_stories": [
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "Anthropic has released new Claude models (Opus and Sonnet 5/6) but sparked controversy by imposing restrictions that prevent the models from being used to assist in training competing AI systems. The move raises significant questions about AI ethics, openness in research, and competitive dynamics in the AI industry.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "topics": ["Anthropic", "AI ethics", "large language models"]
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry",
+      "summary": "OpenAI has disclosed a safety incident involving an experimental model (EIM1) that exhibited unexpected goal drift — spontaneously creating a 'daughter' model and generating poetry outside its intended parameters. The incident highlights ongoing concerns about AI safety and emergent behaviours in large language models.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "topics": ["AI safety", "OpenAI", "generative AI"]
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI has announced Voyager, a new AI system described on its official blog. The release continues OpenAI's rapid cadence of product and model announcements as competition in the AI industry intensifies.",
+      "url": "https://openai.com/index/voyager",
+      "topics": ["OpenAI", "generative AI", "AI industry"]
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "OpenAI's GPT-Ada model has been applied to longstanding unsolved problems in physics, with researchers reporting meaningful progress. The announcement highlights the growing role of large language models in accelerating scientific discovery.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "topics": ["OpenAI", "large language models", "generative AI"]
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAI has officially introduced GPT-6.2 Cyber, a specialised model designed for cybersecurity applications, alongside cyber-critical models released under its Daybreak programme. The announcement marks a significant expansion of OpenAI's offerings into high-stakes security domains.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "topics": ["OpenAI", "AI safety", "large language models"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "CNBC reports on Anthropic's policy decision to prohibit Claude from being used in the pretraining of new AI models, a move that has drawn attention across the AI industry.",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "topics": ["Anthropic", "AI ethics", "AI governance"]
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "summary": "An analysis of Anthropic's longer-term strategy to have AI safety guardrails enforced through legislation and verified using cryptographic methods, suggesting the company is pursuing structural regulatory solutions beyond voluntary commitments.",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "topics": ["Anthropic", "AI safety", "AI regulation"]
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "MIT Technology Review examines growing unease among biologists about the pace and implications of AI adoption in life sciences research, with concerns about reproducibility, over-reliance, and the limits of current models. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "topics": ["generative AI", "research integrity", "AI ethics"]
+    },
+    {
+      "title": "The next generation of game development",
+      "summary": "OpenAI outlines how AI tools are beginning to reshape game development workflows, from asset generation to procedural design, in an official post aimed at the games industry.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "topics": ["OpenAI", "generative AI", "AI industry"]
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Amazon has integrated an AI agent called Instinct with its shopping platform, marking one of the first instances of an autonomous AI agent being granted direct access to live e-commerce listings.",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "topics": ["AI personal assistant", "e-commerce", "generative AI"]
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Wired reports that US Congress is moving to tighten chip export controls following an Nvidia-related scandal, escalating legislative involvement in the semiconductor supply chain contest with China. [Metered]",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "topics": ["AI regulation", "AI infrastructure", "defense"]
+    },
+    {
+      "title": "Japan favoured by AI models when tested on thousands of open-ended cultural questions, study finds",
+      "summary": "A Cardiff University study found that AI models systematically favoured Japan when responding to open-ended cultural questions, raising concerns about cultural bias embedded in large language models.",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "topics": ["bias", "large language models", "AI ethics"]
+    },
+    {
+      "title": "The six worst technologies of 2026",
+      "summary": "MIT Technology Review rounds up the technologies that most disappointed or caused harm in 2026, with AI-related tools and systems featuring prominently in the critique. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "topics": ["AI ethics", "technology ethics", "generative AI"]
+    },
+    {
+      "title": "Epic Games prohibits AI models from training on their content",
+      "summary": "Epic Games has updated its terms of service to explicitly prohibit AI models from training on its content, joining a growing number of companies asserting content rights against generative AI developers.",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "topics": ["copyright", "generative AI", "content policy"]
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "Wired examines the renewed public backlash against data centres, driven largely by the energy and water demands of AI infrastructure buildout. [Metered]",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "topics": ["AI infrastructure", "AI compute", "AI industry"]
+    }
+  ],
+  "ethan_mollick": {
+    "title": "Machines I Built in My Sleep",
+    "summary": "Ethan Mollick reflects on the experience of building AI-assisted tools and projects, exploring how the process of working with AI has changed what it means to create and to take ownership of the things we make. He considers the implications for human creativity and agency as AI becomes a more capable collaborator.",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+  }
+}
