@@ -1,0 +1,91 @@
+{
+  "top_stories": [
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "summary": "OpenAI has published an update on its safety cases framework, outlining how it evaluates and documents the safety of its AI systems before deployment. The post details the methodology OpenAI is developing to build structured arguments about why a model is safe enough to release. This represents a significant step in formalising AI safety governance at one of the leading AI labs.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "topics": ["AI safety", "OpenAI", "AI governance"]
+    },
+    {
+      "title": "There's Good News and Bad News in Anthropic's New Open-Source Patch Report [Metered]",
+      "summary": "Anthropic has released a new report examining vulnerabilities and patch behaviour in open-source software, with findings that have mixed implications for AI safety and security. The report highlights areas where AI systems may introduce or fail to catch security flaws, alongside some positive findings about model capabilities in this domain. It raises broader questions about the reliability of AI-assisted coding and security review.",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "topics": ["AI safety", "Anthropic", "AI ethics"]
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "A group of mathematicians is calling on OpenAI to provide verifiable evidence for claims that its models have made progress on the Millennium Prize Problems, a set of seven major unsolved mathematical challenges. The challenge reflects growing scrutiny of AI companies' claims about frontier reasoning capabilities. OpenAI has not yet provided the requested documentation.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "topics": ["OpenAI", "large language models", "AI industry"]
+    },
+    {
+      "title": "Google admits AI search is making 'far fewer people' visit websites",
+      "summary": "Google has acknowledged that its AI-powered search features are significantly reducing the volume of traffic sent to third-party websites, as AI-generated answers resolve queries without users needing to click through. The admission is likely to intensify concerns from publishers and businesses that depend on organic search traffic. It marks a rare public concession from Google on the downstream economic impact of its AI search rollout.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "topics": ["AI search", "Google", "generative AI"]
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistral AI has announced Mistral Discovery, a new AI platform aimed at making frontier AI models accessible to the scientific research community. The announcement positions Mistral as a provider for academic and scientific use cases, emphasising open and affordable access to powerful models. The move follows growing interest in deploying large language models to accelerate scientific discovery.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "topics": ["generative AI", "large language models", "AI industry"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI 'expert review' feature",
+      "summary": "Grammarly has reached a settlement with authors who sued the company over its AI-powered 'expert review' feature, which plaintiffs alleged used their work without proper consent.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "topics": ["legal", "generative AI", "copyright"]
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind has published details of a new approach to providing real-time security monitoring for AI agents, aimed at detecting and mitigating malicious actions as they occur.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "topics": ["AI safety", "AI agents", "AI ethics"]
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "summary": "Nurses across the US are raising concerns that hospital-deployed AI tools are adding to administrative burden and creating safety risks, contradicting promises of efficiency gains.",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "topics": ["AI ethics", "technology ethics", "generative AI"]
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered [Metered]",
+      "summary": "MIT Technology Review addresses five fundamental questions about the role of AI in scientific research, covering issues of reliability, reproducibility, and the future of human researchers.",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "topics": ["generative AI", "research integrity", "AI industry"]
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "summary": "The International Association for Cryptologic Research has issued a formal statement on the implications of AI for open cryptographic research, raising concerns about secrecy, reproducibility, and academic integrity.",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "topics": ["academic publishing", "AI governance", "research integrity"]
+    },
+    {
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "summary": "New data suggests that the proliferation of AI tools is contributing to a slowdown in entry-level hiring, as companies automate tasks previously performed by junior employees.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcngzSG1BOVhtS05Xb0VCbXVoYUdPam1pU3RORU84VnI2LUtxYUZjM3FRMFJtelU5ZnliRzgwUU1icUFRNHpkb3RJQ2ZkZFhOTGpHWk5aZjZNYkNUY0FNYzhPaW5kN0YxakUzWTgybE5xak9KQkc4X21YeVBiSEF2VXRnU21sLXR0MktMSg",
+      "topics": ["AI industry", "generative AI", "business"]
+    },
+    {
+      "title": "OpenAI Opening a New Office in Canada",
+      "summary": "OpenAI has announced it is opening an office in Canada, marking its continued international expansion and signalling growing investment in AI talent and infrastructure outside the United States.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "topics": ["OpenAI", "AI industry", "business"]
+    },
+    {
+      "title": "Please Stop Talking to Me with AI",
+      "summary": "404 Media reports on growing user frustration with AI being inserted into interpersonal and professional communications, with people expressing discomfort at receiving AI-generated messages from other humans.",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "topics": ["AI ethics", "user interaction", "generative AI"]
+    },
+    {
+      "title": "The Download: The year's worst tech and biology's AI reckoning [Metered]",
+      "summary": "MIT Technology Review rounds up the worst technology developments of 2026 and examines how the life sciences are grappling with the promises and pitfalls of AI-driven research.",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "topics": ["AI industry", "generative AI", "research integrity"]
+    }
+  ],
+  "ethan_mollick": null
+}
