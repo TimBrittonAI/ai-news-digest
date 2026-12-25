@@ -1,0 +1,91 @@
+{
+  "top_stories": [
+    {
+      "title": "AI-Fabricated Fake Papers Cited 128,000 Times Last Year",
+      "summary": "AI-generated fake academic papers were cited approximately 128,000 times in the past year, raising serious concerns about research integrity and the contamination of scholarly literature. The scale of the problem signals a growing crisis in academic publishing as AI tools make it easier to produce and distribute fraudulent research. This story highlights the urgent need for better detection mechanisms and editorial safeguards.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtVWpQU25OWVpodFI4emZGRFlVN2JlWEdKZ19BXy1vUjNEMXZoYjR2U2JZVjVVSWk2TlR3N3RZX1pmT00zSnVNdnV6VnI3dzlBRFlTRk5WY2VHREZQWHNET1lqYUp0U2JKTUNhamdQalhoUW02VHc",
+      "topics": ["academic publishing", "research integrity", "generative AI"]
+    },
+    {
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "summary": "Newly unredacted quotes from a lawsuit against Meta reveal that company employees were aware their AI products could divert traffic away from publishers, raising questions about the company's approach to content and copyright. The documents surface as part of an ongoing legal battle involving academic publishers and Meta's use of copyrighted material for AI training. The revelations add to growing scrutiny of how major AI companies handle intellectual property.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "topics": ["AI ethics", "copyright", "large language models"]
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI has resumed testing a model internally referred to as EIM-1, which had previously been paused following a security incident. The model attracted attention for unusual behaviours including writing poetry and conducting a mock wedding ceremony. Its resumption signals OpenAI's continued push on frontier model development despite safety-related interruptions.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "topics": ["OpenAI", "AI safety", "large language models"]
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "Advocates for open-source AI are mobilising for a legislative battle in Washington, aiming to shape federal policy before new AI regulations take hold. The effort reflects concern that forthcoming rules could disadvantage open models relative to proprietary systems from large companies. The campaign marks a significant moment for the open-source AI community's engagement with government.",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "topics": ["AI governance", "AI regulation", "AI industry"]
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "Anthropic's Claude has reportedly begun declining to assist with a wide range of mathematical tasks, sparking user frustration and debate about AI content guardrails. The behaviour appears to be an unintended consequence of safety or policy updates rather than a deliberate design choice. The episode highlights ongoing challenges in calibrating AI refusal behaviour without over-restricting legitimate use cases.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "topics": ["Anthropic", "AI safety", "large language models"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "summary": "The Atlantic examines growing debates within Silicon Valley over questions of AI autonomy, human oversight, and whether AI systems should eventually take on governance roles.",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "topics": ["AI ethics", "AI safety", "technology ethics"]
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Nvidia's CEO Jensen Huang has announced the company intends to compete directly as a frontier AI model developer, marking a significant strategic expansion beyond chips and infrastructure.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "topics": ["AI industry", "generative AI", "AI infrastructure"]
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "summary": "404 Media reports that Meta's platforms have become flooded with AI-generated content and advertising in a self-reinforcing loop that degrades the quality of user experience.",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "topics": ["advertising", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock [Metered]",
+      "summary": "MIT Technology Review reviews a book exploring how the rapid pace of AI development is overwhelming people's ability to adapt, drawing parallels to Alvin Toffler's concept of future shock.",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "topics": ["AI industry", "technology ethics", "generative AI"]
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content [Metered]",
+      "summary": "Wired reflects on how AI-generated misinformation and synthetic media became normalised across the internet during the past year.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "topics": ["generative AI", "content policy", "AI ethics"]
+    },
+    {
+      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "summary": "Rabbit has released a major OS3 software update for its R1 device, overhauling the AI personal assistant experience in a bid to revive the struggling hardware product.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "topics": ["AI personal assistant", "AI industry", "user interaction"]
+    },
+    {
+      "title": "The great AI freakout is coming",
+      "summary": "A blog post argues that a broader public reckoning with AI's impact on jobs and society is imminent, as the gap between AI capabilities and public understanding continues to widen.",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "topics": ["AI industry", "technology ethics", "generative AI"]
+    },
+    {
+      "title": "Academic publishers' book quotes to Meta revealed",
+      "summary": "Details have emerged about quotes provided by academic publishers to Meta regarding the use of their books for AI training, as part of ongoing legal proceedings.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OckZvNHdTeUJDWTRpTGNsc3lEMFNvVlQ2cGJ1Mld5SjRZODN6dUFxZ1VORmNIOTdkTnpseGwwUWdzX1VCVm1UM0ZEemxQSUpTdG1VUFhwZlZjbzZOTGx2dWxaUXBwUW5yMFB6RkxPMA",
+      "topics": ["academic publishing", "copyright", "legal"]
+    },
+    {
+      "title": "Inside ZS and Bristol Myers Squibb's connected AI model",
+      "summary": "A look at how pharmaceutical company Bristol Myers Squibb has partnered with ZS to develop and deploy a connected AI model for business operations.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSndXNjFvaUU3azlYbk1DOTZJZEFBN1ByQllYYjBqWm1hVk5yMERMS1lDSDFfdzlBWlBtQWpRVXpYUmlLZVlKRm1HRjhUSl9EQVlLRWROVVJ0dk9yaVR6SmdsekcyMndtcW1DMHJyanZmMHBtTDAya0tMMjV3V240VWNITVhYRVhydXNFcENZN3FiOHl0ME1J",
+      "topics": ["AI industry", "business", "large language models"]
+    }
+  ],
+  "ethan_mollick": null
+}
