@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "summary": "Unredacted quotes from a lawsuit against Meta reveal that employees were aware AI-generated answers could reduce traffic to publishers. The revelations add to growing legal and ethical scrutiny of how Meta trained and deployed its AI systems. The story connects ongoing copyright and fair use debates to internal company awareness of competitive harms.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "topics": ["AI ethics", "generative AI", "legal"]
+    },
+    {
+      "title": "Academic publishers' book quotes to Meta revealed",
+      "summary": "Details have emerged about quotes from academic publishers shared in the context of Meta's AI training, raising questions about how copyrighted academic content has been used in building large language models. The story intersects with ongoing legal proceedings and broader concerns about AI training data practices in academic publishing.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OckZvNHdTeUJDWTRpTGNsc3lEMFNvVlQ2cGJ1Mld5SjRZODN6dUFxZ1VORmNIOTdkTnpseGwwUWdzX1VCVm1UM0ZEemxQSUpTdG1VUFhwZlZjbzZOTGx2dWxaUXBwUW5yMFB6RkxPMA",
+      "topics": ["academic publishing", "legal", "generative AI"]
+    },
+    {
+      "title": "Over half of academic publishers in South Korean survey got bulk orders from unknown buyers amid AI fears",
+      "summary": "A survey of academic publishers in South Korea found that more than half received suspicious bulk orders from unidentified buyers, with concerns that the purchases are linked to AI training data collection. The findings highlight growing alarm in the academic publishing sector about how their content is being acquired and used by AI developers.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTV9UVFg2U05Rdk40QzFaZG8xNk43TTVwaUowVEduM0RiRjB0WGVKRzRKcllvUk1sYklISjRwWVZpS1NBdUN0M216UUhLeHh4LUVlVHo3UFF3SktjcEdWSVB5S3IwQ2htOGZxMWpyVWxNbjdJT0lRNnFqYkx4WmgxNQ",
+      "topics": ["academic publishing", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "summary": "The Atlantic reports on a deepening ideological debate within Silicon Valley over whether AI systems should eventually take on decision-making authority over humans, with prominent figures staking out positions on AI autonomy and governance. The piece examines the philosophical and practical tensions between AI safety advocates and those pushing for accelerated AI development and deployment.",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "topics": ["AI safety", "AI governance", "AI ethics"]
+    },
+    {
+      "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+      "summary": "Elon Musk announced that xAI will release a Grok 4.8 beta, following the disclosure of a significant new training run for the model. The announcement signals continued rapid iteration in the competitive large language model space.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTVYNFBGTkJIcFBRNmJvdzNkRVYzUVhUVUEzMDlWeVNiRnFCV0hWQ1hHb2VBMkF5M3RXOFdGNzVTTzNrWlAzUVk2SXBKSThQeUtvS0JKb1kwRnlydWp6cEFocjBPVHVGMUdIa192TkN4OFU4OWpkaS0temIya19RekY1Y0ZXOWYySVB1TnRlcC13UjBuWW0tbDlzTng4NnhodnkwZTlHRGxGWXptRU9sbGVTT2x3dWp6Zmo3WmFhdUlTUi1iY2d2YXNDUWpZRVR0R1ZOZzNQbFlGdw",
+      "topics": ["large language models", "AI industry", "generative AI"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use [Metered]",
+      "summary": "Google is rebranding Gemini's personalised AI configurations as 'Skills' and making them freely available to all users, expanding access to customisable AI assistant features.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "topics": ["AI personal assistant", "generative AI", "Google"]
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind has published details of cryptanalysis-based safety measures built into the Gemini model, aimed at detecting and preventing specific classes of adversarial attacks.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "topics": ["AI safety", "large language models", "Google"]
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "summary": "404 Media reports that Meta's platforms are increasingly populated by AI-generated content in a self-reinforcing advertising loop, raising concerns about content quality and the integrity of the online information environment.",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "topics": ["advertising", "generative AI", "AI ethics"]
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Epoch AI analysis finds that frontier AI capabilities become available in laptop-compatible open models roughly 11 months after they first appear in leading closed models, tracking the democratisation of advanced AI.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "topics": ["large language models", "AI industry", "generative AI"]
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": "A proposed US bill would mandate identity verification before users can download specific AI models, marking a significant move toward regulatory controls on open model distribution.",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "topics": ["AI regulation", "AI governance", "large language models"]
+    },
+    {
+      "title": "Cybersecurity incident at Springer Nature disrupts access to scientific publications worldwide",
+      "summary": "A cybersecurity incident at major academic publisher Springer Nature has disrupted access to scientific publications globally, affecting researchers and institutions that rely on its platforms.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcThVa2NPUzRlU2h4RFplTWpvZm5fcDFoSG1zUklDTFhhbkZPN294ZHM0bnFWM2ozT1ZmaElyTlJpdjlEd1pHdXhCeHRqaG9KX09QYnJzbEdkN3ItLWZqeWRuZ0Z5eDdGcXJJTVZzUGVubVZQd0pZeHVVeTlHX2VCQm9ud0h0a1NR",
+      "topics": ["academic publishing", "research integrity", "AI industry"]
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "The Verge examines the cult of personality around Nvidia CEO Jensen Huang and questions whether the 'founder myth' in the AI industry obscures accountability and risk.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "topics": ["AI industry", "leadership", "business"]
+    },
+    {
+      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "summary": "The Rabbit R1 AI device is receiving a major software update dubbed OS3, which the company describes as a 'rebirth' intended to significantly improve the device's AI assistant capabilities.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "topics": ["AI personal assistant", "AI industry", "generative AI"]
+    },
+    {
+      "title": "It's Official. I'm a Widget Guy Now [Metered]",
+      "summary": "Wired writer tests Anthropic's Claude integrated as a widget across devices, reflecting on how ambient AI assistants are changing everyday computing habits.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "topics": ["Anthropic", "AI personal assistant", "user interaction"]
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "summary": "An AI researcher writes in The Walrus about experiencing a psychological breakdown linked to deep immersion in AI systems, raising questions about mental health risks and technology ethics for those working closely with AI.",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "topics": ["mental health", "technology ethics", "AI ethics"]
+    }
+  ],
+  "ethan_mollick": null
+}
