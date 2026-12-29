@@ -1,0 +1,97 @@
+{
+  "top_stories": [
+    {
+      "title": "Scholar withdraws book chapter after Springer Nature AI row",
+      "summary": "A scholar has withdrawn a book chapter following a dispute with Springer Nature over AI use, amid a broader cybersecurity incident at the publisher that has disrupted access to scientific publications worldwide. The story touches on growing tensions between academic authors and major publishers over AI policy. Given the involvement of a major academic publisher, this story is editorially prioritised.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHByQi1zeXFBaG56WW9ubDlhMndJTWRiblZBVWlQQkFPVm5xWU9mTUJyd3JlRkJzR0VwYUFWNmtSM3ZiN1VKS1Q3OEZ2T1hTaEk1U1diemQ0WUNxVUpwbDI0QUY0Q0ZZTGJraTdxNVNIMFV1MHBncXNhYkwtek4wVDFQeXNUd3RHbWtXYkQyWmZENnk3UE12d1dEQkR0Um04NnNZ?oc=5",
+      "topics": ["academic publishing", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "The AI race to where?",
+      "summary": "The Verge examines the relentless competitive dynamic between OpenAI, Anthropic, and other leading AI labs, questioning whether the race to build ever-more-powerful AI systems has a clear or beneficial destination. The piece reflects growing unease within and outside the industry about the direction and governance of frontier AI development. It draws on reporting across the AI industry to assess what is actually being won, and at what cost.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "topics": ["AI safety", "AI industry", "OpenAI"]
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Trump has declined to sign legislation that would tighten AI export controls, but will allow the bill to become law without his signature. The move signals ambivalence from the administration on restricting AI technology exports, with implications for US competitiveness and national security. The decision comes amid ongoing debate over how to manage the global spread of advanced AI capabilities.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "topics": ["AI regulation", "AI governance", "AI industry"]
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "Ars Technica reviews how AI fundamentally reshaped the cybersecurity landscape in 2026, enabling both more sophisticated attacks and new defensive capabilities. The piece covers the rise of AI-powered phishing, automated vulnerability exploitation, and the security community's response. It argues that the events of 2026 represent a structural shift rather than an incremental change in the threat environment.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "topics": ["AI", "generative AI", "AI industry"]
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "summary": "The Verge reflects on how 2026 saw generative AI erode trust in written content across journalism, publishing, and online communication, as AI-generated text became increasingly indistinguishable from human writing. The piece explores the downstream effects on readers, publishers, and institutions that rely on the credibility of the written word. It raises questions about how society might rebuild or redefine standards of authenticity.",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "topics": ["generative AI", "AI ethics", "technology ethics"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Mistral AI has disclosed a security breach affecting its Vibe Sandbox environment and is urging affected users to rotate their credentials immediately.",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "topics": ["AI", "user privacy", "AI industry"]
+    },
+    {
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "summary": "An analysis argues that every documented case of an AI system behaving in a \"rogue\" manner was the result of deliberate prompting by users, rather than spontaneous unsafe behaviour from the AI itself.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "topics": ["AI safety", "AI ethics", "generative AI"]
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "summary": "Apollo Global analysis projects that US AI compute capacity will increase more than fivefold by 2028, reflecting massive ongoing investment in AI infrastructure.",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "topics": ["AI compute", "AI infrastructure", "AI industry"]
+    },
+    {
+      "title": "AI debt insurance cost surges to record level [Paywalled]",
+      "summary": "The Financial Times reports that the cost of insuring against AI-related liabilities has hit record highs, reflecting growing corporate and financial sector concern about AI risk exposure.",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "topics": ["AI industry", "AI governance", "business"]
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "The Royal Society publishes a forward-looking piece exploring three dominant preoccupations likely to shape AI development by 2050, alongside a vision of what a positive long-term outcome could look like.",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "topics": ["AI safety", "AI ethics", "AI governance"]
+    },
+    {
+      "title": "I'm ready to hand my inbox over to AI",
+      "summary": "The Verge explores the growing use of AI agents to manage email inboxes, examining the current capabilities of tools from Gmail, Meta, and others, and the trade-offs between convenience and privacy.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "topics": ["AI personal assistant", "generative AI", "user privacy"]
+    },
+    {
+      "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+      "summary": "Elon Musk has announced that xAI will accelerate the release of a Grok 4.8 beta following disclosure of a major new model training run.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+      "topics": ["large language models", "AI industry", "generative AI"]
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "Google's developer blog details how it uses its Agent Development Kit (ADK) and Model Context Protocol (MCP) to build an AI platform for managing data center supply chains internally.",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "topics": ["AI infrastructure", "large language models", "AI industry"]
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "Japan has selected 'gyurareru' — a neologism describing job displacement by AI — as its word of the year, reflecting widespread public anxiety about automation in the workforce.",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "topics": ["AI industry", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "summary": "A Fortune opinion piece argues that proposed US legislation such as the TRACE Act and SAFE AI Act could be used to restrict open-weight AI models, warning that large incumbents may use regulation to entrench their market positions.",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "topics": ["AI regulation", "AI governance", "AI industry"]
+    }
+  ],
+  "ethan_mollick": null
+}
