@@ -1,0 +1,96 @@
+{
+  "ip_top_stories": [
+    {
+      "title": "Academic publishers' book quotes to Meta revealed",
+      "summary": "Details have emerged of the volume of book content from academic publishers quoted in materials provided to Meta for AI training purposes. The story sheds light on the scale of publisher content used in large language model development and raises significant copyright questions for the academic publishing sector.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OckZvNHdTeUJDWTRpTGNsc3lEMFNvVlQ2cGJ1Mld5SjRZODN6dUFxZ1VORmNIOTdkTnpseGwwUWdzX1VCVm1UM0ZEemxQSUpTdG1VUFhwZlZjbzZOTGx2dWxaUXBwUW5yMFB6RkxPMA?oc=5",
+      "topics": ["AI copyright", "academic publishing", "licensing"]
+    },
+    {
+      "title": "Court Rejects Fair Use Defense In AI Copyright Case",
+      "summary": "A court has rejected a fair use defence in an AI copyright case, marking a significant development in the ongoing legal battles over AI training data. The ruling adds to a growing body of case law that is shaping how fair use applies to AI-generated and AI-trained content.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2ZBaG40a1lOMW1MLUhVZUdJLXpyOUg1emZMWVl0dEYtUUVpUFUyRzhQSnJWSkhQTHZ3QmcxZTBrcUdZRHl3c1hUM2RUY0NBeUVTY0FBNTlBX0hJMVpwYzBpOWtMaEh4dXhSN1Z3aDA0T2JPbXdqcVJ5di1OazlYT3ExWG44ZHlJNW5KdkNMbGtxMU5SbnI4b0Jabl9wMXB6Q3ZRTVBQZVpvdE1SZ2N3SFlBRTJEcjRyeXRqZHdNUFBFenM?oc=5",
+      "topics": ["AI copyright", "litigation", "fair use"]
+    },
+    {
+      "title": "Thomson Reuters v. ROSS Is Not A Generative-AI Case: What The Third Circuit's Fair Use Decision Really Means",
+      "summary": "Analysis of the Third Circuit's fair use ruling in Thomson Reuters v. ROSS clarifies that the decision applies to a non-generative AI context, cautioning against over-broad interpretations of its implications for large language model copyright disputes. The piece examines what the ruling does and does not establish for the broader AI copyright litigation landscape.",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaU1ZSGN3bXR6UXc2TWNPbEIxbFpQOV9vN29UbjczUFhuQkhVSm1lRXByLTUtbGc5ZlpkRVhkRTV0Vl9kbUEzM1NzVkVrYWRNSlNyM255Rk9RV2pIUkljRl9wRVpDQmNUd0dhbUFsa0ROZUlxWkZFMkN1ZGVvTFJDYVBtWFVtbHczbm5LdENkeDUtT2hmTzZ6OG5TZmluWVJpdWNuVmt3NmwyN3JxYVNjTlIxalFjQVhEX1c1UzJzdkM3Tk9YbzlFOG9lbC1tcENHNEJsR1B5WWM0bTBReDVNNlVPUGpJVTRQV0lXQVJrd0VnWTZVN0c1eXlrU1RIMEVSLW04SlNXUVNZUEk?oc=5",
+      "topics": ["AI copyright", "litigation", "fair use"]
+    },
+    {
+      "title": "Taiwan's first AI copyright guidelines urge licences for training, deny protection to AI-only translations",
+      "summary": "Taiwan has issued its first copyright guidelines for generative AI, recommending that licences be obtained before using copyrighted works for AI training and confirming that translations produced solely by AI without human input are not eligible for copyright protection. The guidelines represent one of the first formal government policy positions on AI and copyright in Asia.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1S1hsUmZkQkxuaG5taWc0UzJ0cnJ5NVUtQ0liTzNJQUVLby1HejZkQkluQjF4YWczUWVFTmxGb2NHWHNUZUJWa2ZsS0sxUDhid3dxbFE3TWVUd3d5YXNNSVdnZjJTdXpzNDZjVkd3LTZVUG1LNVBscGxB?oc=5",
+      "topics": ["AI copyright", "policy", "licensing"]
+    },
+    {
+      "title": "Court Of Appeal Win For Stability AI Over Getty Images",
+      "summary": "The UK Court of Appeal has ruled in favour of Stability AI in its copyright dispute with Getty Images, delivering a significant outcome in one of the most closely watched AI training data cases. The decision has implications for how UK copyright law applies to AI image-generation models trained on scraped content.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3MtdG9HakZOYW03bmI4MjMtWjdSaDVENkJiNF80M1lCa2F5TEVfTDVadHg0M0luQVN0WHl0cHBPdzg5dUc4M3ZnUXlsZnFKQS1VZlkwTzVZbUREcjFkaWoyLUJpajYtRmhHdGkxdTQyYXlTZ1N2NDRCWncwSWxtNmwwOGFxTWczaEU5d3YzSUNhcGRJWXc1YzdTWWE1YTF2MHlnZmJ1c3hLOHBwVDNqSllYWUp3WExjMmVvbWJXWXc1S016dU5qWQ?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    }
+  ],
+  "ip_further_links": [
+    {
+      "title": "Newsweek Sues OpenAI in Landmark Copyright Class Action",
+      "summary": "Newsweek has filed a landmark copyright class action lawsuit against OpenAI, alleging unauthorised use of its journalism to train AI models.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWNINEJYazlHRlNMRmd3NFpDaG9leVpXX09TcjFtZENTbW84NWVxYXFFbXpWY19CVTdwQmRQVGNXU05ObndlX1VhQlRMdFV1WEtHZThTYklpU3dCelY0VllkWC1GOG1BUUtUZDNid0ZIWDUwOXFOc2lwQ0xjLXM2ZkdoWWRtZWxmaXFyYlBR?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "AI copyright battles head into 2027 with key court rulings looming",
+      "summary": "A roundup of the major AI copyright cases progressing into 2027, with several landmark rulings expected that could reshape how copyright law applies to AI training and output.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXlTa2tKYjk4ZUY1b2ZrZm5ucXFrZGxGSlB1bmVtRVM1LUt1dFpXZGhLMmRaM3JySHVDdGRVSkRwSFdkVGtOajNPdHBCRFdxLXZsQVZRSk8wVjAtM1ZFUXBHN1pvSmFmVXRlcWwtdDZDaVFieXE0V0lieE43R3NrdHMzcC10eUFzWGFuYjNMT3ZoMGFKOC1JVEJPZHU4NnBSVkkyaElSMU4xcG1neF9hcmM5bnJzdw?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "UK creators use human rights law to press ministers on AI training",
+      "summary": "UK creators are invoking human rights law in lobbying government ministers to strengthen protections against the use of their work for AI training without consent or compensation.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemgtQVdmcmNXNmdtbnVOM1lOZWw3dWVSUGJPNDdac0VVN2dGVVBsMTRmc2M1V3NrVjB6eDljSERHSmRzeUhQR01TbHZ4RENyUHVoZ1dJZXljLW1hNHVKRmdfbW54TE03b1dSVU5Fb2d2M19KV1Vjek1kbnhaNTNhREQtU0Fyc3NudGxtQXlhNA?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "EU court to consider AI copyright question",
+      "summary": "A European court is set to consider a significant AI copyright question, potentially establishing a precedent for how EU law governs the use of copyrighted material in AI training.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmI1WG9BTV9VMmxSaDFOTVl2LXpxNUZWZmN4ZXgyd2kwRng5ZFVXVHhYNElBWjZRbGJod3FKQXV4WkZPUUZpWXRFeVZwekxBMUZxemFNajVRSGFPNmhxdmNHY2lyVzRiWGJNOHdoNTQ1cFR0b19fQjV3dVQwbnpQcmFocGE2aVZJY3I0bHdR?oc=5",
+      "topics": ["AI copyright", "eu law", "litigation"]
+    },
+    {
+      "title": "Cash or coal? Authors begin receiving settlement funds over AI theft",
+      "summary": "Authors involved in AI copyright lawsuits have begun receiving settlement payments, marking one of the first concrete financial outcomes for creators in disputes over unauthorised use of their works for AI training.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFI2SmMwN2dUUDQxOFV2SG5XUXF4bkpkZ21XTDh1QzFUYlN0MUR6WWRieGg0RWdJTkFYWVVrbFlkMXlCellBQ3gweTZhQWxabV9POU5vdkEyUXpkRXZ3OVl0aDA0Z2dRRmNrcWtzc2xXWldBWVJ1VXUyVldhazVWMDIwUVd0MUlF?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "Musicians Lose Bid to Add Spotify Deal to AI Lawsuit Against Universal and Warner",
+      "summary": "A court has denied musicians' attempt to incorporate Spotify's licensing arrangements into their AI copyright lawsuit against Universal and Warner, narrowing the scope of that litigation.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXlVWlhLNDJPY09rR09hcUloZk5JWTZYaklkZk9tVVl4R0JodV9QV2I3UTlUTDQ1cHFqLTNPbWdIMlZsZkZDanJfQVNkX2xTaXBWUFhJdVVtMXNBeVEzRXZ0em4wUXJpcDZMWC0xSkZzMGhwMVZJbWdUaFFKN2pFTHlMY0h6Rm9fc3JtWDBsYmd6ZVRp?oc=5",
+      "topics": ["AI copyright", "litigation", "licensing"]
+    },
+    {
+      "title": "Udio and Sony Seek More Time for AI Music Data in Copyright Lawsuit",
+      "summary": "Udio and Sony have jointly requested additional time to address AI music training data issues in their ongoing copyright lawsuit, signalling continuing complexity in music industry AI disputes.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemlLYmFqZWRPaGZtUk9kVl9jQmM1QV83ZjhsVl9vYi1pbV9wbENSRzRJWUtqektOX0FjZ1UzcjMwUWY0aUIxNVBCbWhEWDFfdFBYRXppdXYyX0otS1ZZaU1UOTRXbUd5MkgyWnRBc3FFak96eTM0RjJwYVdfN3otY3ExYnNjUHoyS09oTGREck9HTF9I?oc=5",
+      "topics": ["AI copyright", "litigation"]
+    },
+    {
+      "title": "Publishing's AI Dilemma Deepened in 2026",
+      "summary": "A year-in-review piece examining how the publishing industry's tensions over AI — spanning copyright, licensing, and revenue — intensified throughout 2026.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaVFXenRucXd3ZUduMzhDMF9JS0tTVGRidVFqdTdHQjFPYU8xX2l4YjF4OE0tbjVzNkRIcE5tRTUwaTB0ZnpMakljbTNubHE0cDVXVXlrYnEwVXBtZGZ1MlNzSFZWZ3hWNDJrMjVYVmdrOE9YUS1IUHlycHFiQVNCSDNxTkxWRzlLQTdKNEJTeXM2azFHMWc0Z0ZQb1VrcF8zMHJwYmh2SG5BejRKZm5odUNPTUNoM1JYNVhBUUlhTVozU1NXRktJQ3kteFBXSktwcHBwWFVPS3lfV28?oc=5",
+      "topics": ["book publishing", "AI copyright", "licensing"]
+    },
+    {
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "summary": "A change in US law means the president now has authority to appoint the Register of Copyrights, a shift with potential implications for how the Copyright Office approaches AI and intellectual property policy.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnBRSXBPR19UWjJZNWl4czFabFFPcm15YmJpV05LQnlFM1FxaFdVbEl1OFpMSzB0Tkl1ZXRmMDktaFlCUjF0T3paWU12a2dwMjl5Q0Z6SjZ5aGRTM1l6M2pxMWw3cGlrZ0p0VUY2dkJ3TG9oTGpPLWFGOFlxcFBjMkQyRHlLN05zZnhfa3BManIyRnY0UXZZOWRoVHFHejZ2b2hTWUpsSmgxN2dtQXNuNkhJUG5pODZtRXNN?oc=5",
+      "topics": ["AI copyright", "policy"]
+    },
+    {
+      "title": "South Korea's music collective to pay royalties on AI-assisted songs, but only for the parts people made",
+      "summary": "South Korea's music rights collective has announced it will pay royalties on AI-assisted compositions, but only for the human-authored portions, establishing a novel approach to remuneration in AI-generated music.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWFybnpoQU1tR3lKVWhBOG9zcFMwZzBOSkNtYTF1MGFyZUxtSU9HNVZoTHZZYTRiWFBxLTdYODJZbUFmV01YV2tfS3RSWHpxbDd0Ym9FckMxMFF3NmpPVndkdjB6ZTNiYVVESjVlS1NnRW5vb3oyLWFfX0U0d2hmV01nOUE5el9m?oc=5",
+      "topics": ["AI copyright", "licensing"]
+    }
+  ]
+}
