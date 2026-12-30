@@ -1,0 +1,85 @@
+{
+  "top_stories": [
+    {
+      "title": "Law scholar pulls chapter from Springer Nature book over contract terms on AI use",
+      "summary": "A legal academic has withdrawn a chapter from a Springer Nature publication in protest over the publisher's contract terms relating to AI use of scholarly content. The case highlights growing tension between academic authors and major publishers over how AI companies can access and use research. This story also follows a recent cyberattack on Springer Nature, keeping the publisher in the spotlight.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcW5LNENIYzJGY25SSkN5b1F4MXI2RTliLTlxZXdSMTIwSXBUNGt6Mm9MeHVoSnJEZFVYWVVoc3owdzNGamRwOG9lSzlLdjlLNzdTbjdDdmxRWklTbF9UcnVEckpJT3N2MU1VYmlWcFZCZXdfTlJHQUlscENXVVlJY3ZHWndoY2UySmhhWA?oc=5",
+      "topics": ["academic publishing", "AI ethics", "copyright"]
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed a Claude feature called 'Umber Finch' that was quietly scanning users' devices without clear disclosure. The removal raises questions about transparency in AI assistant design and what data AI tools collect passively. The incident underscores ongoing concerns about user privacy and AI safety practices at major AI labs.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "topics": ["Anthropic", "AI safety", "user privacy"]
+    },
+    {
+      "title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+      "summary": "In a recording, Meta's AI chief Alexandr Wang described humans as 'stupid' and outlined a vision of a future society in which AI renders human labour largely unnecessary. The comments, made in what appears to be an internal or semi-private setting, offer a candid glimpse into the worldview of one of AI's most prominent executives. The story adds to broader public debate about AI's long-term societal impact.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "topics": ["AI ethics", "AI industry", "generative AI"]
+    },
+    {
+      "title": "Claude's office suite is a logical step toward workplace slopification",
+      "summary": "Anthropic's move to give Claude document and presentation creation capabilities — effectively building an AI-powered office suite — is analysed as a step that may accelerate the production of low-quality, AI-generated workplace content. The piece argues this is a natural commercial evolution but warns of cultural and quality costs in professional environments. It reflects wider concerns about generative AI reshaping the nature of office work.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "topics": ["Anthropic", "generative AI", "large language models"]
+    },
+    {
+      "title": "UK jobs being 'devoured' by AI, says boss of recruitment firm Reed",
+      "summary": "The chief executive of UK recruitment giant Reed has warned that AI is rapidly eliminating jobs across multiple sectors, describing the pace of displacement as jobs being 'devoured'. The comments come amid growing evidence that white-collar and administrative roles are increasingly being automated. The warning adds urgency to debates about workforce policy and AI regulation in the UK.",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "topics": ["AI industry", "generative AI", "layoffs"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "summary": "Springer Nature, one of the world's largest academic publishers, has been struck by a cyberattack, raising concerns about the security of sensitive research data and author information.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVozQXJ0WjVZN29hRnlTWmI1cGIyZmVaQ19Bb3ZFOV9lMHFXeW1GVXZISklqNU9TYldXRUlzZ3N3TVhhWmQ2ZlB0b25WLTZab3NKT01sWGVrVVhfWnFMem5lcEE4VGU5aWhCX1h3R0xBUUN2amVzVEdQcGl6eEUtRUx3b1pBZDA2VU9NQ1hBTlN5VThjNWl2bm02NmU4aEFXVEJaQTRoa3pSY2s50gGyAUFVX3lxTE5xeTlzSEJqRkpJRFRwWEhuSndXZmJsTlAxVlBCLUpLTjRJcWcxVThaTVpUQnU1ZUF3ZXoyUDlBNk4xVVZsdEo4OGpZTWctdnI5bC00d3FSVzJneFVqZXZLMHFRcmtkR0NIR0dzRFVVaFFUZTNGam96NkZhUmR3TlNpVzdXV1pIdVVkMWJzNVZpbGpUdWsyRXZWYjYzeWdrTjVfRDlmbUYxU1JZcW1oS2J6YXc?oc=5",
+      "topics": ["academic publishing", "research integrity", "AI industry"]
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony quietly updated PlayStation's privacy policy to allow AI training on user data, with no opt-out available to players.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "topics": ["user privacy", "AI ethics", "content policy"]
+    },
+    {
+      "title": "P&G Turned to Brand OS to Transform Advertising Campaign Management With AI",
+      "summary": "Procter & Gamble has adopted an AI-powered platform called Brand OS to overhaul how it manages advertising campaigns, signalling growing enterprise adoption of generative AI in marketing.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObjN4azB4ZWo4V0RvOUZUWjU3clZDMnJORVJZX2dPNm1qcWhDQlBVN0l4cDE2NFBrbWZrVUM1N2wzb0ZtaS1Kem5YS3FFR1RYLWIxTWR0dVNiVXpLcDI4T05pbzVIV1hTd18zOGI1bE9PWUdqcUl4Um1nN2tpN0pXTTl6TmNuOXo4TUN1ZFc0cXBGOEhET0NySzM4X0l0Zw?oc=5",
+      "topics": ["advertising", "generative AI", "business"]
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "summary": "An essay from MIT Press argues that the widespread use of AI-generated content is homogenising creative and communicative output across media, flattening distinct voices and styles.",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "topics": ["generative AI", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "AI Use at Chinese Foreign Trade Firms Moves From Routine Tasks to Product Design",
+      "summary": "Chinese firms engaged in foreign trade are increasingly deploying AI beyond administrative automation, now using it in product design and development processes.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcU83S19BQVJkME53d2pmbmk0YUZiX3Nud29IOFRUTko1Si1Nc2xZb3BhSV9xazFOQnkyUmQtTXl0ekE2XzdqT1oyc3V4c3d5RElvcUlGaEsyOXBuNFR4Ym9xMWpWV0ZKNDZaQlBxaS1vcnBTdkx1NFMxQ241RlAxOXdNTm5uZGI1c2dKZ2ltOUVSenJOLTN6b2NYMW1rbi1QOXA4aDZCWVZtNFRuWnJDRnBiVQ?oc=5",
+      "topics": ["AI industry", "generative AI", "business"]
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027 [Metered]",
+      "summary": "MIT Technology Review outlines four key cybersecurity trends to watch in 2027, with AI-powered attacks and defences featuring prominently in the forecast.",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "topics": ["AI safety", "AI industry", "technology ethics"]
+    },
+    {
+      "title": "Get Ready for AI in Your Brain [Metered]",
+      "summary": "Wired examines the advancing frontier of brain-computer interfaces and the growing role AI is set to play in interpreting and augmenting human neural activity.",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "topics": ["generative AI", "AI ethics", "technology ethics"]
+    },
+    {
+      "title": "A guide to Congress' big plans for Big Tech",
+      "summary": "The Verge surveys the legislative agenda taking shape in the US Congress around AI and technology regulation, including data centre policy and oversight of major tech platforms.",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "topics": ["AI regulation", "AI governance", "AI infrastructure"]
+    }
+  ],
+  "ethan_mollick": null
+}
