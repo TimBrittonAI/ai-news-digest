@@ -1,0 +1,79 @@
+{
+  "top_stories": [
+    {
+      "title": "SpaceX Covertly Used Anthropic AI to Train Grok, New York Times Reports",
+      "summary": "SpaceX reportedly used Anthropic's AI technology without disclosure to help train Grok, the AI developed by Elon Musk's xAI. The story raises significant questions about inter-company AI data use, transparency, and the relationships between competing AI firms. The report originates from the New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "topics": ["Anthropic", "AI industry", "generative AI"]
+    },
+    {
+      "title": "Google's Gemini AI Code Breach Is Being Investigated by the FBI",
+      "summary": "The FBI is investigating a breach involving Google's Gemini AI code, described as a theft case with significant implications for AI security. The Verge reports the incident highlights growing risks around the protection of proprietary AI systems and model weights.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "topics": ["AI security", "generative AI", "Google"]
+    },
+    {
+      "title": "Nvidia Funded an Explosion of AI Companies — Now It Might Leave Them Hanging",
+      "summary": "Nvidia provided financing to a wave of neocloud and AI infrastructure companies, but The Verge reports that some of these firms now face uncertainty as Nvidia's support may not be sustained. The situation raises concerns about the financial stability of AI compute providers that built their businesses around Nvidia's backing.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "topics": ["AI infrastructure", "AI compute", "AI industry"]
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "Wired reports that AI agents — autonomous systems that browse, interact, and transact on behalf of users — are creating novel and serious privacy risks that existing frameworks are ill-equipped to handle. As these agents access personal data across services, they introduce new vectors for data exposure and misuse.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "topics": ["AI ethics", "user privacy", "AI personal assistant"]
+    },
+    {
+      "title": "The Year AI Hacked It All",
+      "summary": "The Verge reviews the major AI-related security incidents of 2026, examining how AI tools were exploited by attackers and how vulnerabilities in systems from Hugging Face, OpenAI, and Anthropic were targeted. The piece surveys a year in which AI became both a target and a weapon in cybersecurity.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "topics": ["AI safety", "AI ethics", "OpenAI"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "Sony Updates PlayStation Privacy Policy with AI Rules Users Can't Opt Out Of",
+      "summary": "Sony has revised its PlayStation privacy policy to allow it to train AI on personal user data, with no opt-out mechanism available to users.",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "topics": ["user privacy", "AI ethics", "content policy"]
+    },
+    {
+      "title": "Spain Arrests Man Suspected of AI-Powered Cyberattack on Traffic Authority",
+      "summary": "Spanish authorities arrested a suspect accused of using AI tools to carry out a cyberattack against the country's traffic authority, in one of the first such prosecutions involving AI-assisted cybercrime.",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "topics": ["AI security", "AI governance", "legal"]
+    },
+    {
+      "title": "P&G Turned to Brand OS to Transform Advertising Campaign Management With AI",
+      "summary": "Procter & Gamble adopted an AI-powered platform called Brand OS to overhaul how it manages and deploys advertising campaigns at scale.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHQzcjhVM2dMZTIwNmRmaE1kR28yVFpYZHNuVGp6M2g5eU9EdUloT3RTczltR24zemxwS3ljbmtjc3FSa2tfYmJzUnRUVi1PNkVMV0VEZk5aMUlmZjdBNG1zUVJpM0luY0RFRGxTVEVnMFJmZTF0eHhjemxBbFhjQUc4cl90N0NTZldqbnBXc1ptR1lEbWx1ZVdreVR4dw?oc=5",
+      "topics": ["advertising", "generative AI", "business"]
+    },
+    {
+      "title": "AI Artist Crash: Spotify's Biggest AI Acts Lost 68% of Their Listeners in Six Months",
+      "summary": "An analysis finds that the most-streamed AI-generated musical acts on Spotify shed nearly 70% of their audiences within six months, suggesting a significant listener backlash or fatigue with AI music.",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "topics": ["generative AI", "AI industry", "content policy"]
+    },
+    {
+      "title": "Google Pulls Yet Another Pixel AI Feature That It Hyped at Launch",
+      "summary": "Google has removed the Camera Coach AI feature from Pixel devices, continuing a pattern of retiring AI-powered tools that were prominently marketed at product launches.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "topics": ["Google", "AI industry", "consumer AI"]
+    },
+    {
+      "title": "The Worst Hacks of 2026 [Metered]",
+      "summary": "Wired's annual roundup of the most damaging cyberattacks of 2026 covers incidents in which AI tools played a growing role in both enabling and complicating breaches.",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "topics": ["AI security", "AI safety", "technology ethics"]
+    },
+    {
+      "title": "Pharma Sector to Expand AI Use in Clinical Trials Despite Modest Gains: GlobalData",
+      "summary": "A GlobalData report finds pharmaceutical companies plan to broaden AI adoption in clinical trials even though early results have been incremental rather than transformative.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbERrQVMweUIzM0xPZHd5cVJOeG1SNmxfTnVtRW03bmRHSUVBZk1MVURCc0F2bWYyXzkxa2U1STl1OWdMbXhCTUNlWDU3bUZUc3Nyd29fWUk1NkhLUmxOYkMtbWdjVUgzMmdmcGpOSzdEVTJxSU9lbW5DOXFFLWRDT0didWhlN3VXbkc4cWNzQnVZVWwtQU91WnJWM2RRRmc3Y2VnLU5GVlNLYjQzZmdaR1hTRVl4dGZ6Nk92dmRqbHJrdExfenlYVUhSSUwwdGxObjBFZg?oc=5",
+      "topics": ["AI industry", "generative AI", "business"]
+    }
+  ],
+  "ethan_mollick": null
+}
