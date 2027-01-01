@@ -1,0 +1,85 @@
+{
+  "top_stories": [
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "A New York Times report reveals that SpaceX used Anthropic's AI technology in the training of Grok, xAI's large language model. The revelation raises notable questions about the relationships between competing AI companies and the sourcing of training resources. This story touches on Anthropic, OpenAI rivals, and the broader AI industry landscape.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "topics": ["AI industry", "Anthropic", "large language models"]
+    },
+    {
+      "title": "Introducing Grok 5 | xAI opens closed beta of 1.8 trillion-parameter model, doubling prior benchmark score",
+      "summary": "xAI has launched a closed beta of Grok 5, a 1.8 trillion-parameter model that reportedly doubles its predecessor's benchmark scores. The release marks a significant step up in scale and capability from prior Grok iterations. An official announcement from xAI accompanies the beta rollout.",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+      "topics": ["generative AI", "large language models", "AI industry"]
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "Science.org examines the growing use of AI tools to audit scientific papers for potential errors or fraud, finding that the practice raises complex questions about accuracy, fairness, and due process. While AI detection tools can flag statistical anomalies at scale, experts warn they can also produce false positives that unfairly damage researchers' reputations. The piece highlights the tension between using AI to improve research integrity and the risks of over-reliance on automated systems.",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "topics": ["research integrity", "AI detection", "academic publishing"]
+    },
+    {
+      "title": "Springer Nature's AI terms cost a book a chapter",
+      "summary": "A report highlights how Springer Nature's AI-related contractual terms led to a dispute that resulted in a chapter being dropped from a book. The case illustrates growing friction between academic publishers and authors over AI usage policies in publishing contracts. It underscores broader tensions in the academic publishing industry around generative AI governance.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUpYOGhqdUg4MXp6OUhMajBkVEExN0lOSy1hbGtNZXBxUGRNSlJpRS10YU9xQ0tHN2NvVFZRa1pxQl85QlZfRU1jRmRZYUhJWTNjbWhrTkE5ckZ4amNMMlNLTWNkYUt3LTlUUVpoREkzUmNJR1l0ZTFfRGVrRi04MjdCZVlBRkhlS0RZaHUwbThpaWFrZjNQUldUOUVFRmdVRmVMVjFHSWYzZXhsS004VEhR?oc=5",
+      "topics": ["academic publishing", "generative AI", "AI governance"]
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race",
+      "summary": "The Guardian reports on how Google allegedly deprioritised user consent in its push to gather data for AI development, framing consent processes as obstacles rather than obligations. The investigation raises significant concerns about AI ethics, data privacy, and how major technology companies balance competitive pressure with user rights. The story adds to ongoing scrutiny of Big Tech's data practices in the generative AI era.",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "topics": ["AI ethics", "user privacy", "generative AI"]
+    }
+  ],
+  "further_links": [
+    {
+      "title": "2026's biggest power play — AI, tech, and the strain on energy grids",
+      "summary": "The Verge examines how the rapid expansion of AI data centres is placing unprecedented pressure on electricity grids and reshaping energy infrastructure priorities.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "topics": ["AI infrastructure", "AI compute", "AI industry"]
+    },
+    {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "summary": "MIT Technology Review previews the editorial process behind selecting its annual Breakthrough Technologies list, offering insight into the trends expected to define the coming year. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "topics": ["AI industry", "generative AI", "technology"]
+    },
+    {
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "A nurse offers a frontline perspective on the growing deployment of AI medical scribes in healthcare settings, detailing both benefits and concerns for patient care. [Metered]",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "topics": ["AI ethics", "technology ethics", "AI industry"]
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "summary": "California has passed legislation requiring free AI image generation tools to apply provenance tagging to generated images, aiming to improve transparency around AI-created content.",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "topics": ["AI regulation", "generative AI", "content policy"]
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "summary": "MIT Technology Review profiles the emerging role of neural implant trainer, exploring what the job entails as brain-computer interface technology matures. [Metered]",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "topics": ["AI industry", "technology", "AI personal assistant"]
+    },
+    {
+      "title": "The Most Important Question of the Post-AI Era",
+      "summary": "A widely shared essay from fredgao.com explores the central philosophical and societal question raised by the rise of capable AI systems, drawing on the lens of creative industries.",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "topics": ["AI ethics", "generative AI", "AI industry"]
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "summary": "Nate Silver argues that the current trajectory of AI development was not driven by genuine public demand, raising questions about who benefits and who decides the direction of the technology.",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "topics": ["AI ethics", "AI governance", "AI industry"]
+    },
+    {
+      "title": "Researcher used an iPhone camera and AI to reconstruct sound from a vinyl record",
+      "summary": "A researcher demonstrated a novel technique using an iPhone camera combined with AI to reconstruct audio from the physical grooves of a vinyl record without a stylus.",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "topics": ["AI", "generative AI", "research"]
+    }
+  ],
+  "ethan_mollick": null
+}
